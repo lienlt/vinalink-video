@@ -1,0 +1,229 @@
+{
+  "version": 1,
+  "repos": [
+    {
+      "id": "reelmimic",
+      "group": "reverse-engineering",
+      "repo": "edenfunf/reelmimic",
+      "url": "https://github.com/edenfunf/reelmimic.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "reverse-video",
+      "group": "reverse-engineering",
+      "repo": "kelano86/reverse-video",
+      "url": "https://github.com/kelano86/reverse-video.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "video-sharingan",
+      "group": "reverse-engineering",
+      "repo": "nikolasfaria/video-sharingan",
+      "url": "https://github.com/nikolasfaria/video-sharingan.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "rea-video",
+      "group": "reverse-engineering",
+      "repo": "JuneYaooo/rea-video",
+      "url": "https://github.com/JuneYaooo/rea-video.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "reverse-motion-system",
+      "group": "reverse-engineering",
+      "repo": "timkoda/reverse-motion-system",
+      "url": "https://github.com/timkoda/reverse-motion-system.git",
+      "verification": "WEB_REACHABLE",
+      "ref": null
+    },
+    {
+      "id": "remotion-clone-video",
+      "group": "style-cloning",
+      "repo": "crafter-station/remotion-clone-video",
+      "url": "https://github.com/crafter-station/remotion-clone-video.git",
+      "verification": "WEB_REACHABLE",
+      "ref": null
+    },
+    {
+      "id": "motionclone",
+      "group": "style-cloning",
+      "repo": "PiPyL/motionclone",
+      "url": "https://github.com/PiPyL/motionclone.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "videoremake",
+      "group": "style-cloning",
+      "repo": "wyllieonchain/videoRemake",
+      "url": "https://github.com/wyllieonchain/videoRemake.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "claude-video-motion-remotion",
+      "group": "style-cloning",
+      "repo": "Clownlys/claude-video-motion-remotion",
+      "url": "https://github.com/Clownlys/claude-video-motion-remotion.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "hyperframes",
+      "group": "production",
+      "repo": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes.git",
+      "verification": "WEB_REACHABLE",
+      "ref": null
+    },
+    {
+      "id": "openmontage",
+      "group": "production",
+      "repo": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "remotion-video-template",
+      "group": "production",
+      "repo": "calcuforge/remotion-video-template",
+      "url": "https://github.com/calcuforge/remotion-video-template.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "remotion",
+      "group": "production",
+      "repo": "remotion-dev/remotion",
+      "url": "https://github.com/remotion-dev/remotion.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "marketing-videos",
+      "group": "production",
+      "repo": "sub-level/marketing-videos",
+      "url": "https://github.com/sub-level/marketing-videos.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "revideo",
+      "group": "production",
+      "repo": "midrender/revideo",
+      "url": "https://github.com/midrender/revideo.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "rev2d",
+      "group": "character",
+      "repo": "RevStudio/Rev2D",
+      "url": "https://github.com/RevStudio/Rev2D.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "rigby2d",
+      "group": "character",
+      "repo": "jaisurya-dev-art/rigby2d",
+      "url": "https://github.com/jaisurya-dev-art/rigby2d.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "animestudio",
+      "group": "character",
+      "repo": "denerFernandes/animeStudio",
+      "url": "https://github.com/denerFernandes/animeStudio.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "open-bone",
+      "group": "character",
+      "repo": "UXCentury/open-bone",
+      "url": "https://github.com/UXCentury/open-bone.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "motion-canvas",
+      "group": "motion",
+      "repo": "motion-canvas/motion-canvas",
+      "url": "https://github.com/motion-canvas/motion-canvas.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "animated-captions",
+      "group": "motion",
+      "repo": "remotion-dev/animated-captions",
+      "url": "https://github.com/remotion-dev/animated-captions.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "motion-lab",
+      "group": "motion",
+      "repo": "berlinify/motion-lab",
+      "url": "https://github.com/berlinify/motion-lab.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "awesome-video-as-code",
+      "group": "motion",
+      "repo": "voidforall/awesome-video-as-code",
+      "url": "https://github.com/voidforall/awesome-video-as-code.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "vieneu-tts",
+      "group": "audio",
+      "repo": "pnnbao97/VieNeu-TTS",
+      "url": "https://github.com/pnnbao97/VieNeu-TTS.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "whisperx",
+      "group": "audio",
+      "repo": "m-bain/whisperX",
+      "url": "https://github.com/m-bain/whisperX.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "rhubarb-lip-sync",
+      "group": "audio",
+      "repo": "DanielSWolf/rhubarb-lip-sync",
+      "url": "https://github.com/DanielSWolf/rhubarb-lip-sync.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "remotion-captioneer",
+      "group": "audio",
+      "repo": "neutral-Stage/remotion-captioneer",
+      "url": "https://github.com/neutral-Stage/remotion-captioneer.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    },
+    {
+      "id": "ffmpeg",
+      "group": "audio",
+      "repo": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg.git",
+      "verification": "CANDIDATE",
+      "ref": null
+    }
+  ]
+}
