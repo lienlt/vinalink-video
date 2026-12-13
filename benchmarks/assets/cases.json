@@ -1,0 +1,125 @@
+[
+  {
+    "id": "turn-front",
+    "kind": "turn",
+    "az": 0,
+    "el": 0,
+    "reference": "turnaround.jpeg",
+    "cell": 0
+  },
+  {
+    "id": "turn-three-quarter",
+    "kind": "turn",
+    "az": 45,
+    "el": 0,
+    "reference": "turnaround.jpeg",
+    "cell": 1
+  },
+  {
+    "id": "turn-side",
+    "kind": "turn",
+    "az": 90,
+    "el": 0,
+    "reference": "turnaround.jpeg",
+    "cell": 2
+  },
+  {
+    "id": "turn-back",
+    "kind": "turn",
+    "az": 180,
+    "el": 0,
+    "reference": "turnaround.jpeg",
+    "cell": 3
+  },
+  {
+    "id": "expression-neutral",
+    "kind": "expression",
+    "expression": "neutral",
+    "reference": "expressions.jpeg",
+    "cell": 0
+  },
+  {
+    "id": "expression-question",
+    "kind": "expression",
+    "expression": "question",
+    "reference": "expressions.jpeg",
+    "cell": 1
+  },
+  {
+    "id": "expression-focus",
+    "kind": "expression",
+    "expression": "focus",
+    "reference": "expressions.jpeg",
+    "cell": 2
+  },
+  {
+    "id": "expression-aha",
+    "kind": "expression",
+    "expression": "aha",
+    "reference": "expressions.jpeg",
+    "cell": 3
+  },
+  {
+    "id": "pose-point",
+    "kind": "pose",
+    "pose": "point",
+    "reference": "poses.jpeg",
+    "cell": 0
+  },
+  {
+    "id": "pose-present",
+    "kind": "pose",
+    "pose": "present",
+    "reference": "poses.jpeg",
+    "cell": 1
+  },
+  {
+    "id": "pose-question",
+    "kind": "pose",
+    "pose": "question",
+    "reference": "poses.jpeg",
+    "cell": 2
+  },
+  {
+    "id": "prop-strategyCard",
+    "kind": "prop",
+    "factory": "strategyCard",
+    "reference": "props.jpeg",
+    "cell": 0
+  },
+  {
+    "id": "prop-compass",
+    "kind": "prop",
+    "factory": "compass",
+    "reference": "props.jpeg",
+    "cell": 1
+  },
+  {
+    "id": "prop-aiUnit",
+    "kind": "prop",
+    "factory": "aiUnit",
+    "reference": "props.jpeg",
+    "cell": 2
+  },
+  {
+    "id": "prop-assetChip",
+    "kind": "prop",
+    "factory": "assetChip",
+    "reference": "props.jpeg",
+    "cell": 3
+  },
+  {
+    "id": "prop-contextContainer",
+    "kind": "prop",
+    "factory": "contextContainer",
+    "reference": "props.jpeg",
+    "cell": 4
+  },
+  {
+    "id": "prop-qualityGate",
+    "kind": "prop",
+    "factory": "qualityGate",
+    "reference": "props.jpeg",
+    "cell": 5
+  }
+]

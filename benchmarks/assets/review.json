@@ -1,0 +1,152 @@
+{
+  "status": "NOT_RUN",
+  "requiredCriteria": [
+    "silhouette",
+    "identity",
+    "geometry seams",
+    "material",
+    "pose or expression fidelity",
+    "mobile readability",
+    "originality"
+  ],
+  "scoreScale": "0–5 each; proposed threshold 4 each; reviewer must approve",
+  "cases": [
+    {
+      "id": "turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "pose-point",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "pose-present",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "pose-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-strategyCard",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-compass",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-aiUnit",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-assetChip",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-contextContainer",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "prop-qualityGate",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    }
+  ],
+  "lockRule": "All required samples for a component must be rendered and individually approved against the original reference; record source hashes, render hashes and reviewer. No automatic lock."
+}
