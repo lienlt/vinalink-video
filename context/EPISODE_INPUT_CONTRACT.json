@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "required": [
     "script.txt",
     "voice.wav"
@@ -16,7 +16,7 @@
   "defaults": {
     "channel": "VINALINK_ACADEMY",
     "format": "1080x1920",
-    "style": "INHERIT_CHANNEL_LOCK",
+    "style": "INHERIT_FIXED_NATIVE_ISOMETRIC",
     "production_mode": "NATIVE_WORKFLOW"
   },
   "validation": [
