@@ -1,5 +1,5 @@
 import {createStage3D} from '../../engines/motion-educator/kit/engine/stage3d.js';
-import {createStrategist,createProps} from '../../assets/components/index.mjs';
+import {createCharacter,createProps} from '../../assets/components/index.mjs';
 const cases=await (await fetch('./cases.json')).json();
 const c=cases.find(x=>x.id===new URLSearchParams(location.search).get('case'));
 if(!c)throw Error('Unknown case');
@@ -7,7 +7,7 @@ const space=createStage3D(document.querySelector('#space'),{rig:true,shadows:tru
 const T=space.THREE;
 let root,person;
 if(c.kind==='prop'){root=createProps(T)[c.factory]();}
-else{person=createStrategist(T);person.pose(c.pose??'neutral');person.expression(c.expression??'neutral');root=person.root;}
+else{person=createCharacter(T,c.character??'CHAR-01-STRATEGIST');person.pose(c.pose??'neutral');person.expression(c.expression??'neutral');root=person.root;}
 space.scene.add(root);
 root.updateMatrixWorld(true);
 const bounds=new T.Box3().setFromObject(root);

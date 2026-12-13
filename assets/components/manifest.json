@@ -36,6 +36,22 @@
         "flow",
         "threeLayers"
       ]
+    },
+    {
+      "id": "CHAR-02-SHORTCUT-SEEKER",
+      "factory": "createShortcutSeeker",
+      "type": "articulated procedural mesh",
+      "reference": "char02-hero.png",
+      "referenceStatus": "GENERATED_HERO_ONLY_PENDING_IMPORT",
+      "status": "PROTOTYPE_NOT_RENDERED"
+    },
+    {
+      "id": "CHAR-03-AI-UNIT",
+      "factory": "createAICharacter",
+      "type": "articulated procedural mesh",
+      "reference": "char03-sheet.png",
+      "referenceStatus": "GENERATED_SHEET_PENDING_IMPORT",
+      "status": "PROTOTYPE_NOT_RENDERED"
     }
   ],
   "limitations": [

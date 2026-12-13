@@ -61,6 +61,18 @@
       "original": "46011A92-4285-4D17-A857-F7E27EAD8D93(1).jpeg",
       "path": "scene-solution.jpeg",
       "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+    },
+    {
+      "id": "char02-hero",
+      "path": "char02-hero.png",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "PENDING_IMPORT"
+    },
+    {
+      "id": "char03-sheet",
+      "path": "char03-sheet.png",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "PENDING_IMPORT"
     }
   ]
 }

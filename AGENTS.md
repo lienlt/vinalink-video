@@ -6,3 +6,5 @@ Before production run python3 scripts/style_gate.py. If blocked, perform benchma
 Read context/VISUAL_IDENTITY.json and context/VISUAL_IDENTITY.md plus assets/visual-identity/manifest.json. Apply original Vinalink identity in brand workspace only. No source characters, source palette, source signature or source-specific camera grammar. Native baseline remains unchanged for comparison. Do not use missing reference files or claim runtime assets exist. Character, signature and camera motifs are optional according to story; do not impose them on every episode. Review brand identity on actual pilot before style approval.
 
 For original 3D asset prototyping read assets/components/README.md and manifest.json. Reuse these optional component factories via native stage3d.js in a workspace. Do not treat prototype meshes as approved identity assets; render and review first. No separate renderer.
+
+Read assets/components/CHARACTERS.md for three-character prototypes. Cast is optional. Use conflict of methods, not a stereotyped villain; either character may be correct. CHAR-03 reflects processing state. Run expanded 39-case native asset benchmark before approval.

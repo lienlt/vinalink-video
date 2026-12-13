@@ -1,2 +1,2 @@
 # Execution status
-NOT_RUN: current execution environment cannot resolve github.com and lacks native Three.js dependency. No images or scores fabricated. Static source adjustments only (foot height and expression controls); visual efficacy unverified. No component locked.
+39 cases defined, NOT_RUN. No native renders, no score, no asset lock. New reference PNGs pending import. CHAR-02 alternate views inferred from hero. Runtime and visual QA required.

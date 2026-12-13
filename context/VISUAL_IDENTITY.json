@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "name": "Vinalink Strategic Isometric",
   "status": "READY_FOR_REVIEW_NOT_RENDERED",
   "template": "isometric",
@@ -52,7 +52,7 @@
     ],
     "required_in_each_episode": false,
     "adaptation": "Create original isometric geometry/materials consistent with reference; do not paste flat reference into 3D scene or claim rig exists. Preserve distinguishing features across views. Simplify details at mobile scale.",
-    "runtime_asset_status": "NOT_BUILT"
+    "runtime_asset_status": "PROTOTYPE_NOT_RENDERED"
   },
   "colors": {
     "brand": {
@@ -266,5 +266,32 @@
     ],
     "no_claim": "No CHANNEL_LOCKED, production-ready or rig-ready without actual evidence"
   },
-  "asset_manifest": "../assets/visual-identity/manifest.json"
+  "asset_manifest": "../assets/visual-identity/manifest.json",
+  "character_system": {
+    "policy": "Optional cast selected by story; no mandatory conflict, no person is always right or wrong. Show conflict of methods, goals or evidence, not caricature.",
+    "characters": [
+      {
+        "id": "CHAR-01-STRATEGIST",
+        "role": "Kiến tạo giải pháp",
+        "factory": "createStrategist"
+      },
+      {
+        "id": "CHAR-02-SHORTCUT-SEEKER",
+        "role": "Đối trọng tư duy; thích thử nhanh, tò mò, có thể đúng hoặc sai",
+        "appearance": "tóc đen rối, kính đen, hoodie cam có dấu hai mũi tên trắng, quần navy, sneaker trắng cam, ba lô, tai nghe",
+        "factory": "createShortcutSeeker",
+        "reference": "char02-hero.png",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-03-AI-UNIT",
+        "role": "Thực thi và phản hồi theo đầu vào; không quyết định ai đúng",
+        "appearance": "khối trắng bo góc, màn hình navy, mắt cyan, vòng tai xanh, tay chân ngắn",
+        "factory": "createAICharacter",
+        "reference": "char03-sheet.png",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      }
+    ],
+    "interaction": "Same task and constraints; demonstrate method and consequences; allow counterexample and mutual learning."
+  }
 }

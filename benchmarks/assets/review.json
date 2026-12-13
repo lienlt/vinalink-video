@@ -146,6 +146,182 @@
       "defects": [],
       "renderSha256": null,
       "reviewer": null
+    },
+    {
+      "id": "char02-turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-pose-point",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-pose-present",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char02-pose-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-pose-analyze",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-pose-execute",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char03-pose-suggest",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
     }
   ],
   "lockRule": "All required samples for a component must be rendered and individually approved against the original reference; record source hashes, render hashes and reviewer. No automatic lock."

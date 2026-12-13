@@ -1,0 +1,15 @@
+# Three-character cast — prototype
+All three are original procedural Three.js assets using native space.THREE. Same mesh is used at all four angles, not separate front/side sprites. No skinned rig or exact sculpt. CHAR-02 hero is the only visual reference for that character; back, side and expressions are design hypotheses. CHAR-03 generated sheet is a reference, not a mesh. No logo copied from generated sheet; logo requires authorized vector asset.
+```js
+import {createCharacter,inspectionCamera} from './assets/components/index.mjs';
+const a=createCharacter(space.THREE,'CHAR-01-STRATEGIST');
+const b=createCharacter(space.THREE,'CHAR-02-SHORTCUT-SEEKER');
+const c=createCharacter(space.THREE,'CHAR-03-AI-UNIT');
+a.root.position.x=-2;b.root.position.x=2;
+space.scene.add(a.root,b.root,c.root);
+b.pose('question');b.expression('question');
+c.pose('analyze');c.setState('processing');
+// inspection only:
+Object.assign(space.cam,inspectionCamera('side'));
+```
+Each factory exposes root/head/torso/hips/arms/legs, pose(name,amount), expression(name). AI also has setState(idle/processing/blocked/success) and analyze/execute/suggest poses. Pose and expression are discrete prototypes, not facial blendshapes. Use native timeline for smooth transforms. Do not force cast into every episode. 
