@@ -1,0 +1,10 @@
+upstream/
+output/
+workspace/
+bootstrap-report.json
+.env
+.env.*
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
