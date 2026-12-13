@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "bank": "gestures",
+  "items": [
+    {
+      "id": "nod",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "blink",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "point",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "reach",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

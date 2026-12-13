@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "bank": "geometry",
+  "items": [
+    {
+      "id": "workbench",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "shelf",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "machine",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "door",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

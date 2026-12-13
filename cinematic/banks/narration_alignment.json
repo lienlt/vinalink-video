@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bank": "narration_alignment",
+  "items": [
+    {
+      "id": "word_timing",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

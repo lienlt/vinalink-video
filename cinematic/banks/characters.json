@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "bank": "characters",
+  "items": [
+    {
+      "status": "PROTOTYPE",
+      "id": "CHAR-01-STRATEGIST",
+      "color": "#142744",
+      "glasses": "#0284c7"
+    }
+  ]
+}

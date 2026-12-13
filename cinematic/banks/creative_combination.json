@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bank": "creative_combination",
+  "items": [
+    {
+      "id": "actor_world_action_camera",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

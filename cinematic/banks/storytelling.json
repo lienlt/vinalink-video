@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bank": "storytelling",
+  "items": [
+    {
+      "id": "hook_setting_escalation_pivot_payoff",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "bank": "overlays",
+  "items": [
+    {
+      "id": "caption",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "evidence",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "label",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "bank": "art_direction",
+  "items": [
+    {
+      "id": "brand_consistency",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "functional_color",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

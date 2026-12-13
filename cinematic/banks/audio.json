@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "bank": "audio",
+  "items": [
+    {
+      "id": "voice_alignment",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "music_ducking",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "event_sfx",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

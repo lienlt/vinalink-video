@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "bank": "camera",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "wide",
+      "from": [
+        6,
+        4,
+        8
+      ],
+      "to": [
+        5.4,
+        3.5,
+        7
+      ],
+      "look": [
+        0,
+        1.2,
+        0
+      ]
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "medium",
+      "from": [
+        3.8,
+        2.6,
+        5.5
+      ],
+      "to": [
+        3.4,
+        2.4,
+        5
+      ],
+      "look": [
+        0,
+        1.5,
+        0.5
+      ]
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "insert",
+      "from": [
+        2.8,
+        2.8,
+        4.6
+      ],
+      "to": [
+        2.5,
+        2.6,
+        4.2
+      ],
+      "look": [
+        0.3,
+        1.3,
+        0.55
+      ]
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "reaction",
+      "from": [
+        -3,
+        2.6,
+        5.8
+      ],
+      "to": [
+        -3,
+        2.6,
+        5.4
+      ],
+      "look": [
+        -0.2,
+        1.4,
+        0.5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "bank": "lighting",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "day",
+      "color": "#fff2d6",
+      "intensity": 2.8
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "golden",
+      "color": "#ffd19a",
+      "intensity": 2.8
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "dramatic",
+      "color": "#b6d2ff",
+      "intensity": 1.4
+    }
+  ]
+}

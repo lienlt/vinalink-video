@@ -43,7 +43,9 @@
         ]
       },
       "light": "day",
-      "line": "Mỗi lần hỏi AI, bạn lại phải giải thích từ đầu."
+      "line": "Mỗi lần hỏi AI, bạn lại phải giải thích từ đầu.",
+      "performance": "approach",
+      "cameraPreset": "wide"
     },
     {
       "id": "S2",
@@ -78,7 +80,9 @@
         ]
       },
       "light": "dramatic",
-      "line": "Vấn đề nằm ở bộ phận lưu ngữ cảnh còn thiếu."
+      "line": "Vấn đề nằm ở bộ phận lưu ngữ cảnh còn thiếu.",
+      "performance": "investigate",
+      "cameraPreset": "medium"
     },
     {
       "id": "S3",
@@ -113,7 +117,9 @@
         ]
       },
       "light": "day",
-      "line": "Lưu các quyết định vào một tài sản dùng chung."
+      "line": "Lưu các quyết định vào một tài sản dùng chung.",
+      "performance": "solve",
+      "cameraPreset": "insert"
     },
     {
       "id": "S4",
@@ -148,7 +154,9 @@
         ]
       },
       "light": "golden",
-      "line": "Tạo một lần, tái sử dụng cho những lần sau."
+      "line": "Tạo một lần, tái sử dụng cho những lần sau.",
+      "performance": "payoff",
+      "cameraPreset": "reaction"
     }
   ]
 }

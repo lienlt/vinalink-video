@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "bank": "secondary_motion",
+  "items": [
+    {
+      "id": "dust",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "paper_flow",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "indicator_pulse",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

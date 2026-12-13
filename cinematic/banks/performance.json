@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "bank": "performance",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "approach",
+      "action": "walk"
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "investigate",
+      "action": "inspect"
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "solve",
+      "action": "install"
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "payoff",
+      "action": "celebrate"
+    }
+  ]
+}

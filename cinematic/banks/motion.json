@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "bank": "motion",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "walk_cycle",
+      "stride": 0.65,
+      "bob": 0.045
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "idle_life",
+      "amplitude": 0.015,
+      "frequency": 3,
+      "blinkPeriod": 101,
+      "blinkFrames": 4
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "install_ease",
+      "start": 0.18,
+      "duration": 0.62
+    }
+  ]
+}

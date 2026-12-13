@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "bank": "materials",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "floor",
+      "color": "#d5e0ed"
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "wall",
+      "color": "#eaf0f8"
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "ink",
+      "color": "#142744",
+      "opacity": 0.45
+    }
+  ]
+}

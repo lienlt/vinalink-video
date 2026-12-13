@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "bank": "props",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "CONTEXT_MACHINE",
+      "position": [
+        0.65,
+        0,
+        0
+      ]
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "CONTEXT_MODULE",
+      "from": [
+        -0.65,
+        1.15,
+        1.3
+      ],
+      "to": [
+        0.65,
+        1.05,
+        0.54
+      ]
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "PAPER_OUTPUT",
+      "count": 5
+    }
+  ]
+}

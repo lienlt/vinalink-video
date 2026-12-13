@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "bank": "style",
+  "items": [
+    {
+      "id": "cinematic_knowledge_world",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "mechanism_visualization",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "editorial_evidence",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

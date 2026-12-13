@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "bank": "quality",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "shot_max",
+      "frames": 90
+    },
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "fps",
+      "value": 30
+    },
+    {
+      "status": "SPEC_ONLY",
+      "id": "freeze",
+      "seconds": 0.4
+    },
+    {
+      "status": "SPEC_ONLY",
+      "id": "audio",
+      "lufs": -14,
+      "truePeak": -1
+    }
+  ]
+}

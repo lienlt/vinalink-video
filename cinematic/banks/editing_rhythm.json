@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "bank": "editing_rhythm",
+  "items": [
+    {
+      "id": "hook_fast",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "explain_hold",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    },
+    {
+      "id": "payoff_pause",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "bank": "set_pieces",
+  "items": [
+    {
+      "id": "machine_install",
+      "status": "SPEC_ONLY",
+      "acceptance": "Implement, render, review and verify rights before production use."
+    }
+  ]
+}

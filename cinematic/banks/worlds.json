@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "bank": "worlds",
+  "items": [
+    {
+      "status": "PROTOTYPE",
+      "id": "AI_WORKSHOP",
+      "props": [
+        "CONTEXT_MACHINE",
+        "CONTEXT_MODULE",
+        "PAPER_OUTPUT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "bank": "identity",
+  "items": [
+    {
+      "status": "IMPLEMENTED_UNTESTED",
+      "id": "VA",
+      "palette": {
+        "navy": "#142744",
+        "blue": "#1E409A",
+        "red": "#DA1F28",
+        "surface": "#F5F6F8",
+        "white": "#FFFFFF"
+      },
+      "font": "Be Vietnam Pro"
+    }
+  ]
+}

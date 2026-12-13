@@ -1,0 +1,2 @@
+# Cinematic banks v2 alpha
+11 banks describe existing alpha implementation; only characters, worlds, actions, performance, camera, lighting, materials and props are loaded by the browser runtime. Identity, motion and quality records document existing defaults, not independent runtime adapters. 28 additional banks are SPEC_ONLY. No visual asset approval or source baseline render. The old v1.2 ZIP is not imported; do not interpret these counts as migration of 253 assets. Test commands: npm test; npm run preview. Manual review required.
