@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "engines": [
+    {
+      "id": "motion-educator",
+      "repo": "zeative/motion-educator",
+      "sha": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd",
+      "role": "PRIMARY",
+      "entry": "SKILL.md",
+      "license": "MIT",
+      "status": "PINNED_NOT_RENDERED"
+    },
+    {
+      "id": "claude-animated-shorts",
+      "repo": "EssouliAnas/claude-animated-shorts",
+      "sha": "772f51f425fcc9e17f205d454946efe035134e6f",
+      "role": "CHARACTER_FILM",
+      "entry": "SKILL.md",
+      "license": "MIT",
+      "status": "PINNED_NOT_RENDERED"
+    },
+    {
+      "id": "mg-styles-15",
+      "repo": "Vincentwei1021/mg-styles-15",
+      "sha": "16afcb761f071b735852cdbb7de1231239123766",
+      "role": "MOTION_REFERENCE",
+      "entry": "README.md",
+      "license": "MIT",
+      "status": "PINNED_NOT_RENDERED"
+    }
+  ]
+}

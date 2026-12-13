@@ -1,0 +1,22 @@
+{
+  "channel": "Vinalink Academy",
+  "language": "vi-VN",
+  "purpose": "Giúp marketer hiểu và ứng dụng AI trong công việc",
+  "palette": {
+    "navy": "#142744",
+    "blue": "#1E409A",
+    "red": "#DA1F28",
+    "white": "#FFFFFF",
+    "surface": "#F5F6F8"
+  },
+  "font": "Be Vietnam Pro",
+  "style": "Visual Thinking Animation",
+  "character": "CHAR-01-STRATEGIST",
+  "status": "DRAFT_MINIMAL_CONTEXT_NOT_FULL_8_DOCUMENT_PACK",
+  "principles": [
+    "Show mechanisms through objects and actions",
+    "Avoid repeated document cards",
+    "Keep evidence exact",
+    "Use native golden frames before brand adaptation"
+  ]
+}

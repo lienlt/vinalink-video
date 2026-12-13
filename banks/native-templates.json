@@ -1,0 +1,123 @@
+{
+  "source": {
+    "id": "motion-educator",
+    "repo": "zeative/motion-educator",
+    "sha": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd",
+    "role": "PRIMARY",
+    "entry": "SKILL.md"
+  },
+  "items": [
+    {
+      "id": "cutaway",
+      "intent": "mechanism",
+      "upstreamStatus": "ready",
+      "path": "templates/cutaway",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "glass",
+      "intent": "AI systems",
+      "upstreamStatus": "ready",
+      "path": "templates/glass",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "cosmos",
+      "intent": "abstract scale",
+      "upstreamStatus": "ready",
+      "path": "templates/cosmos",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "micro",
+      "intent": "concept world",
+      "upstreamStatus": "ready",
+      "path": "templates/micro",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "stickman",
+      "intent": "human situations",
+      "upstreamStatus": "ready",
+      "path": "templates/stickman",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "clay",
+      "intent": "tactile metaphors",
+      "upstreamStatus": "ready",
+      "path": "templates/clay",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "paper",
+      "intent": "evidence",
+      "upstreamStatus": "concept",
+      "path": "templates/paper",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "chalkboard",
+      "intent": "explain",
+      "upstreamStatus": "concept",
+      "path": "templates/chalkboard",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "blueprint",
+      "intent": "architecture",
+      "upstreamStatus": "concept",
+      "path": "templates/blueprint",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "isometric",
+      "intent": "workflow",
+      "upstreamStatus": "ready",
+      "path": "templates/isometric",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "pixel",
+      "intent": "digital metaphor",
+      "upstreamStatus": "ready",
+      "path": "templates/pixel",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "whiteboard",
+      "intent": "instruction",
+      "upstreamStatus": "concept",
+      "path": "templates/whiteboard",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "watercolour",
+      "intent": "story",
+      "upstreamStatus": "concept",
+      "path": "templates/watercolour",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "neon",
+      "intent": "data flow",
+      "upstreamStatus": "concept",
+      "path": "templates/neon",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "comic",
+      "intent": "story",
+      "upstreamStatus": "concept",
+      "path": "templates/comic",
+      "localStatus": "NOT_RENDERED"
+    },
+    {
+      "id": "lowpoly",
+      "intent": "world",
+      "upstreamStatus": "concept",
+      "path": "templates/lowpoly",
+      "localStatus": "NOT_RENDERED"
+    }
+  ]
+}

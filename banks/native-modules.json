@@ -1,0 +1,64 @@
+{
+  "items": [
+    {
+      "engine": "motion-educator",
+      "path": "kit/engine/look.js",
+      "role": "template look",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/engine/ink.js",
+      "role": "drawn motion",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/engine/clay.js",
+      "role": "clay animation",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/tools/storyboard.mjs",
+      "role": "storyboard",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/tools/lookmatch.mjs",
+      "role": "golden comparison",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/audio/voice.mjs",
+      "role": "voice timing",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/tools/render.mjs",
+      "role": "render",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "motion-educator",
+      "path": "kit/tools/make.mjs",
+      "role": "finish",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "claude-animated-shorts",
+      "path": "studio/src/videos/bridge",
+      "role": "native character film",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    },
+    {
+      "engine": "mg-styles-15",
+      "path": "demos",
+      "role": "native motion examples",
+      "status": "SOURCE_REFERENCE_NOT_RENDERED"
+    }
+  ]
+}
