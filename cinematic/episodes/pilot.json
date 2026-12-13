@@ -1,0 +1,154 @@
+{
+  "id": "VA-PILOT-01",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "actor": {
+    "id": "CHAR-01-STRATEGIST",
+    "color": "#142744",
+    "glasses": "#0284c7"
+  },
+  "world": "AI_WORKSHOP",
+  "shots": [
+    {
+      "id": "S1",
+      "frames": 90,
+      "kind": "wide",
+      "action": "walk",
+      "from": [
+        -2.6,
+        0,
+        1.3
+      ],
+      "to": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "camera": {
+        "from": [
+          6,
+          4,
+          8
+        ],
+        "to": [
+          5.4,
+          3.5,
+          7
+        ],
+        "look": [
+          0,
+          1.2,
+          0
+        ]
+      },
+      "light": "day",
+      "line": "Mỗi lần hỏi AI, bạn lại phải giải thích từ đầu."
+    },
+    {
+      "id": "S2",
+      "frames": 90,
+      "kind": "medium",
+      "action": "inspect",
+      "from": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "to": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "camera": {
+        "from": [
+          3.8,
+          2.6,
+          5.5
+        ],
+        "to": [
+          3.4,
+          2.4,
+          5
+        ],
+        "look": [
+          0,
+          1.5,
+          0.5
+        ]
+      },
+      "light": "dramatic",
+      "line": "Vấn đề nằm ở bộ phận lưu ngữ cảnh còn thiếu."
+    },
+    {
+      "id": "S3",
+      "frames": 90,
+      "kind": "insert",
+      "action": "install",
+      "from": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "to": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "camera": {
+        "from": [
+          2.8,
+          2.8,
+          4.6
+        ],
+        "to": [
+          2.5,
+          2.6,
+          4.2
+        ],
+        "look": [
+          0.3,
+          1.3,
+          0.55
+        ]
+      },
+      "light": "day",
+      "line": "Lưu các quyết định vào một tài sản dùng chung."
+    },
+    {
+      "id": "S4",
+      "frames": 90,
+      "kind": "reaction",
+      "action": "celebrate",
+      "from": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "to": [
+        -1.1,
+        0,
+        1.3
+      ],
+      "camera": {
+        "from": [
+          -3,
+          2.6,
+          5.8
+        ],
+        "to": [
+          -3,
+          2.6,
+          5.4
+        ],
+        "look": [
+          -0.2,
+          1.4,
+          0.5
+        ]
+      },
+      "light": "golden",
+      "line": "Tạo một lần, tái sử dụng cho những lần sau."
+    }
+  ]
+}

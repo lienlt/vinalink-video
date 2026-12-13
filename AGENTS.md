@@ -1,0 +1,2 @@
+# Vinalink video production
+Use cinematic/ as the current alpha runtime. Do not claim production quality until a full film is reviewed. Preserve the channel identity and approved assets; character in pilot is a placeholder. For each film approve script, align recorded speech, author episode JSON, validate, render stills, review, render motion, mix, QA, publish. Never substitute engines silently. The 28 upstream candidates are research inputs, not installed dependencies. Avoid copying reference frames or unlicensed assets. Read cinematic/README.md and cinematic/upstream.json.

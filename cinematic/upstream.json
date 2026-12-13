@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/mromidev/claude-animated-shorts",
+  "commit": "e3b817b6afc6cd413466d43f11ba31209e034bbf",
+  "role": "REFERENCE_IMPLEMENTATION",
+  "status": "SOURCE_INSPECTED_NOT_RUN",
+  "license": "MIT per upstream README; verify LICENSE before reuse",
+  "modules": [
+    "templates/bridge/Bridge.tsx",
+    "templates/bridge/world.ts",
+    "templates/bridge/story.ts",
+    "templates/bridge/cast.ts",
+    "templates/bridge/toon.ts",
+    "templates/bridge/paint.ts",
+    "templates/bridge/ink.ts",
+    "templates/bridge/lensblur.ts",
+    "templates/bridge/grade.ts",
+    "templates/bridge/lights.ts",
+    "templates/bridge/shade.ts",
+    "templates/bridge/cardshade.ts",
+    "templates/bridge/build.ts"
+  ]
+}
