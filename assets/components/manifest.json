@@ -1,0 +1,47 @@
+{
+  "status": "PROTOTYPE_NOT_RENDERED",
+  "engine": "motion-educator",
+  "native_api": "kit/engine/stage3d.js",
+  "axis": "Y_UP_Z_FORWARD",
+  "components": [
+    {
+      "id": "CHAR-01-STRATEGIST",
+      "factory": "createStrategist",
+      "type": "articulated procedural mesh",
+      "reference": [
+        "neutral",
+        "turnaround",
+        "expressions",
+        "poses",
+        "hero"
+      ]
+    },
+    {
+      "id": "PROPS",
+      "factory": "createProps",
+      "members": [
+        "compass",
+        "strategyCard",
+        "aiUnit",
+        "assetChip",
+        "contextContainer",
+        "qualityGate"
+      ]
+    },
+    {
+      "id": "WORLD",
+      "factory": "createWorld",
+      "members": [
+        "platform",
+        "flow",
+        "threeLayers"
+      ]
+    }
+  ],
+  "limitations": [
+    "No exact sculpt",
+    "No skinned or facial rig",
+    "No rendered approval",
+    "2D references still pending repository import"
+  ]
+}

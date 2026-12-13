@@ -1,0 +1,11 @@
+import {C,factory} from './identity.mjs';
+export function createProps(THREE){
+ const {group,box,ell,ring,rod}=factory(THREE);
+ function compass(){const g=group(null);ell(g,0,.09,0,.50,.09,.50,C.navy);const r=ring(g,0,.19,0,.42,.026,C.strategy);r.rotation.x=-Math.PI/2;for(let i=0;i<4;i++){const a=i*Math.PI/2;rod(g,[Math.sin(a)*.30,.19,Math.cos(a)*.30],[Math.sin(a)*.37,.19,Math.cos(a)*.37],.015,C.white);}const needle=group(g,0,.20,0);rod(needle,[0,0,-.30],[0,0,.30],.045,C.strategy);ell(needle,0,0,0,.07,.04,.07,C.white);g.userData.needle=needle;return g;}
+ function strategyCard(){const g=group(null);box(g,0,.75,0,1.04,1.50,.12,C.strategy);box(g,0,.75,.073,.92,1.38,.035,C.white);for(let i=0;i<3;i++)box(g,0,1.16-i*.42,.105,.76,.30,.035,i===0?C.execution:i===1?C.red:C.asset);for(let i=0;i<3;i++)box(g,-.22+i*.22,.31+i*.04,.15,.12,.11+i*.08,.03,C.white);return g;}
+ function aiUnit(){const g=group(null);box(g,0,.43,0,1.25,.86,.94,C.navy);box(g,0,.54,.48,1.08,.45,.035,C.white);box(g,0,.54,.51,.80,.21,.035,C.execution);box(g,0,.87,0,.76,.035,.37,C.execution);box(g,0,.12,.65,.70,.08,.48,C.surface);return g;}
+ function assetChip(){const g=group(null);box(g,0,.50,0,.90,1,.16,C.asset);for(let i=0;i<3;i++)box(g,-.23+i*.23,.09,.10,.10,.22,.05,C.strategy);for(let i=0;i<3;i++)box(g,0,.42+i*.17,.10,.53,.09,.035,C.white);return g;}
+ function contextContainer(level=.6){const g=group(null);box(g,0,.08,0,1.2,.16,.85,C.blue);for(const s of [-1,1])box(g,s*.56,.36,0,.08,.56,.85,C.surface);box(g,0,.36,-.39,1.2,.56,.08,C.surface);for(let i=0;i<8;i++)box(g,-.46+i*.13,.23,.43,.10,.16,.04,i<Math.round(Math.max(0,Math.min(1,level))*8)?C.execution:0xcbd5e1);return g;}
+ function qualityGate(passed=2){const g=group(null);box(g,0,.67,0,1.35,1.34,.14,C.navy);box(g,0,.67,.08,1.23,1.22,.04,C.white);for(let i=0;i<3;i++){const y=1.04-i*.36,c=i<passed?C.asset:C.red;ell(g,-.43,y,.13,.105,.105,.025,c);if(i<passed){rod(g,[-.48,y,.16],[-.44,y-.04,.16],.018,C.white);rod(g,[-.44,y-.04,.16],[-.37,y+.045,.16],.018,C.white);}else{rod(g,[-.48,y-.05,.16],[-.38,y+.05,.16],.016,C.white);rod(g,[-.48,y+.05,.16],[-.38,y-.05,.16],.016,C.white);}box(g,.14,y,.13,.66,.07,.03,0x94a3b8);}return g;}
+ return {compass,strategyCard,aiUnit,assetChip,contextContainer,qualityGate};
+}
