@@ -1,25 +1,19 @@
-# Vinalink Native Video Factory
-Motion Educator is the primary engine. Claude Animated Shorts and MG Styles 15 are independent secondary engines. All pinned by full commit SHA. Old self-written cinematic code and banks preserved under legacy/cinematic, not the production path.
-
-## Clone and initialize
+# Vinalink Native Video Factory — Context v2.0
+Primary engine Motion Educator; secondary engines remain separately pinned. Native source and renderer preserved. Read AGENTS.md and context/CONTEXT_AUTHORITY.md.
+## Setup
 ```sh
 git clone https://github.com/lienlt/vinalink-video.git
 cd vinalink-video
-python3 bootstrap.py
+python3 bootstrap.py --primary-only
 ```
-This fetches native code only. To fetch the primary alone use --primary-only. Inspect native setup scripts and licenses before executing. No automatic paid calls.
+Inspect source setup, dependency and asset licenses. Follow native README and SKILL.md for Node, Python, FFmpeg, Playwright and workspace dependencies. No automatic paid calls.
+## Benchmark first
+Read benchmarks/README.md. Current style PENDING_BENCHMARK, preferred candidate micro. No production style approved. Run:
 ```sh
-cd engines/motion-educator
-npm install
-npm install -D playwright
-npx playwright install chromium
-node kit/tools/doctor.mjs
-npm test
+python3 scripts/style_gate.py
 ```
-Follow native README for Python/numpy, FFmpeg, graphics and audio prerequisites. Review audio library rights before bash kit/audio/fetch.sh. Then follow SKILL.md. Open Claude Code at repository root and ask for a Vietnamese Vinalink film. Use native storyboard, reference checks and render tools. For a new workspace:
-```sh
-node engines/motion-educator/kit/tools/new.mjs workspace ai-context --template glass --portrait
-```
-From workspace install dependencies following upstream instructions, author storyboard and film, then run native storyboard/render/lookmatch/make/check commands as documented. Do not confuse scaffold with finished video.
+Expected initial result HOLD. Benchmark original source and Vietnamese pilot, obtain human approval, update registry and lock. Gate checks metadata only, not video quality.
+## Episode production after approval
+Supply script.txt and voice.wav, plus sources.json when needed. Open Claude Code in repo root, ask it to follow AGENTS.md and native workflow. It must select the locked default template, generate storyboard from narration, review rendered stills, render and verify. Technical brief directions are advisory. No legacy renderer.
 ## Status
-Pinned source integration only; upstream clone, dependency install, native sample render, Vietnamese adaptation, visual approval and commercial dependency review have not been run. See docs/QUALITY.md. Legacy archives are not approved production assets.
+Context policy implemented; native setup, render, style approval and end-to-end production remain NOT_RUN.

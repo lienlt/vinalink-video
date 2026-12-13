@@ -1,0 +1,29 @@
+{
+  "version": "2.0",
+  "status": "PENDING_BENCHMARK",
+  "engine": "motion-educator",
+  "engine_commit": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd",
+  "preferred_candidate": "micro",
+  "benchmark_candidates": [
+    "micro",
+    "isometric",
+    "stickman",
+    "cutaway",
+    "glass"
+  ],
+  "default_template": null,
+  "approved_templates": [],
+  "allow_concept_templates_in_production": false,
+  "allow_unapproved_custom_style": false,
+  "allow_episode_style_override": false,
+  "benchmark_mode_allowed": true,
+  "production_requires": [
+    "native_render",
+    "native_fidelity_review",
+    "brand_pilot_render",
+    "human_approval",
+    "rights_review"
+  ],
+  "approval_records": "../benchmarks/approved-styles.json",
+  "note": "Candidate is not an approved default. Benchmark outputs are not production releases."
+}

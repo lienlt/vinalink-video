@@ -1,0 +1,39 @@
+{
+  "version": "2.0",
+  "source_manifest": "../engines.lock.json",
+  "primary": {
+    "engine": "motion-educator",
+    "entry": "engines/motion-educator/SKILL.md",
+    "commit": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd"
+  },
+  "secondary": {
+    "policy": "Explicit selection and independent benchmark/approval required; no automatic cross-engine mixing",
+    "engines": [
+      "claude-animated-shorts",
+      "mg-styles-15"
+    ]
+  },
+  "preserve": [
+    "native renderer",
+    "native template implementation",
+    "native skill and references",
+    "native storyboard and timing contracts",
+    "native QA utilities"
+  ],
+  "workflow": [
+    "validate input and facts",
+    "verify native environment and source baseline",
+    "select locked template",
+    "follow native voice alignment and storyboard workflow",
+    "approve storyboard and rendered stills",
+    "render with native tools",
+    "verify motion audio and output"
+  ],
+  "prohibited": [
+    "legacy/cinematic production",
+    "replacement renderer",
+    "unapproved template remix",
+    "invented PASS"
+  ],
+  "status": "PINNED_NOT_RENDERED"
+}

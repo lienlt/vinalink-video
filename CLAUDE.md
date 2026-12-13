@@ -1,2 +1,2 @@
-# Vinalink
-Read AGENTS.md first. Use the native Motion Educator skill and its kit, not the legacy prototype.
+# Vinalink Native Context v2.0
+Read AGENTS.md and the authoritative context files. Follow the native workflow. Run the style gate before production; if no style is approved, benchmark only.

@@ -1,0 +1,32 @@
+{
+  "version": "2.0",
+  "channel_id": "VINALINK_ACADEMY",
+  "display_name": "Vinalink Academy",
+  "language": "vi-VN",
+  "positioning": "Giáo dục ứng dụng AI vào Marketing và công việc",
+  "promise": "Hiểu bản chất, biết cách áp dụng vào việc thật",
+  "purpose": "Chuyển nhận thức thành năng lực thực hành",
+  "brand": {
+    "palette": {
+      "navy": "#142744",
+      "blue": "#1E409A",
+      "red": "#DA1F28",
+      "white": "#FFFFFF",
+      "surface": "#F5F6F8"
+    },
+    "font": "Be Vietnam Pro",
+    "application": "Adapt native template only after source baseline; validate contrast and Vietnamese glyphs. Preserve native shading, texture and motion."
+  },
+  "format_default": {
+    "width": 1080,
+    "height": 1920
+  },
+  "creative_direction": "Visual Thinking Animation",
+  "character_policy": {
+    "candidate": "CHAR-01-STRATEGIST",
+    "status": "NOT_APPROVED_ASSET",
+    "required": false
+  },
+  "signature_policy": "Do not add personal handle or logo unless explicitly authorized for the channel or episode.",
+  "status": "DRAFT_CHANNEL_POLICY"
+}

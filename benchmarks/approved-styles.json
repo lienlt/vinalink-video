@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "status": "NOT_RUN",
+  "records": [],
+  "required_record_fields": [
+    "engine_commit",
+    "template",
+    "native_render_path",
+    "native_review",
+    "brand_pilot_path",
+    "golden_frame_paths",
+    "rights_review",
+    "reviewer",
+    "approval_date",
+    "decision"
+  ],
+  "note": "Empty registry intentionally blocks production. Human approval required; no automatic promotion."
+}

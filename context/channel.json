@@ -10,13 +10,22 @@
     "surface": "#F5F6F8"
   },
   "font": "Be Vietnam Pro",
-  "style": "Visual Thinking Animation",
-  "character": "CHAR-01-STRATEGIST",
-  "status": "DRAFT_MINIMAL_CONTEXT_NOT_FULL_8_DOCUMENT_PACK",
+  "style": "Visual Thinking Animation (direction only; template pending benchmark)",
+  "character": null,
+  "status": "SUPERSEDED_COMPATIBILITY_INDEX",
   "principles": [
     "Show mechanisms through objects and actions",
     "Avoid repeated document cards",
     "Keep evidence exact",
     "Use native golden frames before brand adaptation"
+  ],
+  "authoritative_files": [
+    "CHANNEL_IDENTITY.json",
+    "AUDIENCE_CONTEXT.json",
+    "CREATIVE_PRINCIPLES.md",
+    "CHANNEL_STYLE_LOCK.json",
+    "NATIVE_WORKFLOW_LOCK.json",
+    "EPISODE_INPUT_CONTRACT.json",
+    "CONTEXT_AUTHORITY.md"
   ]
 }

@@ -1,0 +1,28 @@
+{
+  "status": "PROPOSED_FROM_CHANNEL_POSITIONING",
+  "primary": {
+    "segments": [
+      "Marketer",
+      "Nhân sự làm nội dung, SEO và Digital Marketing",
+      "Người làm việc văn phòng muốn ứng dụng AI"
+    ],
+    "knowledge": "Không giả định biết lập trình",
+    "needs": [
+      "Hiểu cơ chế AI",
+      "Áp dụng vào tác vụ thật",
+      "Phân biệt lời quảng cáo với bằng chứng"
+    ]
+  },
+  "desired_effects": [
+    "Tự liên hệ",
+    "Hiểu đúng bản chất",
+    "Nhận ra điểm cần thay đổi",
+    "Biết một hành động khả thi"
+  ],
+  "language_rules": [
+    "Tiếng Việt tự nhiên",
+    "Giải thích thuật ngữ khó bằng ngôn ngữ đơn giản",
+    "Không thêm dữ kiện chưa xác minh",
+    "Không tự sửa lời thoại đã duyệt"
+  ]
+}

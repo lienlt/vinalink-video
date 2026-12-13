@@ -1,0 +1,58 @@
+{
+  "version": "2.0",
+  "required": [
+    "script.txt",
+    "voice.wav"
+  ],
+  "conditional": {
+    "sources.json": "Required when external factual claims or statistics need supporting evidence; may be supplied as an equivalent source manifest."
+  },
+  "optional": [
+    "episode_goal",
+    "mandatory_visual",
+    "excluded_visuals",
+    "slug"
+  ],
+  "defaults": {
+    "channel": "VINALINK_ACADEMY",
+    "format": "1080x1920",
+    "style": "INHERIT_CHANNEL_LOCK",
+    "production_mode": "NATIVE_WORKFLOW"
+  },
+  "validation": [
+    "script is nonempty and approved for production",
+    "voice is decodable and corresponds to script",
+    "timing is measured from actual voice; no estimated timestamps treated as final",
+    "facts and rights checked before release",
+    "style lock permits production"
+  ],
+  "legacy_brief_policy": {
+    "extract": [
+      "script_verbatim",
+      "sources",
+      "semantic intent",
+      "material reveal order",
+      "explicit user-approved mandatory constraints"
+    ],
+    "advisory_only": [
+      "channel_world_rule",
+      "episode_visual_bible",
+      "visual_hook_frame_1",
+      "two_track_storyboard",
+      "camera_spec",
+      "action_and_blocking",
+      "motion_state",
+      "staging_3_planes",
+      "sync_anchors",
+      "thumbnail_pack"
+    ],
+    "on_conflict": "Record conflict; regenerate technical direction using native workflow. If user explicitly requires incompatible style, hold for a channel-level change instead of silently overriding."
+  },
+  "outputs": [
+    "native storyboard",
+    "voice alignment",
+    "rendered review stills",
+    "reviewed film",
+    "QA record"
+  ]
+}
