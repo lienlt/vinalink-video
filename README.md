@@ -1,4 +1,4 @@
-# Vinalink Native Video Factory — Context v2.1
+# Vinalink Native Video Factory — Context v2.2
 Primary engine Motion Educator; secondary engines remain separately pinned. Native source and renderer preserved. Read AGENTS.md and context/CONTEXT_AUTHORITY.md.
 ## Setup
 ```sh
@@ -17,3 +17,6 @@ Expected initial result HOLD. Benchmark original source and Vietnamese pilot, ob
 Supply script.txt and voice.wav, plus sources.json when needed. Open Claude Code in repo root, ask it to follow AGENTS.md and native workflow. It must use native Isometric exclusively (--template isometric --portrait), generate storyboard from narration, review rendered stills, render and verify. Technical brief directions are advisory. No legacy renderer.
 ## Status
 Context policy implemented; native setup, render, style approval and end-to-end production remain NOT_RUN.
+
+## Original identity
+Read context/VISUAL_IDENTITY.md and JSON; references listed in assets/visual-identity/manifest.json. Reference images must be imported separately if absent. No runtime model or rig exists yet. Native Isometric is the sole template; brand-specific characters, colors, signatures and camera intent are original.

@@ -1,0 +1,270 @@
+{
+  "version": "1.0",
+  "name": "Vinalink Strategic Isometric",
+  "status": "READY_FOR_REVIEW_NOT_RENDERED",
+  "template": "isometric",
+  "inheritance": {
+    "reuse": [
+      "native engine",
+      "native skill",
+      "native workflow",
+      "generic isometric projection and rendering",
+      "generic animation techniques",
+      "QA tools"
+    ],
+    "exclude": [
+      "source characters",
+      "source palette",
+      "source visual signature",
+      "source-specific camera grammar",
+      "source scene compositions",
+      "source reference images as production assets"
+    ],
+    "baseline_exception": "Unmodified upstream benchmark only, never release as Vinalink"
+  },
+  "character": {
+    "id": "CHAR-01-STRATEGIST",
+    "references": [
+      "neutral",
+      "turnaround",
+      "expressions",
+      "poses",
+      "hero"
+    ],
+    "role": "Chuyên gia hướng dẫn, khám phá và giải quyết vấn đề",
+    "appearance": {
+      "hair": "bob ngang vai nâu đỏ, rẽ lệch",
+      "eyes": "tím sẫm",
+      "glasses": "gọng xanh dương bo góc, dùng ảnh neutral làm chuẩn; ảnh hero gọng tròn khác là biến thể không chuẩn",
+      "clothes": "blazer navy tay xắn, áo trắng, quần navy, thắt lưng đen, sneaker trắng",
+      "accessories": "khuyên tai vòng bạc, đồng hồ đen, huy hiệu la bàn vàng bên ngực trái"
+    },
+    "expressions": [
+      "bình tĩnh",
+      "băn khoăn",
+      "tập trung",
+      "nhận ra giải pháp"
+    ],
+    "poses": [
+      "chỉ dẫn",
+      "trình bày",
+      "đặt câu hỏi"
+    ],
+    "required_in_each_episode": false,
+    "adaptation": "Create original isometric geometry/materials consistent with reference; do not paste flat reference into 3D scene or claim rig exists. Preserve distinguishing features across views. Simplify details at mobile scale.",
+    "runtime_asset_status": "NOT_BUILT"
+  },
+  "colors": {
+    "brand": {
+      "navy": "#142744",
+      "blue": "#1E409A",
+      "red": "#DA1F28",
+      "surface": "#F5F6F8",
+      "white": "#FFFFFF"
+    },
+    "functional": {
+      "strategy": "#F59E0B",
+      "execution": "#0284C7",
+      "asset": "#10B981",
+      "risk": "#DA1F28"
+    },
+    "rule": "Use brand anchors and functional accents; neutral materials, skin/hair and lighting remain natural. Do not force 60/30/10 or recolor every object; contrast and redundant shape/text for status."
+  },
+  "typography": {
+    "family": "Be Vietnam Pro",
+    "rules": [
+      "Vietnamese glyphs verified",
+      "clear hierarchy",
+      "mobile-readable",
+      "no baked illegible AI text"
+    ]
+  },
+  "world": {
+    "id": "VINALINK_INTELLIGENCE_WORLD",
+    "reference": "world",
+    "layers": [
+      {
+        "id": "WORLD-01",
+        "role": "Strategy",
+        "color": "strategy"
+      },
+      {
+        "id": "WORLD-02",
+        "role": "Execution",
+        "color": "execution"
+      },
+      {
+        "id": "WORLD-03",
+        "role": "Asset",
+        "color": "asset"
+      }
+    ],
+    "states": [
+      "disconnected or overloaded",
+      "organized and connected",
+      "verified output"
+    ],
+    "rule": "Conceptual ontology, not mandatory three-tier stage. Create new office, system, market or abstract settings as story requires."
+  },
+  "signatures": [
+    {
+      "id": "SIG-01",
+      "name": "La bàn chiến lược",
+      "meaning": "định hướng và quyết định"
+    },
+    {
+      "id": "SIG-02",
+      "name": "Mạch quy trình",
+      "meaning": "kết nối và luồng vận hành"
+    },
+    {
+      "id": "SIG-03",
+      "name": "Khối tài sản",
+      "meaning": "kết quả tái sử dụng"
+    },
+    {
+      "id": "SIG-04",
+      "name": "Điểm nghẽn đỏ",
+      "meaning": "rủi ro hoặc lỗi"
+    },
+    {
+      "id": "SIG-05",
+      "name": "AI Processing Unit",
+      "meaning": "khối xử lý AI"
+    },
+    {
+      "id": "SIG-06",
+      "name": "Quality Gate",
+      "meaning": "kiểm tra chất lượng"
+    }
+  ],
+  "props": [
+    "strategy card: target/audience/analytics",
+    "compass",
+    "AI processing unit",
+    "asset chip",
+    "context container",
+    "comparison checklist"
+  ],
+  "camera": {
+    "status": "PROPOSED_REQUIRES_PILOT",
+    "principle": "Choose shots by viewer cognition; do not copy upstream shot sequences; use generic native camera primitives only.",
+    "grammar": [
+      [
+        "CAM-V01",
+        "Observe",
+        "Toàn cảnh hệ thống"
+      ],
+      [
+        "CAM-V02",
+        "Discover",
+        "Tiến gần điểm nghẽn"
+      ],
+      [
+        "CAM-V03",
+        "Trace",
+        "Theo luồng vật thể"
+      ],
+      [
+        "CAM-V04",
+        "Understand",
+        "Bóc lớp cơ chế"
+      ],
+      [
+        "CAM-V05",
+        "Context",
+        "Mở rộng bối cảnh"
+      ],
+      [
+        "CAM-V06",
+        "Compare",
+        "Đối chiếu hai không gian"
+      ],
+      [
+        "CAM-V07",
+        "Relate",
+        "Góc nhìn nhân vật"
+      ],
+      [
+        "CAM-V08",
+        "Transform",
+        "Trở lại bố cục để thấy thay đổi"
+      ]
+    ],
+    "rules": [
+      "No fixed sequence, shot quotas or lens values",
+      "Preserve spatial orientation, readable action and native isometric appearance",
+      "Only use moves supported by native implementation; otherwise choose simpler equivalent"
+    ]
+  },
+  "motion": {
+    "status": "PROPOSED_REQUIRES_PILOT",
+    "motifs": [
+      [
+        "Compass Rotate",
+        "định hướng"
+      ],
+      [
+        "System Connect",
+        "kết nối"
+      ],
+      [
+        "Bottleneck Pulse",
+        "điểm nghẽn"
+      ],
+      [
+        "Layer Reveal",
+        "cơ chế"
+      ],
+      [
+        "Asset Assemble",
+        "tích lũy"
+      ],
+      [
+        "Quality Check",
+        "xác nhận"
+      ],
+      [
+        "Chaos to Order",
+        "chuyển đổi"
+      ]
+    ],
+    "rules": [
+      "Animate meaningful change, not decorative movement",
+      "Align with actual voice",
+      "Avoid constant glow or generic transitions",
+      "Use native primitives; no replacement renderer"
+    ]
+  },
+  "scene_keys": [
+    "scene-problem",
+    "scene-compare",
+    "scene-solution"
+  ],
+  "composition": {
+    "format": "1080x1920",
+    "rules": [
+      "One clear focal meaning per beat",
+      "Use screen-space safe zones verified on target platform",
+      "Depth and scale should support explanation",
+      "No obligatory desk/card layout",
+      "No decorative overload"
+    ]
+  },
+  "signature_policy": "No upstream signature or watermark. Personal handle and logo only when explicitly authorized.",
+  "qa": {
+    "required": [
+      "source baseline unmodified",
+      "reference continuity review",
+      "original Vinalink pilot",
+      "actual rendered still and motion review",
+      "Vietnamese legibility",
+      "evidence accuracy",
+      "voice alignment",
+      "rights review",
+      "human approval"
+    ],
+    "no_claim": "No CHANNEL_LOCKED, production-ready or rig-ready without actual evidence"
+  },
+  "asset_manifest": "../assets/visual-identity/manifest.json"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "channel_id": "VINALINK_ACADEMY",
   "display_name": "Vinalink Academy",
   "language": "vi-VN",
@@ -21,12 +21,13 @@
     "width": 1080,
     "height": 1920
   },
-  "creative_direction": "Visual Thinking Animation — native Isometric; flexible episode worlds, objects, characters and actions",
+  "creative_direction": "Vinalink Strategic Isometric",
   "character_policy": {
     "candidate": "CHAR-01-STRATEGIST",
-    "status": "NOT_APPROVED_ASSET",
+    "status": "2D_REFERENCE_PROVIDED_RUNTIME_NOT_BUILT",
     "required": false
   },
   "signature_policy": "Do not add personal handle or logo unless explicitly authorized for the channel or episode.",
-  "status": "DRAFT_CHANNEL_POLICY"
+  "status": "DRAFT_CHANNEL_POLICY",
+  "visual_identity": "VISUAL_IDENTITY.json"
 }

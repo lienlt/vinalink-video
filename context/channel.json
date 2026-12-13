@@ -10,8 +10,8 @@
     "surface": "#F5F6F8"
   },
   "font": "Be Vietnam Pro",
-  "style": "Native Isometric (fixed default; PENDING_BENCHMARK)",
-  "character": null,
+  "style": "Vinalink Strategic Isometric (pending benchmark)",
+  "character": "CHAR-01-STRATEGIST (optional; runtime asset not built)",
   "status": "SUPERSEDED_COMPATIBILITY_INDEX",
   "principles": [
     "Show mechanisms through objects and actions",
@@ -26,6 +26,7 @@
     "CHANNEL_STYLE_LOCK.json",
     "NATIVE_WORKFLOW_LOCK.json",
     "EPISODE_INPUT_CONTRACT.json",
-    "CONTEXT_AUTHORITY.md"
+    "CONTEXT_AUTHORITY.md",
+    "VISUAL_IDENTITY.json"
   ]
 }

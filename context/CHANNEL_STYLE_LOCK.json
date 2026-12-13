@@ -18,10 +18,12 @@
     "native_fidelity_review",
     "brand_pilot_render",
     "human_approval",
-    "rights_review"
+    "rights_review",
+    "original_identity_pilot_review"
   ],
   "approval_records": "../benchmarks/approved-styles.json",
   "note": "Isometric is the selected sole default, not yet approved for release. Benchmark outputs are not production releases. Other styles require a separate channel-level policy change.",
   "style_selection": "FIXED_NATIVE",
-  "allow_cross_style_mixing": false
+  "allow_cross_style_mixing": false,
+  "visual_identity": "VISUAL_IDENTITY.json"
 }
