@@ -13,3 +13,5 @@ Run 01–09 from material; deliver clean script and stop AWAITING_USER_VOICE. On
 V2: read PRODUCTION_V2.md; asset-factory tools are initialized separately only after hardware/rights review. See benchmarks/v2/PLAN.md. No automated install, paid calls or change to voice checkpoint.
 
 V3: initialize upstream/videoforge and upstream/video-production separately when needed. OpenMontage fork is isolated reference only; inspect AGPL and provenance before initializing/executing. Read PRODUCTION_V3.md and benchmarks/v3/PLAN.md. No new runtime integration asserted.
+
+V3.1 local executable adapters: see [RUNTIME.md](RUNTIME.md). Checkpoint/board and native cache/QA code added; tests not run. No automatic agent execution or production approval.

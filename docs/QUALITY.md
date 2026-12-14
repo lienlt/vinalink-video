@@ -4,3 +4,5 @@
 V2 additions: benchmarks/v2/PLAN.md; isolated 3D asset, creative, art, motion, long-form and sound checks. All NOT_RUN. Apply frame/action/continuity critique and independent review to actual native outputs. Existing approval requirements unchanged.
 
 V3: see benchmarks/v3/PLAN.md for checkpoint/resume, native QA fixtures, cache invalidation, source audit and comparative pilot. NOT_RUN. No release gate waived.
+
+V3.1 technical QA command: python3 scripts/native_media.py qa VIDEO --report REPORT. Technical checks only; do not treat clear results as release approval. Benchmark tests NOT_RUN.

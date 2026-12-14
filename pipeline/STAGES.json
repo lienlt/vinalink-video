@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "mode": "AGENT_ORCHESTRATED",
   "status": "NOT_RUN",
   "initial": "RAW_MATERIAL_RECORD",
@@ -189,7 +189,14 @@
     ],
     "assetFactory": "ISOLATED_BENCHMARK_ONLY",
     "renderer": "MOTION_EDUCATOR_UNCHANGED",
-    "orchestration": "V3_CHECKPOINT_REFERENCE_NOT_RUNTIME_VALIDATED",
-    "qa": "V3_QA_REFERENCE_NOT_RUNTIME_VALIDATED"
+    "orchestration": "LOCAL_CHECKPOINT_BOARD_CODE_ADDED_NOT_TESTED",
+    "qa": "LOCAL_NATIVE_MEDIA_CODE_ADDED_NOT_TESTED"
+  },
+  "runtime": {
+    "checkpoint": "scripts/factory_runtime.py",
+    "board": "scripts/factory_runtime.py",
+    "cache_qa": "scripts/native_media.py",
+    "documentation": "pipeline/RUNTIME.md",
+    "status": "CODE_ADDED_NOT_RUN"
   }
 }

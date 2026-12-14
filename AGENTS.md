@@ -23,3 +23,6 @@ Read pipeline/PRODUCTION_V2.md and benchmarks/v2/PLAN.md. Route creative/long-fo
 
 ## V3 orchestration and QA
 Read pipeline/PRODUCTION_V3.md and benchmarks/v3/PLAN.md. Use OpenMontage as isolated reference, VideoForge QA concepts and educational production methods; do not import AGPL code, switch renderer, synthesize voice, publish or make paid calls. Runtime checkpoint/cache/QA adapters remain unvalidated; do not claim they exist or passed.
+
+## V3.1 executable adapters
+Read pipeline/RUNTIME.md. Use scripts/factory_runtime.py for actual stage records, voice checkpoint and local read-only board; use scripts/native_media.py for benchmark rendering/cache and technical QA. These are original adapters, not the upstream Backlot or VideoForge runtime. Tests and native pilot NOT_RUN; never claim release readiness. Native renderer and style gate unchanged.

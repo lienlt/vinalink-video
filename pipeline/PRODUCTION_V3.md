@@ -9,3 +9,5 @@ Inspect docs/reference.md and actual implementation before adapter work. Use qua
 Read upstream/video-production/skills/video-production/SKILL.md and its source playbooks/standards. Use evidence ledger, concrete visual explanation, source caveats, QC and durable archive. No TTS, alternative Manim renderer, hosting or automatic publication. User voice remains mandatory.
 ## Gate
 Before production: native doctor, approved style and assets, actual voice alignment, storyboard approval, pilot and independent review. See benchmarks/v3/PLAN.md. All new runtime abilities are NOT_RUN.
+## V3.1 implementation status
+Original local adapter code now exists in scripts/factory_runtime.py and scripts/native_media.py; see RUNTIME.md. Upstream Backlot/VideoForge remain reference-only; native tests NOT_RUN. Exact dependency cache and native segment resume supported in design; selective shot invalidation not implemented.
