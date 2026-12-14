@@ -47,10 +47,59 @@ class Integration(unittest.TestCase):
         self.assertEqual(len(list((self.d / "history/01").glob("*.json"))), 3)
         self.assertEqual(self.reload()["status"], "HOLD")
 
+    def prepare_hooks(self):
+        stages = f.stages()
+        self.assertEqual([x["name"] for x in stages[4:8]],
+                         ["value", "hook-options", "evidence", "script"])
+        for left, right in zip(stages[:7], stages[1:8]):
+            self.assertEqual(left["output"], right["input"])
+        self.submit(stages[0], [self.material])
+        self.submit(stages[1], payload=dict(current="A", desired="B", gap="barrier"))
+        self.submit(stages[2], payload=dict(ideas=[dict(id="a", text="first"), dict(id="b", text="second")]))
+        self.submit(stages[3], payload=dict(idea_id="b"))
+        self.submit(stages[4], payload=dict(value="an observable action"))
+        self.hooks = [dict(id="h1", text="one"), dict(id="h2", text="two")]
+        for bad in (self.hooks[:1], [self.hooks[0], dict(id="h2", text=" ONE ")], self.hooks * 2):
+            with self.assertRaises(ValueError):
+                self.submit(stages[5], payload=dict(hooks=bad))
+        self.submit(stages[5], payload=dict(hooks=self.hooks))
+        self.assertEqual(self.reload()["status"], "AWAITING_HUMAN_HOOK")
+
+    def evidence(self, hook_id="h2"):
+        self.submit(f.stages()[6], payload=dict(hook_id=hook_id),
+                    evidence=[dict(claim_id="fixture", source="fixture", locator="1", verified=True)])
+
+    def test_human_before_research_and_evidence_before_script(self):
+        self.prepare_hooks()
+        with self.assertRaises(ValueError):
+            self.evidence()
+        for key, reviewer in (("missing", "fixture"), ("h2", " ")):
+            with self.assertRaises(ValueError):
+                f.select_hook(self.d, self.s, key, reviewer)
+        f.select_hook(self.d, self.s, "h2", "fixture")
+        self.assertEqual(self.reload()["next"], "07")
+        with self.assertRaises(ValueError):
+            self.evidence("h1")
+        with self.assertRaises(ValueError):
+            self.submit(f.stages()[6], payload=dict(hook_id="h2"))
+        with self.assertRaises(ValueError):
+            self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="two"))
+        self.evidence()
+        with self.assertRaises(ValueError):
+            self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="one"))
+        f.invalidate(self.s, "05")
+        self.assertNotIn("selected_hook", self.s)
+        self.assertNotIn("07", self.s["records"])
+        self.submit(f.stages()[4], payload=dict(value="changed"))
+        self.submit(f.stages()[5], payload=dict(hooks=self.hooks))
+        self.assertEqual(self.reload()["status"], "AWAITING_HUMAN_HOOK")
+
     def checkpoint(self):
-        for stage in f.stages()[:9]:
-            self.submit(stage, [self.material])
-            self.reload()
+        self.prepare_hooks()
+        f.select_hook(self.d, self.s, "h2", "fixture")
+        self.evidence()
+        self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="two"))
+        self.submit(f.stages()[8], [self.material])
         self.assertEqual(self.reload()["status"], "AWAITING_USER_VOICE")
 
     def test_validation_resume_stale_input(self):
