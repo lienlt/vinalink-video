@@ -1,0 +1,8 @@
+{
+  "repository": "https://github.com/wuwangzhang1216/DirectorSKILL",
+  "commit": "c65ae0d14457053efb1e354c7e7f7e120d97fad1",
+  "license": "MIT",
+  "skill": "upstream/SKILL.md",
+  "strategy": "Git submodule pinned to exact source commit",
+  "status": "PINNED_NOT_BENCHMARKED"
+}

@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "required": [
     "script.txt",
     "voice.wav"
@@ -54,5 +54,20 @@
     "rendered review stills",
     "reviewed film",
     "QA record"
-  ]
+  ],
+  "spoken_script_handoff": {
+    "contract": "PURE_SPOKEN_SCRIPT_HANDOFF",
+    "version": "3.0.0",
+    "extract": {
+      "script": "cleanVoiceScript",
+      "semantic_beats": "beats",
+      "viewer_goal": "scriptMetadata.viewerTransformation",
+      "mind_gap": "mindGapContract",
+      "evidence": "sources",
+      "voice_cues": "beats[].voiceCues"
+    },
+    "timing": "Estimated only; actual voice.wav required for final alignment",
+    "qa_audit": "Script-only; not render or factual approval",
+    "director": "../directors/scene-director/HANDOFF.md"
+  }
 }

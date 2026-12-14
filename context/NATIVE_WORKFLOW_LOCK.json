@@ -35,5 +35,13 @@
     "unapproved template remix",
     "invented PASS"
   ],
-  "status": "PINNED_NOT_RENDERED"
+  "status": "PINNED_NOT_RENDERED",
+  "direction_layer": {
+    "source": "wuwangzhang1216/DirectorSKILL",
+    "commit": "c65ae0d14457053efb1e354c7e7f7e120d97fad1",
+    "path": "../directors/scene-director",
+    "role": "DIRECTION_ONLY",
+    "status": "PINNED_NOT_BENCHMARKED",
+    "renderer_unchanged": true
+  }
 }

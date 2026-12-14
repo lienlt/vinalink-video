@@ -8,3 +8,6 @@ Read context/VISUAL_IDENTITY.json and context/VISUAL_IDENTITY.md plus assets/vis
 For original 3D asset prototyping read assets/components/README.md and manifest.json. Reuse these optional component factories via native stage3d.js in a workspace. Do not treat prototype meshes as approved identity assets; render and review first. No separate renderer.
 
 Read assets/components/CHARACTERS.md for eight-character prototypes. Cast is optional. Use conflict of methods, not a stereotyped villain; either character may be correct. CHAR-03 reflects processing state. Run expanded 94-case native asset benchmark before approval.
+
+## Scene direction (DirectorSKILL, direction only)
+Initialize the pinned submodule with git submodule update --init directors/scene-director/upstream if absent. Before native storyboard read directors/scene-director/README.md, HANDOFF.md and upstream/SKILL.md; use selected directing modes and references. Vinalink context and native Isometric override upstream defaults. No upstream generation tools or style overlays. Translate direction handoff into native storyboard and validate; preserve approval gates. PURE_SPOKEN_SCRIPT_HANDOFF v3 is accepted for semantic extraction, actual voice required for final timing.
