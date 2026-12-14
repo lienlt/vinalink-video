@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "name": "Vinalink Strategic Isometric",
   "status": "READY_FOR_REVIEW_NOT_RENDERED",
   "template": "isometric",
@@ -289,6 +289,24 @@
         "appearance": "khối trắng bo góc, màn hình navy, mắt cyan, vòng tai xanh, tay chân ngắn",
         "factory": "createAICharacter",
         "reference": "char03-sheet.png",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-04-THE-SKEPTIC",
+        "role": "Hoài nghi, phản biện và kiểm chứng bằng chứng",
+        "appearance": "Tóc đen nâu vuốt lệch, kính đen chữ nhật, blazer xám, áo đen, quần đen, sneaker trắng xám",
+        "factory": "createSkeptic",
+        "reference": "char04-sheet.jpeg",
+        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-05-THE-MANAGER",
+        "role": "Quản lý kết quả, chi phí, tiến độ và nguồn lực",
+        "appearance": "Tóc nâu đen chải gọn, kính đen, suit navy, sơ mi trắng, cà vạt tím mận, giày da nâu",
+        "factory": "createManager",
+        "reference": "char05-sheet.jpeg",
+        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
         "status": "PROTOTYPE_NOT_RENDERED"
       }
     ],

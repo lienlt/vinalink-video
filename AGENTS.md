@@ -7,4 +7,4 @@ Read context/VISUAL_IDENTITY.json and context/VISUAL_IDENTITY.md plus assets/vis
 
 For original 3D asset prototyping read assets/components/README.md and manifest.json. Reuse these optional component factories via native stage3d.js in a workspace. Do not treat prototype meshes as approved identity assets; render and review first. No separate renderer.
 
-Read assets/components/CHARACTERS.md for three-character prototypes. Cast is optional. Use conflict of methods, not a stereotyped villain; either character may be correct. CHAR-03 reflects processing state. Run expanded 39-case native asset benchmark before approval.
+Read assets/components/CHARACTERS.md for five-character prototypes. Cast is optional. Use conflict of methods, not a stereotyped villain; either character may be correct. CHAR-03 reflects processing state. Run expanded 61-case native asset benchmark before approval.

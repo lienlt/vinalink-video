@@ -56,6 +56,22 @@
       "reference": "char03-sheet.png",
       "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED"
+    },
+    {
+      "id": "CHAR-04-THE-SKEPTIC",
+      "factory": "createSkeptic",
+      "type": "articulated procedural mesh",
+      "reference": "char04-sheet.jpeg",
+      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "status": "PROTOTYPE_NOT_RENDERED"
+    },
+    {
+      "id": "CHAR-05-THE-MANAGER",
+      "factory": "createManager",
+      "type": "articulated procedural mesh",
+      "reference": "char05-sheet.jpeg",
+      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "status": "PROTOTYPE_NOT_RENDERED"
     }
   ],
   "limitations": [

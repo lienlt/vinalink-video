@@ -26,7 +26,7 @@ const server=http.createServer(async(req,res)=>{try{
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));
 let browser;const records=[];
 const hash=b=>createHash('sha256').update(b).digest('hex');
-const sourceHashes={};for(const name of ['identity','strategist','props','world','index','shortcut-seeker','ai-character','character-views'])sourceHashes[name+'.mjs']=hash(await fs.readFile(path.join(root,'assets/components',name+'.mjs')));
+const sourceHashes={};for(const name of ['identity','strategist','props','world','index','shortcut-seeker','ai-character','character-views','business-character','skeptic','manager'])sourceHashes[name+'.mjs']=hash(await fs.readFile(path.join(root,'assets/components',name+'.mjs')));
 try{browser=await chromium.launch({headless:true,args:['--enable-webgl','--use-angle=swiftshader','--enable-unsafe-swiftshader'],...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{})});
 for(const c of cases){
  const page=await browser.newPage({viewport:{width:900,height:900},deviceScaleFactor:1});const errors=[];

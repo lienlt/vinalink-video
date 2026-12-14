@@ -5,3 +5,5 @@ export {createWorld} from './world.mjs';
 export {createShortcutSeeker} from './shortcut-seeker.mjs';
 export {createAICharacter} from './ai-character.mjs';
 export {createCharacter,CHARACTER_FACTORIES,TURNAROUND,inspectionCamera} from './character-views.mjs';
+export {createSkeptic} from './skeptic.mjs';
+export {createManager} from './manager.mjs';
