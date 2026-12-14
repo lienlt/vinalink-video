@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "2.0",
   "sources": [
     {
       "id": "research",
@@ -95,6 +95,119 @@
       "notes": "HOLD_LICENSE: reference pin only; do not run STE on Vietnamese; marketing copy-editing fallback.",
       "status": "HOLD_LICENSE",
       "path": "upstream/content-writer"
+    },
+    {
+      "id": "creative-director",
+      "repository": "smixs/creative-director-skill",
+      "sha": "9d08ec16d12f1e51eff377e7efb27adbd7926106",
+      "license": "CC-BY-4.0",
+      "entries": [
+        "creative-director/SKILL.md"
+      ],
+      "mode": "METHOD_ONLY",
+      "notes": "Insight and structured ideation; attribute Serge Shima; no copied campaigns or automatic self-score approval.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/creative-director"
+    },
+    {
+      "id": "lateral-thinking",
+      "repository": "danium/lateral-thinking",
+      "sha": "bde713dcbb9b2dab53cbca900b057db1fc46f398",
+      "license": "MIT",
+      "entries": [
+        "skills/lateral/SKILL.md",
+        "skills/inversion/SKILL.md"
+      ],
+      "mode": "METHOD_ONLY",
+      "notes": "Select one technique per upstream pass; verify assumptions with evidence.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/lateral-thinking"
+    },
+    {
+      "id": "storytelling",
+      "repository": "yaxeen/storytelling-skills",
+      "sha": "24ef3c1e3d7fde66cc5f1c5953cd6c1d7afc0b4f",
+      "license": "MIT",
+      "entries": [
+        "skills/long-form-youtube/SKILL.md"
+      ],
+      "mode": "METHOD_ONLY",
+      "notes": "Long-form narrative structure, not render orchestration.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/storytelling"
+    },
+    {
+      "id": "video-director",
+      "repository": "SallyRS/video-director",
+      "sha": "bb473181f890d9a49a9e3b073c4a279e6dcf59c5",
+      "license": "MIT",
+      "entries": [
+        "skills/video-director/SKILL.md",
+        "skills/video-director/references/visual-ideas.md",
+        "skills/video-director/references/motion-library.md",
+        "skills/video-director/references/motion-spec.md",
+        "skills/video-director/references/build-and-qa.md",
+        "skills/video-director/references/polish-rounds.md"
+      ],
+      "mode": "METHOD_ONLY",
+      "notes": "Art direction and visual QA; no HyperFrames renderer, style remix, bundled media or SFX without individual rights review.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/video-director"
+    },
+    {
+      "id": "shotcraft",
+      "repository": "Vincentwei1021/video-shotcraft",
+      "sha": "a05b9b1bd88404db8608b97ee55fb20e5b506db2",
+      "license": "Apache-2.0",
+      "entries": [
+        "SKILL.md",
+        "references/shots/"
+      ],
+      "mode": "METHOD_ONLY",
+      "notes": "Select motion recipes and inspect corresponding demo; translate to native engine, no Remotion runtime or copied branded shots.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/shotcraft"
+    },
+    {
+      "id": "trellis",
+      "repository": "microsoft/TRELLIS",
+      "sha": "193e0502b5cb3eb5997ec457d5340e95d09b158e",
+      "license": "MIT",
+      "entries": [
+        "README.md",
+        "example.py"
+      ],
+      "mode": "ISOLATED_BENCHMARK_ONLY",
+      "notes": "Image-to-GLB candidate; verify weights/dependency licenses and CUDA hardware before execution. No automatic installation/download.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/trellis"
+    },
+    {
+      "id": "animstudio",
+      "repository": "Sheggyb/AnimStudio",
+      "sha": "f61e3e08019a6223f10aceb5bc5df7fd9416c459",
+      "license": "AGPL-3.0",
+      "entries": [
+        "README.md",
+        "INSTALL-WITH-AI.md"
+      ],
+      "mode": "ISOLATED_BENCHMARK_ONLY",
+      "notes": "Separate tool/process; exchange original GLB only; review AGPL and animation asset rights; no linking code into Vinalink runtime.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/animstudio"
+    },
+    {
+      "id": "three-vrm",
+      "repository": "pixiv/three-vrm",
+      "sha": "52e006029a3180f004a3fcbcdbfe2cb8ee193d89",
+      "license": "MIT",
+      "entries": [
+        "packages/three-vrm/examples/basic.html"
+      ],
+      "mode": "ISOLATED_BENCHMARK_ONLY",
+      "notes": "Optional VRM humanoid runtime; ordinary GLB uses native GLTFLoader; verify compatible Three.js version and deterministic seek; no runtime integration yet.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/three-vrm"
     }
   ],
   "existing": [
@@ -112,5 +225,13 @@
   "voice": {
     "mode": "USER_SUPPLIED_ONLY",
     "tts": false
-  }
+  },
+  "pending": [
+    {
+      "repository": "Clipwing/skills",
+      "status": "HOLD_LICENSE",
+      "role": "Sound design",
+      "fallback": "Native Motion Educator cues and mixing; only cleared assets"
+    }
+  ]
 }

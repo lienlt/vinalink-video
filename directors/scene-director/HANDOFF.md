@@ -5,3 +5,6 @@ Outputs: beat map (beat ID, cognitive goal, state in/out, visible proof, evidenc
 
 ## KHAI MỞ direction fields
 Add to director book: current viewer practice/understanding, capability gap, target capability, selected KM01–KM06 method(s), concrete visible proof or explicitly labeled illustrative example, actionable next step. Map each relevant beat to the adaptive viewer journey in CHANNEL_IDENTITY.json. Reject decorative scenes with no cognitive function; preserve evidence and approved reveal order. If narration cannot support a claimed transformation, flag it rather than rewriting it silently.
+
+## V2 art and motion handoff
+Add ART_DIRECTION_RECORD, recipe-to-native motion mapping, chapter continuity where needed, approved asset revision IDs and review plan per pipeline/PRODUCTION_V2.md. Upstream methods are advisory within native Isometric. No additional renderer or unapproved imported asset.

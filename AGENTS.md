@@ -17,3 +17,6 @@ CHANNEL_IDENTITY.json#creative_positioning is authoritative for the creative ter
 
 ## Material-to-video pipeline
 For raw material input use pipeline/README.md, STAGES.json, SOURCES.lock.json and contracts/RECORD_CONTRACT.md. Follow upstream skills at pinned versions and the channel positioning. Stop after verified script with AWAITING_USER_VOICE; user supplies voice.wav, never synthesize. Resume on actual alignment, then native direction/render/QA gates. HOLD_LICENSE sources disabled; no automatic publishing or invented PASS. Existing approved style and human gates unchanged.
+
+## V2 capability extensions
+Read pipeline/PRODUCTION_V2.md and benchmarks/v2/PLAN.md. Route creative/long-form/art/motion/QA methods via pinned sources. Isolated asset tools are benchmark-only; read assets/asset-factory/README.md, do not integrate or run automatically. Retain CC-BY attribution and AGPL obligations; verify models, dependencies and media separately. No change to native renderer, style gate or user voice.

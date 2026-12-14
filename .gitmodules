@@ -21,3 +21,35 @@
 [submodule "upstream/content-creator"]
 	path = upstream/content-creator
 	url = https://github.com/alig4lfe/claude-content-creator.git
+
+[submodule "upstream/creative-director"]
+	path = upstream/creative-director
+	url = https://github.com/smixs/creative-director-skill.git
+
+[submodule "upstream/lateral-thinking"]
+	path = upstream/lateral-thinking
+	url = https://github.com/danium/lateral-thinking.git
+
+[submodule "upstream/storytelling"]
+	path = upstream/storytelling
+	url = https://github.com/yaxeen/storytelling-skills.git
+
+[submodule "upstream/video-director"]
+	path = upstream/video-director
+	url = https://github.com/SallyRS/video-director.git
+
+[submodule "upstream/shotcraft"]
+	path = upstream/shotcraft
+	url = https://github.com/Vincentwei1021/video-shotcraft.git
+
+[submodule "upstream/trellis"]
+	path = upstream/trellis
+	url = https://github.com/microsoft/TRELLIS.git
+
+[submodule "upstream/animstudio"]
+	path = upstream/animstudio
+	url = https://github.com/Sheggyb/AnimStudio.git
+
+[submodule "upstream/three-vrm"]
+	path = upstream/three-vrm
+	url = https://github.com/pixiv/three-vrm.git
