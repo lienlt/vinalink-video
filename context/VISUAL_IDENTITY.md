@@ -1,5 +1,22 @@
-# Vinalink Strategic Isometric — nhận diện riêng v1.0
-Trạng thái: READY_FOR_REVIEW, chưa render. File VISUAL_IDENTITY.json là dữ liệu chuẩn; manifest quản lý 10 ảnh do người dùng cung cấp. Không coi ảnh 2D là rig hoặc model 3D.
+# VINALINK STRATEGIC ISOMETRIC 3D
+
+Chủ kênh đã duyệt hướng sáng tạo `VINALINK_STRATEGIC_ISOMETRIC` ngày 14/12/2026. Mẫu Vinalink 30 giây vẫn chờ nghiệm thu. Bộ 20 ảnh tham chiếu trong manifest bao gồm 8 nhân vật. Chọn nhân vật theo nội dung. Ảnh minh họa chỉ dùng để tham khảo, không thay thế mô hình 3D hoặc khung hình nghiệm thu.
+
+## KHAI MỞ — Nhìn ra cách làm tốt hơn.
+
+Dùng Motion Educator + Three.js, template `isometric`, khung dọc 9:16 (1080 × 1920), mục tiêu 60 fps và giọng do người dùng cung cấp. Dựng thế giới mô hình thu nhỏ có chiều sâu, ánh sáng mềm, bóng đổ phân lớp và bề mặt tinh giản. Dùng camera để người xem thấy nguyên nhân, hành động và kết quả.
+
+Chọn thủ pháp phù hợp với điều người xem cần hiểu. Không bắt buộc mỗi tập đi qua đủ bảy bước.
+
+| Mục đích | Thủ pháp |
+| --- | --- |
+| Tự thấy mình | Tình huống công việc quen thuộc |
+| Phát hiện điểm mù | Đối chiếu, phóng to, hé lộ |
+| Hiểu bản chất | Giải phẫu, bóc tách từng lớp |
+| Khám phá cơ chế | Mô phỏng hoạt động của hệ thống |
+| Nhìn ra cách làm mới | Biến đổi, tái cấu trúc, tổ hợp |
+| Chứng kiến sự khác biệt | So sánh trước và sau |
+| Sở hữu năng lực mới | Minh họa thao tác và kết quả |
 
 ## Nguyên tắc kế thừa
 Giữ native engine, skill, workflow, công cụ QA, kỹ thuật Isometric phổ thông. Không sao chép nhân vật, bảng màu, signature, chuỗi góc máy và bố cục đặc trưng của nguồn. Benchmark nguyên bản được giữ riêng để đối chứng; phim thương hiệu dùng tài sản và cách kể riêng. Không ghi đè mã nguồn.

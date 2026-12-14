@@ -8,7 +8,7 @@ python3 bootstrap.py --primary-only
 ```
 Inspect source setup, dependency and asset licenses. Follow native README and SKILL.md for Node, Python, FFmpeg, Playwright and workspace dependencies. No automatic paid calls.
 ## Benchmark first
-Read benchmarks/README.md. Current style PENDING_BENCHMARK, sole selected default isometric. No production style approved. Run:
+Read benchmarks/README.md. The user approved VINALINK STRATEGIC ISOMETRIC 3D as the sole channel direction. Production remains on hold pending the Vinalink pilot and evidence review. Run:
 ```sh
 python3 scripts/style_gate.py
 ```

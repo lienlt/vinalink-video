@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "channel_id": "VINALINK_ACADEMY",
   "display_name": "Vinalink Academy",
   "language": "vi-VN",
@@ -19,16 +19,17 @@
   },
   "format_default": {
     "width": 1080,
-    "height": 1920
+    "height": 1920,
+    "target_fps": 60
   },
-  "creative_direction": "Vinalink Strategic Isometric",
+  "creative_direction": "VINALINK STRATEGIC ISOMETRIC 3D",
   "character_policy": {
     "candidate": "CHAR-01-STRATEGIST",
     "status": "2D_REFERENCE_PROVIDED_RUNTIME_NOT_BUILT",
     "required": false
   },
   "signature_policy": "Do not add personal handle or logo unless explicitly authorized for the channel or episode.",
-  "status": "POSITIONING_APPROVED_STYLE_PENDING_BENCHMARK",
+  "status": "POSITIONING_AND_DIRECTION_APPROVED_PENDING_BRAND_PILOT",
   "visual_identity": "VISUAL_IDENTITY.json",
   "creative_positioning": {
     "status": "USER_APPROVED",
@@ -84,5 +85,6 @@
       "Sở hữu năng lực mới"
     ],
     "application": "Chọn thủ pháp và các nhịp cần thiết theo nội dung; không ép mọi tập đi đủ sáu bước hoặc dùng đủ tám nhân vật. Không bẻ nhận thức bằng ngộ nhận giả, hù dọa hay lời hứa thiếu bằng chứng."
-  }
+  },
+  "style_id": "VINALINK_STRATEGIC_ISOMETRIC"
 }

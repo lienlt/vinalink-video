@@ -1,6 +1,6 @@
 {
-  "version": "2.1",
-  "status": "PENDING_BENCHMARK",
+  "version": "2.2",
+  "status": "PENDING_BRAND_PILOT",
   "engine": "motion-educator",
   "engine_commit": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd",
   "preferred_candidate": "isometric",
@@ -22,8 +22,15 @@
     "original_identity_pilot_review"
   ],
   "approval_records": "../benchmarks/approved-styles.json",
-  "note": "Isometric is the selected sole default, not yet approved for release. Benchmark outputs are not production releases. Other styles require a separate channel-level policy change.",
+  "note": "Use only native Isometric. Production requires separate Vinalink pilot approval, golden frames and rights review.",
   "style_selection": "FIXED_NATIVE",
   "allow_cross_style_mixing": false,
-  "visual_identity": "VISUAL_IDENTITY.json"
+  "visual_identity": "VISUAL_IDENTITY.json",
+  "style_id": "VINALINK_STRATEGIC_ISOMETRIC",
+  "direction_approval": {
+    "status": "USER_APPROVED",
+    "date": "2026-12-14",
+    "scope": "Channel default creative direction only",
+    "native_baseline": "https://github.com/lienlt/vinalink-video/pull/2"
+  }
 }
