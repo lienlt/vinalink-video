@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "3.0",
   "sources": [
     {
       "id": "research",
@@ -208,6 +208,53 @@
       "notes": "Optional VRM humanoid runtime; ordinary GLB uses native GLTFLoader; verify compatible Three.js version and deterministic seek; no runtime integration yet.",
       "status": "PINNED_NOT_BENCHMARKED",
       "path": "upstream/three-vrm"
+    },
+    {
+      "id": "openmontage",
+      "repository": "ss10ss/OpenMontage---Agentic-Video-Production-System",
+      "sha": "08e2151fa02de28a5d6a312b3d575692bf147ad7",
+      "license": "AGPL-3.0",
+      "mode": "ISOLATED_REFERENCE_AND_BENCHMARK",
+      "entries": [
+        "lib/checkpoint.py",
+        "lib/pipeline_loader.py",
+        "pipeline_defs/character-animation.yaml",
+        "pipeline_defs/animated-explainer.yaml",
+        "backlot/README.md"
+      ],
+      "notes": "Verified fork; canonical calesthio/OpenMontage ref inaccessible. Do not import or link AGPL code into native engine. Review provenance and obligations before execution/distribution.",
+      "path": "upstream/openmontage",
+      "status": "PINNED_NOT_BENCHMARKED"
+    },
+    {
+      "id": "videoforge",
+      "repository": "hey24sheep/videoforge",
+      "sha": "274c523758256dd0627834dd73fb9ee449649726",
+      "license": "Apache-2.0",
+      "mode": "QA_REFERENCE_AND_BENCHMARK",
+      "entries": [
+        "docs/reference.md",
+        "docs/episodes.md",
+        "README.md"
+      ],
+      "notes": "Inspect actual QA/cache/cast modules before porting; no model downloads, no replacement renderer.",
+      "path": "upstream/videoforge",
+      "status": "PINNED_NOT_BENCHMARKED"
+    },
+    {
+      "id": "video-production",
+      "repository": "Aaryan-Kapoor/video-production-skill",
+      "sha": "662738c012174788d860fdee9627239e23cffef6",
+      "license": "MIT",
+      "mode": "METHOD_ONLY",
+      "entries": [
+        "skills/video-production/SKILL.md",
+        "skills/video-production/references/production-standards.md",
+        "skills/video-production/references/source-playbooks.md"
+      ],
+      "notes": "Educational source QA and archive; ignore TTS, hosting and alternate render paths.",
+      "path": "upstream/video-production",
+      "status": "PINNED_NOT_BENCHMARKED"
     }
   ],
   "existing": [
@@ -232,6 +279,20 @@
       "status": "HOLD_LICENSE",
       "role": "Sound design",
       "fallback": "Native Motion Educator cues and mixing; only cleared assets"
+    },
+    {
+      "repository": "arozumenko/video-producer",
+      "status": "HOLD_LICENSE_AND_PROVENANCE",
+      "role": "Optional screen demo",
+      "notes": "README claims MIT, API license absent; README links empty upstream elitea-ai/video-producer. No integration."
+    },
+    {
+      "repository": "ATH-MaaS/Pixelle-Video",
+      "status": "REFERENCE_ONLY"
+    },
+    {
+      "repository": "aredwan-xyz/video-autopilot",
+      "status": "REFERENCE_ONLY"
     }
   ]
 }

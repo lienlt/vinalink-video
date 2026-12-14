@@ -1,4 +1,4 @@
-# KHAI MỞ Content Factory v2
+# KHAI MỞ Content Factory v3
 Input: one raw material (URL, quote, repo, dataset or observation). Channel identity in context is authoritative. Run stages in STAGES.json in order, reading upstream SKILL.md and its needed references at the pinned commit. Preserve upstream code; do not run arbitrary installers, network uploads or paid API calls. If research runtime unavailable, use authorized research tools or record HOLD. Sources with HOLD_LICENSE must not be initialized or used; documented fallback is active.
 
 ## Start / resume
@@ -11,3 +11,5 @@ Verify every pin and inspect dependencies before use. This is agent orchestratio
 Run 01–09 from material; deliver clean script and stop AWAITING_USER_VOICE. On user voice.wav, resume stage 10, align and compare actual narration; no TTS. Then direction and native production with existing storyboard/still/style gates. If voice differs, hold for approval of transcript or replacement take. Long episodes require benchmark; do not claim long-form support. Final MP4 only when native production and human approval permit; otherwise benchmark only. Learning requires supplied real analytics.
 
 V2: read PRODUCTION_V2.md; asset-factory tools are initialized separately only after hardware/rights review. See benchmarks/v2/PLAN.md. No automated install, paid calls or change to voice checkpoint.
+
+V3: initialize upstream/videoforge and upstream/video-production separately when needed. OpenMontage fork is isolated reference only; inspect AGPL and provenance before initializing/executing. Read PRODUCTION_V3.md and benchmarks/v3/PLAN.md. No new runtime integration asserted.

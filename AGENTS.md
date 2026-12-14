@@ -20,3 +20,6 @@ For raw material input use pipeline/README.md, STAGES.json, SOURCES.lock.json an
 
 ## V2 capability extensions
 Read pipeline/PRODUCTION_V2.md and benchmarks/v2/PLAN.md. Route creative/long-form/art/motion/QA methods via pinned sources. Isolated asset tools are benchmark-only; read assets/asset-factory/README.md, do not integrate or run automatically. Retain CC-BY attribution and AGPL obligations; verify models, dependencies and media separately. No change to native renderer, style gate or user voice.
+
+## V3 orchestration and QA
+Read pipeline/PRODUCTION_V3.md and benchmarks/v3/PLAN.md. Use OpenMontage as isolated reference, VideoForge QA concepts and educational production methods; do not import AGPL code, switch renderer, synthesize voice, publish or make paid calls. Runtime checkpoint/cache/QA adapters remain unvalidated; do not claim they exist or passed.

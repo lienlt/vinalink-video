@@ -53,3 +53,15 @@
 [submodule "upstream/three-vrm"]
 	path = upstream/three-vrm
 	url = https://github.com/pixiv/three-vrm.git
+
+[submodule "upstream/openmontage"]
+	path = upstream/openmontage
+	url = https://github.com/ss10ss/OpenMontage---Agentic-Video-Production-System.git
+
+[submodule "upstream/videoforge"]
+	path = upstream/videoforge
+	url = https://github.com/hey24sheep/videoforge.git
+
+[submodule "upstream/video-production"]
+	path = upstream/video-production
+	url = https://github.com/Aaryan-Kapoor/video-production-skill.git

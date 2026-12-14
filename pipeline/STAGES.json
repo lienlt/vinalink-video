@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "3.0",
   "mode": "AGENT_ORCHESTRATED",
   "status": "NOT_RUN",
   "initial": "RAW_MATERIAL_RECORD",
@@ -11,9 +11,10 @@
       "output": "MATERIAL_INTELLIGENCE_MAP",
       "skills": [
         "marketing:skills/customer-research/SKILL.md",
-        "research:skills/gpt-researcher/SKILL.md"
+        "research:skills/gpt-researcher/SKILL.md",
+        "video-production:skills/video-production/SKILL.md"
       ],
-      "gate": "Preserve provenance, extract observations, entities, mechanism, limits, unknowns; classify source and do not treat claims as facts."
+      "gate": "Preserve provenance, extract observations, entities, mechanism, limits, unknowns; classify source and do not treat claims as facts. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
     },
     {
       "id": "02",
@@ -55,9 +56,10 @@
       "input": "MIND_SHIFT_CONTRACT",
       "output": "ANGLE_BOUND_EVIDENCE",
       "skills": [
-        "research:skills/gpt-researcher/SKILL.md"
+        "research:skills/gpt-researcher/SKILL.md",
+        "video-production:skills/video-production/SKILL.md"
       ],
-      "gate": "Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails."
+      "gate": "Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
     },
     {
       "id": "06",
@@ -101,9 +103,10 @@
       "input": "PURE_SPOKEN_SCRIPT_HANDOFF",
       "output": "VERIFIED_SPOKEN_SCRIPT",
       "skills": [
-        "marketing:skills/copy-editing/SKILL.md"
+        "marketing:skills/copy-editing/SKILL.md",
+        "video-production:skills/video-production/SKILL.md"
       ],
-      "gate": "Vietnamese voice, fact mapping, cue integrity, no invented QA scores; content-writer optional only after license and language validation."
+      "gate": "Vietnamese voice, fact mapping, cue integrity, no invented QA scores; content-writer optional only after license and language validation. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
     },
     {
       "id": "10",
@@ -126,9 +129,10 @@
         "video-director:skills/video-director/references/visual-ideas.md",
         "video-director:skills/video-director/references/motion-spec.md",
         "shotcraft:SKILL.md",
-        "local:pipeline/PRODUCTION_V2.md"
+        "local:pipeline/PRODUCTION_V2.md",
+        "local:pipeline/PRODUCTION_V3.md"
       ],
-      "gate": "Use pinned DirectorSKILL and KHAI MỞ, native drawn storyboard and validation. Produce ART_DIRECTION_RECORD, shot/motion mapping, continuity and asset plan; native storyboard remains authoritative."
+      "gate": "Use pinned DirectorSKILL and KHAI MỞ, native drawn storyboard and validation. Produce ART_DIRECTION_RECORD, shot/motion mapping, continuity and asset plan; native storyboard remains authoritative. Follow V3 checkpoint and QA mapping; upstream alternate runtimes disabled."
     },
     {
       "id": "12",
@@ -138,9 +142,10 @@
       "skills": [
         "local:engines/motion-educator/SKILL.md",
         "local:assets/asset-factory/README.md",
-        "local:pipeline/PRODUCTION_V2.md"
+        "local:pipeline/PRODUCTION_V2.md",
+        "local:pipeline/PRODUCTION_V3.md"
       ],
-      "gate": "Keep native renderer, prototype assets optional, enforce style gate and approval. Use approved assets only; isolated asset benchmark tools are not production dependencies. Native render clock and voice unchanged."
+      "gate": "Keep native renderer, prototype assets optional, enforce style gate and approval. Use approved assets only; isolated asset benchmark tools are not production dependencies. Native render clock and voice unchanged. Follow V3 checkpoint and QA mapping; upstream alternate runtimes disabled."
     },
     {
       "id": "13",
@@ -151,9 +156,11 @@
         "local:docs/QUALITY.md",
         "video-director:skills/video-director/references/build-and-qa.md",
         "video-director:skills/video-director/references/polish-rounds.md",
-        "local:benchmarks/v2/PLAN.md"
+        "local:benchmarks/v2/PLAN.md",
+        "video-production:skills/video-production/SKILL.md",
+        "local:pipeline/PRODUCTION_V3.md"
       ],
-      "gate": "Evidence-based technical and human review; HOLD release if not approved. Apply transferable review methods to native output; do not run HyperFrames-specific checks on incompatible output. Fix and recheck actual frames."
+      "gate": "Evidence-based technical and human review; HOLD release if not approved. Apply transferable review methods to native output; do not run HyperFrames-specific checks on incompatible output. Fix and recheck actual frames. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically. Follow V3 checkpoint and QA mapping; upstream alternate runtimes disabled."
     },
     {
       "id": "14",
@@ -181,6 +188,8 @@
       "style and release approval"
     ],
     "assetFactory": "ISOLATED_BENCHMARK_ONLY",
-    "renderer": "MOTION_EDUCATOR_UNCHANGED"
+    "renderer": "MOTION_EDUCATOR_UNCHANGED",
+    "orchestration": "V3_CHECKPOINT_REFERENCE_NOT_RUNTIME_VALIDATED",
+    "qa": "V3_QA_REFERENCE_NOT_RUNTIME_VALIDATED"
   }
 }
