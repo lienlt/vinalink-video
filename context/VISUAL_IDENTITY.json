@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "name": "Vinalink Strategic Isometric",
   "status": "READY_FOR_REVIEW_NOT_RENDERED",
   "template": "isometric",
@@ -306,6 +306,33 @@
         "appearance": "Tóc nâu đen chải gọn, kính đen, suit navy, sơ mi trắng, cà vạt tím mận, giày da nâu",
         "factory": "createManager",
         "reference": "char05-sheet.jpeg",
+        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-06-THE-BEGINNER",
+        "role": "Người mới, đặt câu hỏi cơ bản",
+        "appearance": "Tóc nâu búi cao, kính tròn, hoodie kem, quần xanh navy, sneaker trắng, ba lô xanh",
+        "factory": "createBeginner",
+        "reference": "char06-sheet.jpeg",
+        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-07-THE-SYSTEM",
+        "role": "Quy trình cũ, điểm nghẽn và ràng buộc vận hành",
+        "appearance": "Tủ hồ sơ robot xám xanh, bánh răng, hồ sơ, xích, khóa vàng, cảnh báo đỏ",
+        "factory": "createSystem",
+        "reference": "char07-sheet.jpeg",
+        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "status": "PROTOTYPE_NOT_RENDERED"
+      },
+      {
+        "id": "CHAR-08-FUTURE-SELF",
+        "role": "Phiên bản tương lai của người xem",
+        "appearance": "Tóc đen rối, kính đen, áo khoác trắng viền cyan, quần navy, sneaker trắng xanh, áo choàng navy viền vàng",
+        "factory": "createFutureSelf",
+        "reference": "char08-sheet.jpeg",
         "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
         "status": "PROTOTYPE_NOT_RENDERED"
       }

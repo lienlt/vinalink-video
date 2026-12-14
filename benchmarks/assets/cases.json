@@ -497,5 +497,281 @@
     "pose": "decide",
     "reference": "char05-sheet.jpeg",
     "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-turn-front",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "turn",
+    "az": 0,
+    "el": 0,
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-turn-three-quarter",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "turn",
+    "az": 45,
+    "el": 0,
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-turn-side",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "turn",
+    "az": 90,
+    "el": 0,
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-turn-back",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "turn",
+    "az": 180,
+    "el": 0,
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-expression-neutral",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "expression",
+    "expression": "neutral",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-expression-question",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "expression",
+    "expression": "question",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-expression-focus",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "expression",
+    "expression": "focus",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-expression-aha",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "expression",
+    "expression": "aha",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-pose-ask",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "pose",
+    "pose": "ask",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-pose-discover",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "pose",
+    "pose": "discover",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char06-pose-practice",
+    "character": "CHAR-06-THE-BEGINNER",
+    "kind": "pose",
+    "pose": "practice",
+    "reference": "char06-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-turn-front",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "turn",
+    "az": 0,
+    "el": 0,
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-turn-three-quarter",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "turn",
+    "az": 45,
+    "el": 0,
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-turn-side",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "turn",
+    "az": 90,
+    "el": 0,
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-turn-back",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "turn",
+    "az": 180,
+    "el": 0,
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-expression-neutral",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "expression",
+    "expression": "neutral",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-expression-question",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "expression",
+    "expression": "question",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-expression-focus",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "expression",
+    "expression": "focus",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-expression-aha",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "expression",
+    "expression": "aha",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-pose-overload",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "pose",
+    "pose": "overload",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-pose-block",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "pose",
+    "pose": "block",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char07-pose-breakdown",
+    "character": "CHAR-07-THE-SYSTEM",
+    "kind": "pose",
+    "pose": "breakdown",
+    "reference": "char07-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-turn-front",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "turn",
+    "az": 0,
+    "el": 0,
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-turn-three-quarter",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "turn",
+    "az": 45,
+    "el": 0,
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-turn-side",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "turn",
+    "az": 90,
+    "el": 0,
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-turn-back",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "turn",
+    "az": 180,
+    "el": 0,
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-expression-neutral",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "expression",
+    "expression": "neutral",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-expression-question",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "expression",
+    "expression": "question",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-expression-focus",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "expression",
+    "expression": "focus",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-expression-aha",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "expression",
+    "expression": "aha",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-pose-goal",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "pose",
+    "pose": "goal",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-pose-sprint",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "pose",
+    "pose": "sprint",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+  },
+  {
+    "id": "char08-pose-celebrate",
+    "character": "CHAR-08-FUTURE-SELF",
+    "kind": "pose",
+    "pose": "celebrate",
+    "reference": "char08-sheet.jpeg",
+    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
   }
 ]

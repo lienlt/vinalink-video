@@ -7,3 +7,6 @@ export {createAICharacter} from './ai-character.mjs';
 export {createCharacter,CHARACTER_FACTORIES,TURNAROUND,inspectionCamera} from './character-views.mjs';
 export {createSkeptic} from './skeptic.mjs';
 export {createManager} from './manager.mjs';
+export {createBeginner} from './beginner.mjs';
+export {createSystem} from './system.mjs';
+export {createFutureSelf} from './future-self.mjs';

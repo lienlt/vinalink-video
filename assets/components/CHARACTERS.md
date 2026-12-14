@@ -1,5 +1,5 @@
-# Five-character cast — prototype
-All five are original procedural Three.js assets using native space.THREE. Same mesh is used at all four angles, not separate front/side sprites. No skinned rig or exact sculpt. CHAR-02 has hero, four-view turnaround and four-expression reference sheets in assets/visual-identity; the dedicated action pose sheet is still pending. Existing mesh has not been revised or reviewed against the new sheets. CHAR-03 generated sheet is a reference, not a mesh. No logo copied from generated sheet; logo requires authorized vector asset.
+# Eight-character cast — prototype
+All eight are original procedural Three.js assets using native space.THREE. Same mesh is used at all four angles, not separate front/side sprites. No skinned rig or exact sculpt. CHAR-02 has hero, four-view turnaround and four-expression reference sheets in assets/visual-identity; the dedicated action pose sheet is still pending. Existing mesh has not been revised or reviewed against the new sheets. CHAR-03 generated sheet is a reference, not a mesh. No logo copied from generated sheet; logo requires authorized vector asset.
 ```js
 import {createCharacter,inspectionCamera} from './assets/components/index.mjs';
 const a=createCharacter(space.THREE,'CHAR-01-STRATEGIST');
@@ -16,3 +16,6 @@ Each factory exposes root/head/torso/hips/arms/legs, pose(name,amount), expressi
 
 ## CHAR-04 and CHAR-05
 Both use business-character.mjs and the same public rig interface as CHAR-01. Reference sheets supplied in chat; binary upload pending. CHAR-04: verify, compare, challenge, think; CHAR-05: direct, review, decide, pressure. Both accept neutral/point/present/question and neutral/question/focus/aha. Native renders and visual approval pending. No prop animation, locomotion or skinned rig claimed.
+
+## CHAR-06 through CHAR-08
+CHAR-06 Beginner: ask/discover/practice, curious/confused/excited. CHAR-07 System: overload/block/breakdown, overloaded/error/annoyed/collapsed. CHAR-08 Future Self: goal/sprint/celebrate, confident/determined/satisfied. Same factory API and Y-up/+Z-forward geometry. Beginner and Future Self share learner-character.mjs; System has its own filing cabinet geometry, gear and lock. Sprint is a static pose, not a locomotion cycle. Cape is a single double-sided procedural surface, not cloth simulation. Reference upload, native render and human approval pending.

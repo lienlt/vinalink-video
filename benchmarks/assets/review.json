@@ -498,6 +498,270 @@
       "defects": null,
       "renderSha256": null,
       "reviewer": null
+    },
+    {
+      "id": "char06-turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-pose-ask",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-pose-discover",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char06-pose-practice",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-pose-overload",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-pose-block",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char07-pose-breakdown",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-turn-front",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-turn-three-quarter",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-turn-side",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-turn-back",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-expression-neutral",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-expression-question",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-expression-focus",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-expression-aha",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-pose-goal",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-pose-sprint",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
+    },
+    {
+      "id": "char08-pose-celebrate",
+      "status": "NOT_RUN",
+      "scores": null,
+      "defects": [],
+      "renderSha256": null,
+      "reviewer": null
     }
   ],
   "lockRule": "All required samples for a component must be rendered and individually approved against the original reference; record source hashes, render hashes and reviewer. No automatic lock."
