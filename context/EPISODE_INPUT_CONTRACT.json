@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "required": [
     "script.txt",
     "voice.wav"
@@ -69,5 +69,15 @@
     "timing": "Estimated only; actual voice.wav required for final alignment",
     "qa_audit": "Script-only; not render or factual approval",
     "director": "../directors/scene-director/HANDOFF.md"
+  },
+  "material_intake": {
+    "required": [
+      "raw_material"
+    ],
+    "voice_mode": "USER_SUPPLIED_ONLY",
+    "pre_voice_output": "VERIFIED_SPOKEN_SCRIPT",
+    "checkpoint": "AWAITING_USER_VOICE",
+    "resume_requires": "voice.wav",
+    "pipeline": "../pipeline/STAGES.json"
   }
 }

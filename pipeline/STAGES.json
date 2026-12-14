@@ -1,0 +1,171 @@
+{
+  "version": "1.0",
+  "mode": "AGENT_ORCHESTRATED",
+  "status": "NOT_RUN",
+  "initial": "RAW_MATERIAL_RECORD",
+  "stages": [
+    {
+      "id": "01",
+      "name": "material",
+      "input": "RAW_MATERIAL_RECORD",
+      "output": "MATERIAL_INTELLIGENCE_MAP",
+      "skills": [
+        "marketing:skills/customer-research/SKILL.md",
+        "research:skills/gpt-researcher/SKILL.md"
+      ],
+      "gate": "Preserve provenance, extract observations, entities, mechanism, limits, unknowns; classify source and do not treat claims as facts."
+    },
+    {
+      "id": "02",
+      "name": "audience",
+      "input": "MATERIAL_INTELLIGENCE_MAP",
+      "output": "AUDIENCE_MIND_MAP",
+      "skills": [
+        "marketing:skills/customer-research/SKILL.md"
+      ],
+      "gate": "Use channel audience context and actual quotes; distinguish evidence from inferred mind states."
+    },
+    {
+      "id": "03",
+      "name": "creative",
+      "input": "AUDIENCE_MIND_MAP",
+      "output": "CREATIVE_OPPORTUNITY_MAP",
+      "skills": [
+        "marketing:skills/content-strategy/SKILL.md",
+        "marketing:skills/marketing-ideas/SKILL.md"
+      ],
+      "gate": "Generate diverse angles from material and audience; reject irrelevant novelty."
+    },
+    {
+      "id": "04",
+      "name": "mind-shift",
+      "input": "CREATIVE_OPPORTUNITY_MAP",
+      "output": "MIND_SHIFT_CONTRACT",
+      "skills": [
+        "local:intelligence/mind-shift/SKILL.md"
+      ],
+      "gate": "Select an evidence-backed angle and target transferable capability; provisional until evidence pass."
+    },
+    {
+      "id": "05",
+      "name": "evidence",
+      "input": "MIND_SHIFT_CONTRACT",
+      "output": "ANGLE_BOUND_EVIDENCE",
+      "skills": [
+        "research:skills/gpt-researcher/SKILL.md"
+      ],
+      "gate": "Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails."
+    },
+    {
+      "id": "06",
+      "name": "value",
+      "input": "ANGLE_BOUND_EVIDENCE",
+      "output": "VALUE_PRODUCT",
+      "skills": [
+        "education:skills/learning-objectives/SKILL.md",
+        "education:skills/didactic-reduction/SKILL.md",
+        "education:skills/microlearning-design/SKILL.md",
+        "education:skills/assessment-design/SKILL.md"
+      ],
+      "gate": "Observable capability, concrete example, reusable artifact and transfer test."
+    },
+    {
+      "id": "07",
+      "name": "hook",
+      "input": "VALUE_PRODUCT",
+      "output": "HOOK_PACKAGE",
+      "skills": [
+        "youtube-agent:skills/yt-script/SKILL.md",
+        "youtube-agent:skills/yt-package/SKILL.md"
+      ],
+      "gate": "Generate, score and choose honest hook/title/thumbnail promise; no unsupported claims."
+    },
+    {
+      "id": "08",
+      "name": "script",
+      "input": "HOOK_PACKAGE",
+      "output": "PURE_SPOKEN_SCRIPT_HANDOFF",
+      "skills": [
+        "content-creator:skills/claude-youtube/SKILL.md",
+        "youtube-agent:skills/yt-script/SKILL.md"
+      ],
+      "gate": "Use approved evidence and value; preserve pure spoken V3 contract; no scene implementation."
+    },
+    {
+      "id": "09",
+      "name": "editorial",
+      "input": "PURE_SPOKEN_SCRIPT_HANDOFF",
+      "output": "VERIFIED_SPOKEN_SCRIPT",
+      "skills": [
+        "marketing:skills/copy-editing/SKILL.md"
+      ],
+      "gate": "Vietnamese voice, fact mapping, cue integrity, no invented QA scores; content-writer optional only after license and language validation."
+    },
+    {
+      "id": "10",
+      "name": "voice",
+      "input": "VERIFIED_SPOKEN_SCRIPT",
+      "output": "VOICE_ALIGNMENT",
+      "skills": [
+        "local:pipeline/VOICE_HANDOFF.md"
+      ],
+      "gate": "Mandatory user voice.wav; no synthesis; stop AWAITING_USER_VOICE; align actual audio after provided."
+    },
+    {
+      "id": "11",
+      "name": "direction",
+      "input": "VOICE_ALIGNMENT",
+      "output": "DIRECTOR_BOOK_AND_NATIVE_STORYBOARD",
+      "skills": [
+        "local:directors/scene-director/README.md",
+        "local:directors/scene-director/HANDOFF.md"
+      ],
+      "gate": "Use pinned DirectorSKILL and KHAI MỞ, native drawn storyboard and validation."
+    },
+    {
+      "id": "12",
+      "name": "production",
+      "input": "DIRECTOR_BOOK_AND_NATIVE_STORYBOARD",
+      "output": "CONTENT_ARTIFACT",
+      "skills": [
+        "local:engines/motion-educator/SKILL.md"
+      ],
+      "gate": "Keep native renderer, prototype assets optional, enforce style gate and approval."
+    },
+    {
+      "id": "13",
+      "name": "qa",
+      "input": "CONTENT_ARTIFACT",
+      "output": "QA_RECORD",
+      "skills": [
+        "local:docs/QUALITY.md"
+      ],
+      "gate": "Evidence-based technical and human review; HOLD release if not approved."
+    },
+    {
+      "id": "14",
+      "name": "distribution-learning",
+      "input": "QA_RECORD",
+      "output": "CONTENT_PACKAGE_AND_LEARNING_RECORD",
+      "skills": [
+        "marketing:skills/social/SKILL.md",
+        "youtube-agent:skills/yt-package/SKILL.md",
+        "youtube-agent:skills/yt-retention/SKILL.md"
+      ],
+      "gate": "Draft package only; never publish without approval. Learning needs real post-publication metrics."
+    }
+  ],
+  "policy": {
+    "readAllPriorRecords": true,
+    "failClosed": true,
+    "automaticPublish": false,
+    "voiceGeneration": false,
+    "paidCalls": false,
+    "styleGate": "UNCHANGED",
+    "humanCheckpoints": [
+      "script/voice handoff",
+      "native storyboard approval",
+      "style and release approval"
+    ]
+  }
+}

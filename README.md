@@ -27,3 +27,6 @@ Initialize the pinned MIT DirectorSKILL submodule:
 git submodule update --init directors/scene-director/upstream
 ```
 Read directors/scene-director/README.md and HANDOFF.md before native storyboard. Direction only; native renderer unchanged. Integration benchmark NOT_RUN.
+
+## KHAI MỞ Content Factory
+Material-only intake: follow pipeline/README.md. Five additional licensed source submodules pinned; two README-only license candidates held pending review. User provides voice after script; no TTS. Agent-driven workflow, not yet benchmarked end to end.

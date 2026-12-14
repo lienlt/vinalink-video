@@ -14,3 +14,6 @@ Initialize the pinned submodule with git submodule update --init directors/scene
 
 ## Approved creative positioning: KHAI MỞ
 CHANNEL_IDENTITY.json#creative_positioning is authoritative for the creative territory, tagline and viewer transformation. Apply it to every episode direction before storyboard; use the adaptive journey and methods in CREATIVE_PRINCIPLES.md and directors/scene-director/HANDOFF.md. This approval concerns positioning only, not style, assets or release readiness.
+
+## Material-to-video pipeline
+For raw material input use pipeline/README.md, STAGES.json, SOURCES.lock.json and contracts/RECORD_CONTRACT.md. Follow upstream skills at pinned versions and the channel positioning. Stop after verified script with AWAITING_USER_VOICE; user supplies voice.wav, never synthesize. Resume on actual alignment, then native direction/render/QA gates. HOLD_LICENSE sources disabled; no automatic publishing or invented PASS. Existing approved style and human gates unchanged.

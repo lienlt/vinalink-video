@@ -1,0 +1,116 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "research",
+      "repository": "assafelovic/gpt-researcher",
+      "sha": "38bfe6814ef48dd9b8787b5f851a3c18236848ef",
+      "license": "Apache-2.0",
+      "entries": [
+        "skills/gpt-researcher/SKILL.md"
+      ],
+      "notes": "Research runtime optional; no paid API or external data transfer without authorization.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/research"
+    },
+    {
+      "id": "marketing",
+      "repository": "coreyhaines31/marketingskills",
+      "sha": "64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1",
+      "license": "MIT",
+      "entries": [
+        "skills/customer-research/SKILL.md",
+        "skills/content-strategy/SKILL.md",
+        "skills/marketing-psychology/SKILL.md",
+        "skills/marketing-ideas/SKILL.md",
+        "skills/copy-editing/SKILL.md",
+        "skills/social/SKILL.md"
+      ],
+      "notes": "Customer evidence, ideation, Vietnamese editorial fallback and distribution.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/marketing"
+    },
+    {
+      "id": "education",
+      "repository": "twe-nextgen/skills",
+      "sha": "541e1ddf7bae353d6385b4a832a7944fedfc6cad",
+      "license": "MIT",
+      "entries": [
+        "skills/learning-objectives/SKILL.md",
+        "skills/didactic-reduction/SKILL.md",
+        "skills/microlearning-design/SKILL.md",
+        "skills/assessment-design/SKILL.md"
+      ],
+      "notes": "Observable capability, learning and practice artifact.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/education"
+    },
+    {
+      "id": "youtube-agent",
+      "repository": "Jakeschincariol/youtube-agent-skill",
+      "sha": "a2feb2104981a375ffd4f87ee04f4f5344ac43c6",
+      "license": "MIT",
+      "entries": [
+        "skills/yt-script/SKILL.md",
+        "skills/yt-package/SKILL.md",
+        "skills/yt-retention/SKILL.md",
+        "skills/yt-plan/SKILL.md"
+      ],
+      "notes": "Hook scoring, packaging and retrospective metrics.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/youtube-agent"
+    },
+    {
+      "id": "content-creator",
+      "repository": "alig4lfe/claude-content-creator",
+      "sha": "deddd74c0951230e00e76853ffb4ee002c022e63",
+      "license": "MIT",
+      "entries": [
+        "skills/claude-youtube/SKILL.md"
+      ],
+      "notes": "Script workflow, use script subskill referenced by upstream router only.",
+      "status": "PINNED_NOT_BENCHMARKED",
+      "path": "upstream/content-creator"
+    },
+    {
+      "id": "content-skill-pack",
+      "repository": "Samin12/content-skill-pack",
+      "sha": "d8359683a062023e28c5864a74aefe07970d5cdb",
+      "license": "README declares MIT; LICENSE file not found",
+      "entries": [
+        "skills/ideation/SKILL.md"
+      ],
+      "notes": "HOLD_LICENSE: reference pin only, do not load or redistribute until license confirmed.",
+      "status": "HOLD_LICENSE",
+      "path": "upstream/content-skill-pack"
+    },
+    {
+      "id": "content-writer",
+      "repository": "sociilabs/claude-content-writer",
+      "sha": "53e42c979797fc28c5d2ff09dbafc63227e12cbe",
+      "license": "README declares MIT; linked LICENSE unavailable",
+      "entries": [
+        "SKILL.md"
+      ],
+      "notes": "HOLD_LICENSE: reference pin only; do not run STE on Vietnamese; marketing copy-editing fallback.",
+      "status": "HOLD_LICENSE",
+      "path": "upstream/content-writer"
+    }
+  ],
+  "existing": [
+    {
+      "id": "scene-director",
+      "path": "directors/scene-director/upstream",
+      "sha": "c65ae0d14457053efb1e354c7e7f7e120d97fad1"
+    },
+    {
+      "id": "motion-educator",
+      "path": "engines/motion-educator",
+      "sha": "7ff07ee71d02ebc31ffc128da5a59351c413b1fd"
+    }
+  ],
+  "voice": {
+    "mode": "USER_SUPPLIED_ONLY",
+    "tts": false
+  }
+}

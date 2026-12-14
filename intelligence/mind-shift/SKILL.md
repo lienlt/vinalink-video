@@ -1,0 +1,5 @@
+---
+name: vinalink-mind-shift
+description: Select an evidence-grounded capability transformation from material and audience research under the KHAI MỞ positioning.
+---
+Read context/CHANNEL_IDENTITY.json, AUDIENCE_CONTEXT.json and CREATIVE_PRINCIPLES.md. Use KM01–KM06 adaptively. For each candidate angle identify current practice, actual signal, hidden limitation or opportunity, mechanism, target mental model, transferable capability, visible proof, actionable asset and transfer test. Compare fit, evidence strength, novelty, usefulness and feasibility; do not invent numerical scores. Choose a provisional angle and state alternatives rejected and why. Output MIND_SHIFT_CONTRACT with approved_angle_candidate, currentIdentity, currentBehavior, hiddenLimitation, targetIdentity, newMentalModel, transferableCapability, visibleProof, actionableAsset, transferTest, selectedMethods, evidenceNeeds, confidence and status. Stage 05 must verify evidence before angle approval; if it fails return to 03/04. Do not manufacture a misconception. No fixed six-beat order. This is a minimal channel-specific adapter, not a restored historical Mind Gap bank.
