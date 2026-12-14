@@ -2,115 +2,12 @@
   "version": "3.1",
   "mode": "AGENT_ORCHESTRATED",
   "status": "NOT_RUN",
-  "initial": "RAW_MATERIAL_RECORD",
+  "initial": "USER_SCRIPT_AND_VOICE",
   "stages": [
-    {
-      "id": "01",
-      "name": "material",
-      "input": "RAW_MATERIAL_RECORD",
-      "output": "MATERIAL_INTELLIGENCE_MAP",
-      "skills": [
-        "marketing:skills/customer-research/SKILL.md",
-        "video-production:skills/video-production/SKILL.md"
-      ],
-      "gate": "Read supplied material only. Preserve provenance, observations, limits and unknowns. Treat assertions as unverified. No external evidence search yet."
-    },
-    {
-      "id": "02",
-      "name": "customer-psychological-gap",
-      "input": "MATERIAL_INTELLIGENCE_MAP",
-      "output": "AUDIENCE_MIND_MAP",
-      "skills": [
-        "marketing:skills/customer-research/SKILL.md"
-      ],
-      "gate": "Identify a concrete customer situation, current belief or behavior, desired outcome and psychological barrier from the material. Separate observed signals from hypotheses. Never invent quotes or gaps."
-    },
-    {
-      "id": "03",
-      "name": "creative",
-      "input": "AUDIENCE_MIND_MAP",
-      "output": "CREATIVE_OPPORTUNITY_MAP",
-      "skills": [
-        "marketing:skills/content-strategy/SKILL.md",
-        "marketing:skills/marketing-ideas/SKILL.md",
-        "creative-director:creative-director/SKILL.md",
-        "lateral-thinking:skills/lateral/SKILL.md"
-      ],
-      "gate": "Propose distinct ideas tied to the customer gap and supplied material. Explain how each could help. Generate diverse angles from material and audience; reject irrelevant novelty. Use insight, structured ideation and verified inversion/analogy; cite Serge Shima when adapting CC-BY material."
-    },
-    {
-      "id": "04",
-      "name": "mind-shift",
-      "input": "CREATIVE_OPPORTUNITY_MAP",
-      "output": "MIND_SHIFT_CONTRACT",
-      "skills": [
-        "local:intelligence/mind-shift/SKILL.md",
-        "lateral-thinking:skills/inversion/SKILL.md"
-      ],
-      "gate": "Select a provisional idea from 03 and name the change in understanding or ability. List assumptions to check later. No new research or script yet."
-    },
-    {
-      "id": "05",
-      "name": "value",
-      "input": "MIND_SHIFT_CONTRACT",
-      "output": "VALUE_PRODUCT",
-      "skills": [
-        "education:skills/learning-objectives/SKILL.md",
-        "education:skills/didactic-reduction/SKILL.md",
-        "education:skills/microlearning-design/SKILL.md",
-        "education:skills/assessment-design/SKILL.md"
-      ],
-      "gate": "Design value from the selected idea. Specify what the viewer will be able to do, a concrete example, reusable tool and transfer test."
-    },
-    {
-      "id": "06",
-      "name": "hook-options",
-      "input": "VALUE_PRODUCT",
-      "output": "HOOK_PACKAGE",
-      "skills": [
-        "youtube-agent:skills/yt-script/SKILL.md",
-        "youtube-agent:skills/yt-package/SKILL.md"
-      ],
-      "gate": "Present multiple distinct honest openings for the same value. Stop at AWAITING_HUMAN_HOOK. Only a human selects the exact opening. No default or automated selection."
-    },
-    {
-      "id": "07",
-      "name": "evidence",
-      "input": "HOOK_PACKAGE",
-      "output": "ANGLE_BOUND_EVIDENCE",
-      "skills": [
-        "research:skills/gpt-researcher/SKILL.md",
-        "video-production:skills/video-production/SKILL.md"
-      ],
-      "gate": "Only after human selection, investigate the chosen hook and value. Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically. If the promise changes, return to 06 for a new human choice."
-    },
-    {
-      "id": "08",
-      "name": "script",
-      "input": "ANGLE_BOUND_EVIDENCE",
-      "output": "PURE_SPOKEN_SCRIPT_HANDOFF",
-      "skills": [
-        "content-creator:skills/claude-youtube/SKILL.md",
-        "youtube-agent:skills/yt-script/SKILL.md",
-        "storytelling:skills/long-form-youtube/SKILL.md"
-      ],
-      "gate": "Write only after stage 07 passes. Preserve the human-selected hook verbatim and fulfill its promise. Use approved evidence and value; preserve pure spoken V3 contract; no scene implementation. For 6–25 minute scripts track chapter promises, loops and payoffs; not a fixed formula."
-    },
-    {
-      "id": "09",
-      "name": "editorial",
-      "input": "PURE_SPOKEN_SCRIPT_HANDOFF",
-      "output": "VERIFIED_SPOKEN_SCRIPT",
-      "skills": [
-        "marketing:skills/copy-editing/SKILL.md",
-        "video-production:skills/video-production/SKILL.md"
-      ],
-      "gate": "Vietnamese voice, fact mapping, cue integrity, no invented QA scores; content-writer optional only after license and language validation. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
-    },
     {
       "id": "10",
       "name": "voice",
-      "input": "VERIFIED_SPOKEN_SCRIPT",
+      "input": "USER_SCRIPT_AND_VOICE",
       "output": "VOICE_ALIGNMENT",
       "skills": [
         "local:pipeline/VOICE_HANDOFF.md"
@@ -160,18 +57,6 @@
         "local:pipeline/PRODUCTION_V3.md"
       ],
       "gate": "Evidence-based technical and human review; HOLD release if not approved. Apply transferable review methods to native output; do not run HyperFrames-specific checks on incompatible output. Fix and recheck actual frames. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically. Follow V3 checkpoint and QA mapping; upstream alternate runtimes disabled."
-    },
-    {
-      "id": "14",
-      "name": "distribution-learning",
-      "input": "QA_RECORD",
-      "output": "CONTENT_PACKAGE_AND_LEARNING_RECORD",
-      "skills": [
-        "marketing:skills/social/SKILL.md",
-        "youtube-agent:skills/yt-package/SKILL.md",
-        "youtube-agent:skills/yt-retention/SKILL.md"
-      ],
-      "gate": "Draft package only; never publish without approval. Learning needs real post-publication metrics."
     }
   ],
   "policy": {
@@ -182,21 +67,20 @@
     "paidCalls": false,
     "styleGate": "UNCHANGED",
     "humanCheckpoints": [
-      "human hook selection after 06 before research",
-      "script/voice handoff",
-      "native storyboard approval",
+      "user script and voice",
+      "native storyboard and still approval",
       "style and release approval"
     ],
     "assetFactory": "ISOLATED_BENCHMARK_ONLY",
     "renderer": "MOTION_EDUCATOR_UNCHANGED",
-    "orchestration": "LOCAL_CHECKPOINT_BOARD_CODE_ADDED_NOT_TESTED",
-    "qa": "LOCAL_NATIVE_MEDIA_CODE_ADDED_NOT_TESTED"
+    "orchestration": "LOCAL_CHECKPOINT_BOARD",
+    "qa": "LOCAL_NATIVE_MEDIA"
   },
   "runtime": {
     "checkpoint": "scripts/factory_runtime.py",
     "board": "scripts/factory_runtime.py",
     "cache_qa": "scripts/native_media.py",
     "documentation": "pipeline/RUNTIME.md",
-    "status": "CODE_ADDED_NOT_RUN"
+    "status": "RENDER_ONLY"
   }
 }

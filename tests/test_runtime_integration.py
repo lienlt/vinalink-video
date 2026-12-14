@@ -18,9 +18,13 @@ class Integration(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         self.d = Path(temp.name)
-        self.material = self.d / "material"
-        self.material.write_text("fixture")
-        self.s = f.init(self.d, "fixture", self.material)
+        self.script = self.d / "script.txt"
+        self.script.write_text("Lời đọc do người dùng cung cấp.")
+        self.wav = self.d / "voice.wav"
+        with wave.open(str(self.wav), "wb") as w:
+            w.setparams((1, 2, 16000, 0, "NONE", ""))
+            w.writeframes(bytes(3200))
+        self.s = f.init(self.d, "fixture", self.script)
 
     def reload(self):
         self.s = f.load(self.d / "state.json")
@@ -37,112 +41,81 @@ class Integration(unittest.TestCase):
         f.save(path, record)
         f.record(self.d, self.s, i, path, files)
 
-    def test_revision_cap_preserves_history(self):
-        first = f.stages()[0]
-        for _ in range(3):
-            self.submit(first, status="HOLD", QA={})
-            self.assertEqual(self.reload()["status"], "HOLD")
-        with self.assertRaisesRegex(ValueError, "revision cap"):
-            self.submit(first)
-        self.assertEqual(len(list((self.d / "history/01").glob("*.json"))), 3)
-        self.assertEqual(self.reload()["status"], "HOLD")
-
-    def prepare_hooks(self):
-        stages = f.stages()
-        self.assertEqual([x["name"] for x in stages[4:8]],
-                         ["value", "hook-options", "evidence", "script"])
-        for left, right in zip(stages[:7], stages[1:8]):
-            self.assertEqual(left["output"], right["input"])
-        self.submit(stages[0], [self.material])
-        self.submit(stages[1], payload=dict(current="A", desired="B", gap="barrier"))
-        self.submit(stages[2], payload=dict(ideas=[dict(id="a", text="first"), dict(id="b", text="second")]))
-        self.submit(stages[3], payload=dict(idea_id="b"))
-        self.submit(stages[4], payload=dict(value="an observable action"))
-        self.hooks = [dict(id="h1", text="one"), dict(id="h2", text="two")]
-        for bad in (self.hooks[:1], [self.hooks[0], dict(id="h2", text=" ONE ")], self.hooks * 2):
+    def test_direct_intake(self):
+        self.assertEqual([x["id"] for x in f.stages()], ["10","11","12","13"])
+        with tempfile.TemporaryDirectory() as other:
+            d = Path(other)
             with self.assertRaises(ValueError):
-                self.submit(stages[5], payload=dict(hooks=bad))
-        self.submit(stages[5], payload=dict(hooks=self.hooks))
-        self.assertEqual(self.reload()["status"], "AWAITING_HUMAN_HOOK")
-
-    def evidence(self, hook_id="h2"):
-        self.submit(f.stages()[6], payload=dict(hook_id=hook_id),
-                    evidence=[dict(claim_id="fixture", source="fixture", locator="1", verified=True)])
-
-    def test_human_before_research_and_evidence_before_script(self):
-        self.prepare_hooks()
-        with self.assertRaises(ValueError):
-            self.evidence()
-        for key, reviewer in (("missing", "fixture"), ("h2", " ")):
+                f.init(d, "bad", self.script, self.script)
+            state = f.init(d, "pilot", self.script, self.wav)
+            self.assertEqual(f.status(state)["next"], "10")
+            self.assertEqual(state["script"], f.file_ref(self.script))
+            self.assertEqual(state["voice"], f.file_ref(self.wav))
             with self.assertRaises(ValueError):
-                f.select_hook(self.d, self.s, key, reviewer)
-        f.select_hook(self.d, self.s, "h2", "fixture")
-        self.assertEqual(self.reload()["next"], "07")
-        with self.assertRaises(ValueError):
-            self.evidence("h1")
-        with self.assertRaises(ValueError):
-            self.submit(f.stages()[6], payload=dict(hook_id="h2"))
-        with self.assertRaises(ValueError):
-            self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="two"))
-        self.evidence()
-        with self.assertRaises(ValueError):
-            self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="one"))
-        f.invalidate(self.s, "05")
-        self.assertNotIn("selected_hook", self.s)
-        self.assertNotIn("07", self.s["records"])
-        self.submit(f.stages()[4], payload=dict(value="changed"))
-        self.submit(f.stages()[5], payload=dict(hooks=self.hooks))
-        self.assertEqual(self.reload()["status"], "AWAITING_HUMAN_HOOK")
+                f.init(d, "pilot", self.script, self.wav)
 
-    def checkpoint(self):
-        self.prepare_hooks()
-        f.select_hook(self.d, self.s, "h2", "fixture")
-        self.evidence()
-        self.submit(f.stages()[7], payload=dict(hook_id="h2", opening="two"))
-        self.submit(f.stages()[8], [self.material])
+    def test_empty_script_and_legacy(self):
+        self.script.write_text("   ")
+        with tempfile.TemporaryDirectory() as other, self.assertRaises(ValueError):
+            f.init(Path(other), "bad", self.script)
+        self.assertEqual(f.status({"material": {}})["status"], "HOLD")
+
+    def test_voice_and_invalidation(self):
         self.assertEqual(self.reload()["status"], "AWAITING_USER_VOICE")
-
-    def test_validation_resume_stale_input(self):
         first = f.stages()[0]
-        for bad in (dict(episode_id="wrong"), dict(QA={}), dict(unresolved=["open"])):
+        with self.assertRaises(ValueError):
+            self.submit(first, [self.wav])
+        f.attach_voice(self.d, self.s, self.wav)
+        for changes in (dict(QA={}), dict(episode_id="wrong"), dict(unresolved=["open"])):
             with self.assertRaises(ValueError):
-                self.submit(first, **bad)
-        self.submit(first, [self.material])
-        self.assertEqual(self.reload()["next"], "02")
-        self.material.write_text("changed")
-        self.assertEqual(self.reload()["status"], "HOLD")
-        self.assertEqual(self.reload()["next"], "01")
-        raw = self.d / "raw-material"
-        raw.chmod(0o600)
-        raw.write_text("changed")
-        self.assertEqual(self.reload()["reason"], "raw material changed")
-
-    def test_voice_and_exact_attachment(self):
-        self.checkpoint()
-        stage = f.stages()[9]
+                self.submit(first, [self.wav], **changes)
         with self.assertRaises(ValueError):
-            self.submit(stage, [self.material])
-        wav = self.d / "fixture.wav"
-        with wave.open(str(wav), "wb") as w:
-            w.setparams((1, 2, 16000, 0, "NONE", ""))
-            w.writeframes(bytes(3200))  # silence for file handling only
-        content = wav.read_bytes()
-        wav.write_bytes(content[:-2])
-        with self.assertRaises(ValueError):
-            f.attach_voice(self.d, self.s, wav)
-        wav.write_bytes(content)
-        f.attach_voice(self.d, self.s, wav)
-        with self.assertRaises(ValueError):
-            self.submit(stage, [self.material])
-        self.submit(stage, [wav])
+            self.submit(first, [self.script])
+        self.submit(first, [self.wav])
         self.assertEqual(self.reload()["next"], "11")
-        wav.write_bytes(b"changed")
-        self.assertEqual(self.reload()["status"], "AWAITING_USER_VOICE")
+        self.wav.write_bytes(self.wav.read_bytes() + b"changed")
+        self.assertEqual(self.reload()["status"], "HOLD")
+        f.attach_voice(self.d, self.s, self.wav)
+        self.assertEqual(self.reload()["next"], "10")
+        self.assertTrue((self.d / "history/10/001.json").exists())
+        self.script.write_text("changed")
+        self.assertEqual(self.reload()["status"], "HOLD")
+
+    def test_render_evidence(self):
+        f.attach_voice(self.d, self.s, self.wav)
+        voice, direction, production, review = f.stages()
+        self.submit(voice, [self.wav])
+        plan = self.d / "storyboard.json"
+        f.save(plan, dict(template="isometric", format="1920x1080"))
+        with self.assertRaises(ValueError):
+            self.submit(direction, [plan])
+        f.save(plan, dict(template="isometric", format="1080x1920"))
+        self.submit(direction, [plan])
+        with self.assertRaises(ValueError):
+            self.submit(production, [self.wav])
+        report = self.d / "qa.json"
+        state = {"records": {"12": {"files": [{"path": "film.mp4", "sha256": "fixture"}]}}}
+        data = dict(sha256="stale", audio={"input_i": "-14"}, errors=[],
+                    technical_status="TECHNICAL_CHECKS_CLEAR")
+        f.save(report, data)
+        with self.assertRaises(ValueError):
+            f.check_delivery(state, review["id"], [f.file_ref(report)])
+        f.save(report, dict(data, sha256="fixture"))
+        f.check_delivery(state, review["id"], [f.file_ref(report)])
+
+    def test_revision_cap(self):
+        f.attach_voice(self.d, self.s, self.wav)
+        for _ in range(3):
+            self.submit(f.stages()[0], status="HOLD", QA={})
+        with self.assertRaisesRegex(ValueError, "revision cap"):
+            self.submit(f.stages()[0], [self.wav])
 
     def test_invalid_wav(self):
-        self.checkpoint()
         with self.assertRaises(ValueError):
-            f.attach_voice(self.d, self.s, self.material)
+            f.attach_voice(self.d, self.s, self.script)
+        self.wav.write_bytes(self.wav.read_bytes()[:-2])
+        with self.assertRaises(ValueError):
+            f.attach_voice(self.d, self.s, self.wav)
         self.assertEqual(self.reload()["status"], "AWAITING_USER_VOICE")
 
     def test_interrupted_save_and_writer_lock(self):
@@ -151,7 +124,7 @@ class Integration(unittest.TestCase):
                 self.fail("second writer")
         with self.assertRaises(TypeError):
             f.save(self.d / "state.json", {"broken": object()})
-        self.assertEqual(self.reload()["next"], "01")
+        self.assertEqual(self.reload()["next"], "10")
 
     def test_board_read_only(self):
         # Bind to an ephemeral localhost port and print the chosen port.
@@ -172,10 +145,11 @@ f.board(f.Path(sys.argv[1]), 0)
                 url = "http://127.0.0.1:" + proc.stdout.readline().strip()
                 with urlopen(url, timeout=5) as r:
                     self.assertIn("KHAI MỞ", r.read().decode())
-                self.submit(f.stages()[0])
+                f.attach_voice(self.d, self.s, self.wav)
+                self.submit(f.stages()[0], [self.wav])
                 with urlopen(url + "/status", timeout=5) as r:
                     board = json.load(r)
-                    self.assertEqual(board["current"]["next"], "02")
+                    self.assertEqual(board["current"]["next"], "11")
                     self.assertEqual(len(board["stages"]), len(f.stages()))
                 with self.assertRaises(HTTPError) as error:
                     urlopen(Request(url, method="POST"), timeout=5)

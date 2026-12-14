@@ -70,14 +70,11 @@
     "qa_audit": "Script-only; not render or factual approval",
     "director": "../directors/scene-director/HANDOFF.md"
   },
-  "material_intake": {
-    "required": [
-      "raw_material"
-    ],
-    "voice_mode": "USER_SUPPLIED_ONLY",
-    "pre_voice_output": "VERIFIED_SPOKEN_SCRIPT",
-    "checkpoint": "AWAITING_USER_VOICE",
-    "resume_requires": "voice.wav",
-    "pipeline": "../pipeline/STAGES.json"
+  "render_intake": {
+    "script": "USER_SUPPLIED_VERBATIM",
+    "voice": "USER_SUPPLIED_ONLY",
+    "first_stage": "10",
+    "delivery": "MP4",
+    "script_generation": false
   }
 }

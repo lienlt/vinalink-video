@@ -2,38 +2,6 @@
 	path = directors/scene-director/upstream
 	url = https://github.com/wuwangzhang1216/DirectorSKILL.git
 
-[submodule "upstream/research"]
-	path = upstream/research
-	url = https://github.com/assafelovic/gpt-researcher.git
-
-[submodule "upstream/marketing"]
-	path = upstream/marketing
-	url = https://github.com/coreyhaines31/marketingskills.git
-
-[submodule "upstream/education"]
-	path = upstream/education
-	url = https://github.com/twe-nextgen/skills.git
-
-[submodule "upstream/youtube-agent"]
-	path = upstream/youtube-agent
-	url = https://github.com/Jakeschincariol/youtube-agent-skill.git
-
-[submodule "upstream/content-creator"]
-	path = upstream/content-creator
-	url = https://github.com/alig4lfe/claude-content-creator.git
-
-[submodule "upstream/creative-director"]
-	path = upstream/creative-director
-	url = https://github.com/smixs/creative-director-skill.git
-
-[submodule "upstream/lateral-thinking"]
-	path = upstream/lateral-thinking
-	url = https://github.com/danium/lateral-thinking.git
-
-[submodule "upstream/storytelling"]
-	path = upstream/storytelling
-	url = https://github.com/yaxeen/storytelling-skills.git
-
 [submodule "upstream/video-director"]
 	path = upstream/video-director
 	url = https://github.com/SallyRS/video-director.git
