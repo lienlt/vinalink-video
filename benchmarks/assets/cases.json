@@ -203,24 +203,24 @@
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "pose",
     "pose": "point",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
+    "reference": "char02-poses.jpeg",
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char02-pose-present",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "pose",
     "pose": "present",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
+    "reference": "char02-poses.jpeg",
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char02-pose-question",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "pose",
     "pose": "question",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
+    "reference": "char02-poses.jpeg",
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-turn-front",
@@ -321,7 +321,7 @@
     "az": 0,
     "el": 0,
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-turn-three-quarter",
@@ -330,7 +330,7 @@
     "az": 45,
     "el": 0,
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-turn-side",
@@ -339,7 +339,7 @@
     "az": 90,
     "el": 0,
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-turn-back",
@@ -348,7 +348,7 @@
     "az": 180,
     "el": 0,
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-expression-neutral",
@@ -356,7 +356,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-expression-question",
@@ -364,7 +364,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-expression-focus",
@@ -372,7 +372,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-expression-aha",
@@ -380,7 +380,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-pose-verify",
@@ -388,7 +388,7 @@
     "kind": "pose",
     "pose": "verify",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-pose-compare",
@@ -396,7 +396,7 @@
     "kind": "pose",
     "pose": "compare",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char04-pose-challenge",
@@ -404,7 +404,7 @@
     "kind": "pose",
     "pose": "challenge",
     "reference": "char04-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-turn-front",
@@ -413,7 +413,7 @@
     "az": 0,
     "el": 0,
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-turn-three-quarter",
@@ -422,7 +422,7 @@
     "az": 45,
     "el": 0,
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-turn-side",
@@ -431,7 +431,7 @@
     "az": 90,
     "el": 0,
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-turn-back",
@@ -440,7 +440,7 @@
     "az": 180,
     "el": 0,
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-expression-neutral",
@@ -448,7 +448,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-expression-question",
@@ -456,7 +456,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-expression-focus",
@@ -464,7 +464,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-expression-aha",
@@ -472,7 +472,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-pose-direct",
@@ -480,7 +480,7 @@
     "kind": "pose",
     "pose": "direct",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-pose-review",
@@ -488,7 +488,7 @@
     "kind": "pose",
     "pose": "review",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char05-pose-decide",
@@ -496,7 +496,7 @@
     "kind": "pose",
     "pose": "decide",
     "reference": "char05-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-turn-front",
@@ -505,7 +505,7 @@
     "az": 0,
     "el": 0,
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-turn-three-quarter",
@@ -514,7 +514,7 @@
     "az": 45,
     "el": 0,
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-turn-side",
@@ -523,7 +523,7 @@
     "az": 90,
     "el": 0,
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-turn-back",
@@ -532,7 +532,7 @@
     "az": 180,
     "el": 0,
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-expression-neutral",
@@ -540,7 +540,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-expression-question",
@@ -548,7 +548,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-expression-focus",
@@ -556,7 +556,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-expression-aha",
@@ -564,7 +564,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-pose-ask",
@@ -572,7 +572,7 @@
     "kind": "pose",
     "pose": "ask",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-pose-discover",
@@ -580,7 +580,7 @@
     "kind": "pose",
     "pose": "discover",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char06-pose-practice",
@@ -588,7 +588,7 @@
     "kind": "pose",
     "pose": "practice",
     "reference": "char06-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-turn-front",
@@ -597,7 +597,7 @@
     "az": 0,
     "el": 0,
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-turn-three-quarter",
@@ -606,7 +606,7 @@
     "az": 45,
     "el": 0,
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-turn-side",
@@ -615,7 +615,7 @@
     "az": 90,
     "el": 0,
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-turn-back",
@@ -624,7 +624,7 @@
     "az": 180,
     "el": 0,
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-expression-neutral",
@@ -632,7 +632,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-expression-question",
@@ -640,7 +640,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-expression-focus",
@@ -648,7 +648,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-expression-aha",
@@ -656,7 +656,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-pose-overload",
@@ -664,7 +664,7 @@
     "kind": "pose",
     "pose": "overload",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-pose-block",
@@ -672,7 +672,7 @@
     "kind": "pose",
     "pose": "block",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char07-pose-breakdown",
@@ -680,7 +680,7 @@
     "kind": "pose",
     "pose": "breakdown",
     "reference": "char07-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-turn-front",
@@ -689,7 +689,7 @@
     "az": 0,
     "el": 0,
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-turn-three-quarter",
@@ -698,7 +698,7 @@
     "az": 45,
     "el": 0,
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-turn-side",
@@ -707,7 +707,7 @@
     "az": 90,
     "el": 0,
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-turn-back",
@@ -716,7 +716,7 @@
     "az": 180,
     "el": 0,
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-expression-neutral",
@@ -724,7 +724,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-expression-question",
@@ -732,7 +732,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-expression-focus",
@@ -740,7 +740,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-expression-aha",
@@ -748,7 +748,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-pose-goal",
@@ -756,7 +756,7 @@
     "kind": "pose",
     "pose": "goal",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-pose-sprint",
@@ -764,7 +764,7 @@
     "kind": "pose",
     "pose": "sprint",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char08-pose-celebrate",
@@ -772,6 +772,6 @@
     "kind": "pose",
     "pose": "celebrate",
     "reference": "char08-sheet.jpeg",
-    "referenceStatus": "UPLOAD_PENDING_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   }
 ]

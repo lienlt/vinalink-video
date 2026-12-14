@@ -281,7 +281,8 @@
         "appearance": "tóc đen rối, kính đen, hoodie cam có dấu hai mũi tên trắng, quần navy, sneaker trắng cam, ba lô, tai nghe",
         "factory": "createShortcutSeeker",
         "reference": "char02-hero.png",
-        "status": "PROTOTYPE_NOT_RENDERED"
+        "status": "PROTOTYPE_NOT_RENDERED",
+        "actionPoseReference": "char02-poses.jpeg"
       },
       {
         "id": "CHAR-03-AI-UNIT",
@@ -297,7 +298,7 @@
         "appearance": "Tóc đen nâu vuốt lệch, kính đen chữ nhật, blazer xám, áo đen, quần đen, sneaker trắng xám",
         "factory": "createSkeptic",
         "reference": "char04-sheet.jpeg",
-        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "referenceStatus": "SHEET_IMPORTED",
         "status": "PROTOTYPE_NOT_RENDERED"
       },
       {
@@ -306,7 +307,7 @@
         "appearance": "Tóc nâu đen chải gọn, kính đen, suit navy, sơ mi trắng, cà vạt tím mận, giày da nâu",
         "factory": "createManager",
         "reference": "char05-sheet.jpeg",
-        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "referenceStatus": "SHEET_IMPORTED",
         "status": "PROTOTYPE_NOT_RENDERED"
       },
       {
@@ -315,7 +316,7 @@
         "appearance": "Tóc nâu búi cao, kính tròn, hoodie kem, quần xanh navy, sneaker trắng, ba lô xanh",
         "factory": "createBeginner",
         "reference": "char06-sheet.jpeg",
-        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "referenceStatus": "SHEET_IMPORTED",
         "status": "PROTOTYPE_NOT_RENDERED"
       },
       {
@@ -324,7 +325,7 @@
         "appearance": "Tủ hồ sơ robot xám xanh, bánh răng, hồ sơ, xích, khóa vàng, cảnh báo đỏ",
         "factory": "createSystem",
         "reference": "char07-sheet.jpeg",
-        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "referenceStatus": "SHEET_IMPORTED",
         "status": "PROTOTYPE_NOT_RENDERED"
       },
       {
@@ -333,7 +334,7 @@
         "appearance": "Tóc đen rối, kính đen, áo khoác trắng viền cyan, quần navy, sneaker trắng xanh, áo choàng navy viền vàng",
         "factory": "createFutureSelf",
         "reference": "char08-sheet.jpeg",
-        "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+        "referenceStatus": "SHEET_IMPORTED",
         "status": "PROTOTYPE_NOT_RENDERED"
       }
     ],

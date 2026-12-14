@@ -1,5 +1,5 @@
 {
-  "status": "14_REFERENCE_FILES_IMPORTED_BYTE_VERIFIED",
+  "status": "20_REFERENCE_FILES_IMPORTED_BYTE_VERIFIED",
   "rights": "User-provided references; confirm production rights before release",
   "items": [
     {
@@ -113,9 +113,55 @@
       "layout": "2x2 neutral, question, focus, aha",
       "git_blob_sha": "38457ac89f4ab6e658ff62cb723d3cf211e6753c",
       "status": "IMPORTED_BYTE_VERIFIED"
+    },
+    {
+      "id": "char02-poses",
+      "path": "char02-poses.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "d0b781a6bf2de3faf7d4c9cf02a0a1b2b0c114e4",
+      "size_bytes": 462129
+    },
+    {
+      "id": "char04-sheet",
+      "path": "char04-sheet.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "aea1ff50fb9bf21614106054330a15cfc40be626",
+      "size_bytes": 643994
+    },
+    {
+      "id": "char05-sheet",
+      "path": "char05-sheet.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "f220059632a7e5c4cb7fb94880e36d7ff31fba54",
+      "size_bytes": 670194
+    },
+    {
+      "id": "char06-sheet",
+      "path": "char06-sheet.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "dcf2e23fc2e9b2df9d1041ad791a2062e8ef2aae",
+      "size_bytes": 705858
+    },
+    {
+      "id": "char07-sheet",
+      "path": "char07-sheet.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "6cc6c685bf8042606177190ab800b158bab6a279",
+      "size_bytes": 672270
+    },
+    {
+      "id": "char08-sheet",
+      "path": "char08-sheet.jpeg",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "90a5d0aebf48e7f693fa0fc9f5b9c51c541c4357",
+      "size_bytes": 690416
     }
   ],
-  "missing_reference_designs": [
-    "CHAR-02 separate three-action-pose sheet"
-  ]
+  "missing_reference_designs": []
 }

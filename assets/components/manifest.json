@@ -44,9 +44,10 @@
       "reference": [
         "char02-hero.png",
         "char02-turnaround.png",
-        "char02-expressions.png"
+        "char02-expressions.png",
+        "char02-poses.jpeg"
       ],
-      "referenceStatus": "HERO_TURNAROUND_EXPRESSIONS_IMPORTED_POSES_PENDING",
+      "referenceStatus": "HERO_TURNAROUND_EXPRESSIONS_POSES_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED"
     },
     {
@@ -62,7 +63,7 @@
       "factory": "createSkeptic",
       "type": "articulated procedural mesh",
       "reference": "char04-sheet.jpeg",
-      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED"
     },
     {
@@ -70,7 +71,7 @@
       "factory": "createManager",
       "type": "articulated procedural mesh",
       "reference": "char05-sheet.jpeg",
-      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED"
     },
     {
@@ -78,7 +79,7 @@
       "factory": "createBeginner",
       "type": "articulated procedural mesh",
       "reference": "char06-sheet.jpeg",
-      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED",
       "poses": [
         "ask",
@@ -97,7 +98,7 @@
       "factory": "createSystem",
       "type": "articulated procedural mesh",
       "reference": "char07-sheet.jpeg",
-      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED",
       "poses": [
         "overload",
@@ -116,7 +117,7 @@
       "factory": "createFutureSelf",
       "type": "articulated procedural mesh",
       "reference": "char08-sheet.jpeg",
-      "referenceStatus": "USER_REFERENCE_UPLOAD_PENDING",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED",
       "poses": [
         "goal",
@@ -135,6 +136,6 @@
     "No exact sculpt",
     "No skinned or facial rig",
     "No rendered approval",
-    "CHAR-02 action poses and CHAR-04 through CHAR-08 sheets supplied in chat; binary upload pending; native render and review pending for all"
+    "All supplied reference sheets imported; native render and review pending"
   ]
 }
