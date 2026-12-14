@@ -11,7 +11,7 @@ def run(args):
 def probe(path):
     return json.loads(run(["ffprobe","-v","error","-show_streams","-show_format","-of","json",path]).stdout)
 
-def qa(path, expected=None, picture_only=False):
+def qa(path, expected=None, picture_only=False, *, native_landscape=False):
     path=Path(path).resolve()
     info=probe(path)
     v=next((x for x in info["streams"] if x["codec_type"]=="video"),None)
@@ -21,7 +21,9 @@ def qa(path, expected=None, picture_only=False):
     if not math.isfinite(duration) or duration<=0: errors.append("invalid duration")
     if not v: errors.append("missing video")
     else:
-        if (v["width"],v["height"])!=(1080,1920): errors.append("expected portrait 1080x1920")
+        if native_landscape and picture_only:
+            if (v["width"],v["height"])!=(1920,1080): errors.append("expected native 1920x1080")
+        elif (v["width"],v["height"])!=(1080,1920): errors.append("expected portrait 1080x1920")
         if v["codec_name"]!="h264": errors.append("expected H264")
         if Fraction(v["avg_frame_rate"])!=60: errors.append("expected 60 fps")
     if not picture_only and not a: errors.append("missing audio")
@@ -69,7 +71,10 @@ def render(film, benchmark=False, jobs=1):
         if ws.parent==ws: raise ValueError("native workspace not found")
         ws=ws.parent
     plan=load(film/"storyboard.json")
-    if plan.get("template")!="isometric" or plan.get("format")!="1080x1920": raise ValueError("native isometric portrait required")
+    # Only the pinned upstream Isometric example is landscape. Never waive production QA.
+    baseline = (benchmark and film == ROOT/"engines/motion-educator/examples/internet-dns"
+                and plan.get("format") == "1920x1080")
+    if plan.get("template")!="isometric" or (not baseline and plan.get("format")!="1080x1920"): raise ValueError("native isometric portrait required")
     if not benchmark:
         run([sys.executable,ROOT/"scripts/style_gate.py","--storyboard",film/"storyboard.json"])
         raise ValueError("production render requires independent approval; use native approved workflow, wrapper currently benchmark-only")
@@ -96,7 +101,7 @@ def render(film, benchmark=False, jobs=1):
         save(pending,{"fingerprint":key})
         subprocess.run([str(x) for x in args],cwd=ws,check=True)
         if fingerprint(ws,film)!=key: raise ValueError("render dependencies changed during run")
-        report=qa(picture,picture_only=True)
+        report=qa(picture,expected=plan.get("duration"),picture_only=True,native_landscape=baseline)
         if report["errors"]: raise ValueError("native picture failed technical checks: "+str(report["errors"]))
         segments=[{"path":str(p.relative_to(out)),"sha256":sha(p)} for p in sorted((out/"segments").glob("seg-*-60.mp4"))]
         if not segments: raise ValueError("no native cache segments")

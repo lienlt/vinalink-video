@@ -86,6 +86,68 @@ def init(d, episode, material):
     save(d/"state.json",s)
     return s
 
+def nonblank(value):
+    return isinstance(value, str) and bool(value.strip())
+
+
+def choices(items, field):
+    if not isinstance(items, list) or len(items) < 2:
+        raise ValueError(f"provide at least two {field} options")
+    ids, texts = set(), set()
+    for item in items:
+        if not isinstance(item, dict) or not all(nonblank(item.get(k)) for k in ("id", "text")):
+            raise ValueError(f"{field} needs id and text")
+        key = " ".join(item["text"].casefold().split())
+        if item["id"] != item["id"].strip() or item["id"] in ids or key in texts:
+            raise ValueError(f"duplicate or invalid {field} option")
+        ids.add(item["id"])
+        texts.add(key)
+    return items
+
+
+def payload(s, stage):
+    return load(Path(s["records"][stage]["artifact"]["path"]))["payload"]
+
+
+def validate_creative(s, i, obj):
+    fields = {"02": ("current", "desired", "gap"), "04": ("idea_id",),
+              "05": ("value",), "07": ("hook_id",), "08": ("hook_id", "opening")}
+    data = obj["payload"]
+    if not isinstance(data, dict) or not all(nonblank(data.get(k)) for k in fields.get(i, ())):
+        raise ValueError(f"missing stage {i} payload fields")
+    if i == "03":
+        choices(data.get("ideas"), "idea")
+    if i == "04" and data["idea_id"] not in [x["id"] for x in payload(s, "03")["ideas"]]:
+        raise ValueError("unknown idea")
+    if i == "06":
+        choices(data.get("hooks"), "hook")
+    if i in ("07", "08"):
+        hook = s["selected_hook"]
+        if data["hook_id"] != hook["id"]:
+            raise ValueError("wrong hook")
+        if i == "07" and not any(isinstance(e, dict) and e.get("verified") is True
+                                  and all(nonblank(e.get(k)) for k in ("claim_id", "source", "locator"))
+                                  for e in obj["evidence"]):
+            raise ValueError("verified evidence required")
+        if i == "08" and data["opening"] != hook["text"]:
+            raise ValueError("opening differs from selected hook")
+
+
+def select_hook(d, s, hook_id, reviewer):
+    current = status(s)
+    if current["status"] != "AWAITING_HUMAN_HOOK" or not nonblank(reviewer):
+        raise ValueError("human hook selection unavailable or reviewer missing")
+    choice = next((x for x in current["hooks"] if x["id"] == hook_id), None)
+    if not choice:
+        raise ValueError("unknown hook")
+    invalidate(s, "07")
+    selection = dict(id=hook_id, text=choice["text"], reviewer=reviewer.strip(),
+                     package_sha256=s["records"]["06"]["artifact"]["sha256"], at=now())
+    s["selected_hook"] = selection
+    s["events"].append(dict(event="hook_selected", **selection))
+    save(d/"state.json", s)
+
+
 def status(s):
     if not valid_ref(s["material"]):
         return {"status":"HOLD","reason":"raw material changed"}
@@ -93,6 +155,14 @@ def status(s):
         return {"status":"HOLD","reason":"context changed; start a new episode or explicitly migrate records"}
     for stage in stages():
         i=stage["id"]
+        if i == "07":
+            options = payload(s, "06")["hooks"]
+            chosen = s.get("selected_hook") or {}
+            if (chosen.get("package_sha256") != s["records"]["06"]["artifact"]["sha256"]
+                    or not nonblank(chosen.get("reviewer"))
+                    or not any(x["id"] == chosen.get("id") and x["text"] == chosen.get("text")
+                               for x in options)):
+                return {"status": "AWAITING_HUMAN_HOOK", "next": i, "value": payload(s, "05")["value"], "hooks": options}
         if i=="10" and not valid_ref(s.get("voice") or {}):
             return {"status":"AWAITING_USER_VOICE","next":i}
         r=s["records"].get(i)
@@ -101,6 +171,8 @@ def status(s):
     return {"status":"REVIEW_COMPLETE_NOT_RELEASE_AUTHORIZATION"}
 
 def invalidate(s, start):
+    if int(start) <= 6:
+        s.pop("selected_hook", None)
     for i in list(s["records"]):
         if int(i)>=int(start):
             del s["records"][i]
@@ -109,9 +181,16 @@ def attach_voice(d,s,path):
     if status(s).get("next")!="10":
         raise ValueError("voice checkpoint not reached")
     import wave
-    with wave.open(str(path),"rb") as w:
-        if w.getnframes()<=0 or w.getframerate()<=0:
-            raise ValueError("empty WAV")
+    try:
+        with wave.open(str(path),"rb") as w:
+            frames=w.getnframes()
+            if frames<=0 or w.getframerate()<=0:
+                raise ValueError("empty WAV")
+            w.setpos(frames-1)
+            if len(w.readframes(1)) != w.getnchannels()*w.getsampwidth():
+                raise ValueError("truncated WAV")
+    except (EOFError, wave.Error) as exc:
+        raise ValueError("invalid WAV") from exc
     s["voice"]=file_ref(path)
     invalidate(s,"10")
     s["events"].append({"at":now(),"event":"voice_attached"})
@@ -119,7 +198,7 @@ def attach_voice(d,s,path):
 
 def record(d,s,i,path,files):
     current=status(s)
-    if current.get("next")!=i or current["status"]=="AWAITING_USER_VOICE":
+    if current.get("next")!=i or current["status"] in ("AWAITING_HUMAN_HOOK", "AWAITING_USER_VOICE"):
         raise ValueError("not the current executable stage: "+str(current))
     stage=next(x for x in stages() if x["id"]==i)
     obj=load(path)
@@ -137,6 +216,8 @@ def record(d,s,i,path,files):
         raise ValueError("QA must be object")
     if obj["status"]=="PASS" and (obj["unresolved"] or not qa.get("reviewer") or not qa.get("checks") or qa.get("result")!="PASS"):
         raise ValueError("PASS requires explicit review, checks and no unresolved issues")
+    if obj["status"] == "PASS" and "02" <= i <= "08":
+        validate_creative(s, i, obj)
     refs=[file_ref(p) for p in files]
     if i in ("09","10","11","12","13") and obj["status"]=="PASS" and not refs:
         raise ValueError("stage requires attached evidence files")
@@ -178,6 +259,9 @@ def main():
     sub=p.add_subparsers(dest="cmd",required=True)
     a=sub.add_parser("init");a.add_argument("material",type=Path)
     sub.add_parser("status")
+    a=sub.add_parser("select-hook")
+    a.add_argument("hook_id")
+    a.add_argument("--reviewer", required=True)
     a=sub.add_parser("voice");a.add_argument("wav",type=Path)
     a=sub.add_parser("record");a.add_argument("stage");a.add_argument("artifact",type=Path);a.add_argument("--file",action="append",default=[])
     a=sub.add_parser("invalidate");a.add_argument("stage");a.add_argument("--reason",required=True)
@@ -189,7 +273,8 @@ def main():
         if a.cmd=="init": s=init(d,a.episode,a.material)
         else:
             s=load(d/"state.json")
-            if a.cmd=="voice": attach_voice(d,s,a.wav)
+            if a.cmd=="select-hook": select_hook(d,s,a.hook_id,a.reviewer)
+            elif a.cmd=="voice": attach_voice(d,s,a.wav)
             elif a.cmd=="record": record(d,s,a.stage,a.artifact,a.file)
             elif a.cmd=="invalidate":
                 if a.stage not in [x["id"] for x in stages()]: raise ValueError("unknown stage")

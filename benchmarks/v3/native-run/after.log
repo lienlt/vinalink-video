@@ -1,0 +1,27 @@
+WebGL: ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)
+120 of 2883 frames, 44s
+240 of 2883 frames, 70s
+360 of 2883 frames, 96s
+480 of 2883 frames, 122s
+600 of 2883 frames, 147s
+720 of 2883 frames, 172s
+840 of 2883 frames, 198s
+960 of 2883 frames, 227s
+1080 of 2883 frames, 262s
+1200 of 2883 frames, 297s
+1320 of 2883 frames, 330s
+1440 of 2883 frames, 356s
+1560 of 2883 frames, 384s
+1680 of 2883 frames, 410s
+1800 of 2883 frames, 437s
+1920 of 2883 frames, 469s
+2040 of 2883 frames, 504s
+2160 of 2883 frames, 533s
+2280 of 2883 frames, 564s
+2400 of 2883 frames, 597s
+2520 of 2883 frames, 630s
+2640 of 2883 frames, 662s
+2760 of 2883 frames, 699s
+2880 of 2883 frames, 725s
+13 of 14 segments rendered (2883 frames at 60 fps) -> /workspace/work/factory/engines/motion-educator/examples/internet-dns/out/picture.mp4
+{"status": "RENDERED", "picture": "/workspace/work/factory/engines/motion-educator/examples/internet-dns/out/picture.mp4", "segments": 14, "benchmark_only": true}

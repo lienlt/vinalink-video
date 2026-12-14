@@ -1,0 +1,152 @@
+{
+  "fingerprint": "c21811722e329f5d6f4616aeae0db99e49e7fb206b9dd5432a92a9fe2366b45d",
+  "picture_sha256": "3a1102c6fe48f6113c45928ff752cd95b17f655181632d0f477ad3284b74662a",
+  "segments": [
+    {
+      "path": "segments/seg-000-60.mp4",
+      "sha256": "93a5bee01be6cb13953688ac2a5ce5c52965a91834a35df35954baa8a5ad78c3"
+    },
+    {
+      "path": "segments/seg-001-60.mp4",
+      "sha256": "997322cba4ac1d4c1e4270d47873c404d0f51c859dacca32711782f8dbfe9a16"
+    },
+    {
+      "path": "segments/seg-002-60.mp4",
+      "sha256": "4e0280394eb2d0922fc7fa0e454a2c149c2ec3a8c8bd1e67cbb23defd2a0ed8f"
+    },
+    {
+      "path": "segments/seg-003-60.mp4",
+      "sha256": "a4a44ce47b56b600cbfaf5cb362b70c222a610d36a9c335068fe82800f8b1899"
+    },
+    {
+      "path": "segments/seg-004-60.mp4",
+      "sha256": "fc1abc5b3367610d13bcaf35368cc12ede7ca3779dc3739de990bcdec1e3965e"
+    },
+    {
+      "path": "segments/seg-005-60.mp4",
+      "sha256": "dfabb5aadc4d8a65592e5d59de2c614dcafdaac3c92fb3128d66da3902360945"
+    },
+    {
+      "path": "segments/seg-006-60.mp4",
+      "sha256": "7e6faeb3268c7a2fd17164fb36576296d47d7fbfae48e8d733fe39513ed28605"
+    },
+    {
+      "path": "segments/seg-007-60.mp4",
+      "sha256": "e1786769e34779834d0c1494c64ba986c02604e9c5c7a1ae0f13aa2f79a6f5c6"
+    },
+    {
+      "path": "segments/seg-008-60.mp4",
+      "sha256": "1d8d51bea8498877cd48cffec3540bb933ab07c0b5d7481292f85033d09662c0"
+    },
+    {
+      "path": "segments/seg-009-60.mp4",
+      "sha256": "f791d0b20162f268a1659d3e4f52f01f177f44f0d7c7b76d91fdd5c07edd3e8a"
+    },
+    {
+      "path": "segments/seg-010-60.mp4",
+      "sha256": "acbf64206374e1111a66dd9c57e252476c7879a0b5323e883fe2f90961324a50"
+    },
+    {
+      "path": "segments/seg-011-60.mp4",
+      "sha256": "e9e0411a477fdd49433182bee9aa5bce06fd4d49d5396ab2249405ab1a3cbd90"
+    },
+    {
+      "path": "segments/seg-012-60.mp4",
+      "sha256": "0c2d025a02cf20b765323cb5d83af691fc068c295abbe0601118d0e8bd7b1fc0"
+    },
+    {
+      "path": "segments/seg-013-60.mp4",
+      "sha256": "98388e62e0319d789b5c8480bb4904f08267bfcf9b00657caf3c38c2290bc63f"
+    }
+  ],
+  "benchmark_only": true,
+  "qa": {
+    "file": "/workspace/work/factory/engines/motion-educator/examples/internet-dns/out/picture.mp4",
+    "sha256": "3a1102c6fe48f6113c45928ff752cd95b17f655181632d0f477ad3284b74662a",
+    "duration": 52.05,
+    "video": {
+      "index": 0,
+      "codec_name": "h264",
+      "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "High",
+      "codec_type": "video",
+      "codec_tag_string": "avc1",
+      "codec_tag": "0x31637661",
+      "width": 1920,
+      "height": 1080,
+      "coded_width": 1920,
+      "coded_height": 1080,
+      "closed_captions": 0,
+      "film_grain": 0,
+      "has_b_frames": 2,
+      "sample_aspect_ratio": "1:1",
+      "display_aspect_ratio": "16:9",
+      "pix_fmt": "yuvj420p",
+      "level": 42,
+      "color_range": "pc",
+      "color_space": "bt470bg",
+      "chroma_location": "center",
+      "field_order": "progressive",
+      "refs": 1,
+      "is_avc": "true",
+      "nal_length_size": "4",
+      "id": "0x1",
+      "r_frame_rate": "60/1",
+      "avg_frame_rate": "60/1",
+      "time_base": "1/15360",
+      "start_pts": 0,
+      "start_time": "0.000000",
+      "duration_ts": 799488,
+      "duration": "52.050000",
+      "bit_rate": "4315058",
+      "bits_per_raw_sample": "8",
+      "nb_frames": "3123",
+      "extradata_size": 51,
+      "disposition": {
+        "default": 1,
+        "dub": 0,
+        "original": 0,
+        "comment": 0,
+        "lyrics": 0,
+        "karaoke": 0,
+        "forced": 0,
+        "hearing_impaired": 0,
+        "visual_impaired": 0,
+        "clean_effects": 0,
+        "attached_pic": 0,
+        "timed_thumbnails": 0,
+        "non_diegetic": 0,
+        "captions": 0,
+        "descriptions": 0,
+        "metadata": 0,
+        "dependent": 0,
+        "still_image": 0,
+        "multilayer": 0
+      },
+      "tags": {
+        "language": "und",
+        "handler_name": "VideoHandler",
+        "vendor_id": "[0][0][0][0]",
+        "encoder": "Lavc61.19.101 libx264"
+      },
+      "side_data_list": [
+        {
+          "side_data_type": "ICC Profile"
+        }
+      ]
+    },
+    "audio": {},
+    "errors": [],
+    "review_candidates": [],
+    "technical_status": "TECHNICAL_CHECKS_CLEAR",
+    "not_checked": [
+      "semantic accuracy",
+      "identity",
+      "safe-area text",
+      "visual aesthetics",
+      "lip sync",
+      "human listening",
+      "release approval"
+    ]
+  }
+}

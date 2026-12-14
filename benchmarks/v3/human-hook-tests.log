@@ -1,0 +1,22 @@
+test_bad_id (test_factory_runtime.RuntimeTests.test_bad_id) ... ok
+test_ref_integrity (test_factory_runtime.RuntimeTests.test_ref_integrity) ... ok
+test_state_and_invalidation (test_factory_runtime.RuntimeTests.test_state_and_invalidation) ... ok
+test_dependency_change_invalidates_key (test_native_media.NativeMediaTests.test_dependency_change_invalidates_key) ... ok
+test_landscape_never_clears_channel_qa (test_native_media.NativeMediaTests.test_landscape_never_clears_channel_qa) ... ok
+test_unrelated_landscape_rejected (test_native_media.NativeMediaTests.test_unrelated_landscape_rejected) ... ok
+test_board_read_only (test_runtime_integration.Integration.test_board_read_only) ... 127.0.0.1 - - [14/Dec/2026 03:48:26] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 03:48:26] "GET /status HTTP/1.1" 200 -
+127.0.0.1 - - [14/Dec/2026 03:48:26] code 501, message Unsupported method ('POST')
+127.0.0.1 - - [14/Dec/2026 03:48:26] "POST / HTTP/1.1" 501 -
+ok
+test_human_before_research_and_evidence_before_script (test_runtime_integration.Integration.test_human_before_research_and_evidence_before_script) ... ok
+test_interrupted_save_and_writer_lock (test_runtime_integration.Integration.test_interrupted_save_and_writer_lock) ... ok
+test_invalid_wav (test_runtime_integration.Integration.test_invalid_wav) ... ok
+test_revision_cap_preserves_history (test_runtime_integration.Integration.test_revision_cap_preserves_history) ... ok
+test_validation_resume_stale_input (test_runtime_integration.Integration.test_validation_resume_stale_input) ... ok
+test_voice_and_exact_attachment (test_runtime_integration.Integration.test_voice_and_exact_attachment) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.313s
+
+OK

@@ -1,0 +1,12 @@
+Motion Educator: environment check
+  ok       Node  24.22.3
+  ok       FFmpeg  7.1.5-0+deb13u1
+  ok       Python 3 with numpy  2.3.5
+  ok       npm packages  gsap, three, fonts
+  ok       Chromium with WebGL2  on Mesa lavapipe (no GPU): heavy 3D about a second a frame
+  optional sound library not downloaded
+           bash kit/audio/fetch.sh   (music and effects; a film can still be rendered silent)
+  optional no ELEVENLABS_API_KEY
+           narration is then performed through a speech connector and handed in with kit/audio/voice.mjs --take (see references/voice.md)
+
+Ready to make a film.

@@ -1,0 +1,14 @@
+WebGL: ANGLE (Mesa, Vulkan 1.4.305 (llvmpipe (LLVM 19.1.7 256 bits) (0x00000000)), llvmpipe)
+120 of 3123 frames, 31s
+240 of 3123 frames, 57s
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+cdpSession.send: Target page, context or browser has been closed
+    at grab (/workspace/work/factory/engines/motion-educator/kit/tools/render.mjs:139:64)
+    at /workspace/work/factory/engines/motion-educator/kit/tools/render.mjs:268:28
+    at async file:///workspace/work/factory/engines/motion-educator/kit/tools/render.mjs:249:5
+
+Node.js v24.22.3
+HOLD: Command '['node', '/workspace/work/factory/engines/motion-educator/kit/tools/render.mjs', '/workspace/work/factory/engines/motion-educator/examples/internet-dns', '--fps', '60', '--segment', '4', '--jobs', '1', '--force']' returned non-zero exit status 1.
