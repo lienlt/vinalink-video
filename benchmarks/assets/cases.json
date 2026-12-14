@@ -128,8 +128,9 @@
     "kind": "turn",
     "az": 0,
     "el": 0,
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_VIEW"
+    "reference": "char02-turnaround.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 0
   },
   {
     "id": "char02-turn-three-quarter",
@@ -137,8 +138,9 @@
     "kind": "turn",
     "az": 45,
     "el": 0,
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_VIEW"
+    "reference": "char02-turnaround.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 1
   },
   {
     "id": "char02-turn-side",
@@ -146,8 +148,9 @@
     "kind": "turn",
     "az": 90,
     "el": 0,
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_VIEW"
+    "reference": "char02-turnaround.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 2
   },
   {
     "id": "char02-turn-back",
@@ -155,40 +158,45 @@
     "kind": "turn",
     "az": 180,
     "el": 0,
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_VIEW"
+    "reference": "char02-turnaround.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 3
   },
   {
     "id": "char02-expression-neutral",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "expression",
     "expression": "neutral",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_EXPRESSION"
+    "reference": "char02-expressions.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 0
   },
   {
     "id": "char02-expression-question",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "expression",
     "expression": "question",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_EXPRESSION"
+    "reference": "char02-expressions.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 1
   },
   {
     "id": "char02-expression-focus",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "expression",
     "expression": "focus",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_EXPRESSION"
+    "reference": "char02-expressions.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 2
   },
   {
     "id": "char02-expression-aha",
     "character": "CHAR-02-SHORTCUT-SEEKER",
     "kind": "expression",
     "expression": "aha",
-    "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_EXPRESSION"
+    "reference": "char02-expressions.png",
+    "referenceStatus": "REFERENCE_IMPORTED_NOT_REVIEWED",
+    "cell": 3
   },
   {
     "id": "char02-pose-point",
@@ -196,7 +204,7 @@
     "kind": "pose",
     "pose": "point",
     "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_POSE"
+    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
   },
   {
     "id": "char02-pose-present",
@@ -204,7 +212,7 @@
     "kind": "pose",
     "pose": "present",
     "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_POSE"
+    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
   },
   {
     "id": "char02-pose-question",
@@ -212,7 +220,7 @@
     "kind": "pose",
     "pose": "question",
     "reference": "char02-hero.png",
-    "referenceStatus": "HERO_ONLY_INFERRED_POSE"
+    "referenceStatus": "HERO_IMPORTED_DEDICATED_POSE_REFERENCE_PENDING"
   },
   {
     "id": "char03-turn-front",
@@ -221,7 +229,7 @@
     "az": 0,
     "el": 0,
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-turn-three-quarter",
@@ -230,7 +238,7 @@
     "az": 45,
     "el": 0,
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-turn-side",
@@ -239,7 +247,7 @@
     "az": 90,
     "el": 0,
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-turn-back",
@@ -248,7 +256,7 @@
     "az": 180,
     "el": 0,
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-expression-neutral",
@@ -256,7 +264,7 @@
     "kind": "expression",
     "expression": "neutral",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-expression-question",
@@ -264,7 +272,7 @@
     "kind": "expression",
     "expression": "question",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-expression-focus",
@@ -272,7 +280,7 @@
     "kind": "expression",
     "expression": "focus",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-expression-aha",
@@ -280,7 +288,7 @@
     "kind": "expression",
     "expression": "aha",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-pose-analyze",
@@ -288,7 +296,7 @@
     "kind": "pose",
     "pose": "analyze",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-pose-execute",
@@ -296,7 +304,7 @@
     "kind": "pose",
     "pose": "execute",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   },
   {
     "id": "char03-pose-suggest",
@@ -304,6 +312,6 @@
     "kind": "pose",
     "pose": "suggest",
     "reference": "char03-sheet.png",
-    "referenceStatus": "SHEET_COMPARE_MANUALLY"
+    "referenceStatus": "SHEET_IMPORTED_COMPARE_MANUALLY"
   }
 ]

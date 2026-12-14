@@ -41,8 +41,12 @@
       "id": "CHAR-02-SHORTCUT-SEEKER",
       "factory": "createShortcutSeeker",
       "type": "articulated procedural mesh",
-      "reference": "char02-hero.png",
-      "referenceStatus": "GENERATED_HERO_ONLY_PENDING_IMPORT",
+      "reference": [
+        "char02-hero.png",
+        "char02-turnaround.png",
+        "char02-expressions.png"
+      ],
+      "referenceStatus": "HERO_TURNAROUND_EXPRESSIONS_IMPORTED_POSES_PENDING",
       "status": "PROTOTYPE_NOT_RENDERED"
     },
     {
@@ -50,7 +54,7 @@
       "factory": "createAICharacter",
       "type": "articulated procedural mesh",
       "reference": "char03-sheet.png",
-      "referenceStatus": "GENERATED_SHEET_PENDING_IMPORT",
+      "referenceStatus": "SHEET_IMPORTED",
       "status": "PROTOTYPE_NOT_RENDERED"
     }
   ],
@@ -58,6 +62,6 @@
     "No exact sculpt",
     "No skinned or facial rig",
     "No rendered approval",
-    "2D references still pending repository import"
+    "CHAR-02 dedicated action pose reference not yet generated; native render and review pending for all"
   ]
 }

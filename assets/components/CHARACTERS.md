@@ -1,5 +1,5 @@
 # Three-character cast — prototype
-All three are original procedural Three.js assets using native space.THREE. Same mesh is used at all four angles, not separate front/side sprites. No skinned rig or exact sculpt. CHAR-02 hero is the only visual reference for that character; back, side and expressions are design hypotheses. CHAR-03 generated sheet is a reference, not a mesh. No logo copied from generated sheet; logo requires authorized vector asset.
+All three are original procedural Three.js assets using native space.THREE. Same mesh is used at all four angles, not separate front/side sprites. No skinned rig or exact sculpt. CHAR-02 has hero, four-view turnaround and four-expression reference sheets in assets/visual-identity; the dedicated action pose sheet is still pending. Existing mesh has not been revised or reviewed against the new sheets. CHAR-03 generated sheet is a reference, not a mesh. No logo copied from generated sheet; logo requires authorized vector asset.
 ```js
 import {createCharacter,inspectionCamera} from './assets/components/index.mjs';
 const a=createCharacter(space.THREE,'CHAR-01-STRATEGIST');

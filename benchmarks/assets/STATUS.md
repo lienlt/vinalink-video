@@ -1,2 +1,2 @@
 # Execution status
-39 cases defined, NOT_RUN. No native renders, no score, no asset lock. New reference PNGs pending import. CHAR-02 alternate views inferred from hero. Runtime and visual QA required.
+14 reference images imported and byte-verified. 39 cases defined, NOT_RUN. CHAR-02 turnaround and expression references are now linked; dedicated action pose reference pending. No native renders, scores or asset lock. Runtime and visual QA required.

@@ -1,78 +1,121 @@
 {
-  "status": "REFERENCE_FILES_PENDING_IMPORT",
+  "status": "14_REFERENCE_FILES_IMPORTED_BYTE_VERIFIED",
   "rights": "User-provided references; confirm production rights before release",
   "items": [
     {
       "id": "hero",
       "original": "FB6C3D1C-8647-490B-9643-44858FF6B6B6(2).jpeg",
       "path": "hero.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "f7a59ab0fafaa78c959342001b41833a2fadf471",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "neutral",
       "original": "E9EF83B5-43B3-43F3-AA35-7BCB9F227E2D(7).jpeg",
       "path": "neutral.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "70e6abdb78698241c73cdc48ee38cf93f596bb65",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "turnaround",
       "original": "02300709-ECE1-4B08-B373-74079DA9AB90(2).jpeg",
       "path": "turnaround.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "a8b2faed7ca418f2ab9912d98950e378dc659686",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "expressions",
       "original": "8A22448C-5974-4082-95A2-B1B30EEED42A(2).jpeg",
       "path": "expressions.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "0be3f8565e3629b607904402ed1939c1ff97607f",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "poses",
       "original": "5E81F91F-1C77-4CC8-9DCE-24606929C475(1).jpeg",
       "path": "poses.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "ac5294bc58533af777835464ce1b12c205042e0d",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "world",
       "original": "EDDBBEF3-1111-4C15-9158-C9C851BAF63A(3).jpeg",
       "path": "world.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "6bca6cbe787efdbb40065fddaa4484e5edb47c9c",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "props",
       "original": "6AA436D9-164C-47F0-8BC4-C505FD803C3E(1).jpeg",
       "path": "props.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "f70ffb6e11cb9cbc6cb830adde22bb2fbf5067ce",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "scene-problem",
       "original": "E28290E0-E09E-4A7F-9A84-EF4A12BC681C(1).jpeg",
       "path": "scene-problem.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "ee3d5d76818902121f91b3a77169a547cd868772",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "scene-compare",
       "original": "3F7B1BA0-BFAF-4473-9A12-DFF0869EB5B4(1).jpeg",
       "path": "scene-compare.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "bcd5706707c555a89a2f4c11e76141d6476a8fe3",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "scene-solution",
       "original": "46011A92-4285-4D17-A857-F7E27EAD8D93(1).jpeg",
       "path": "scene-solution.jpeg",
-      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET"
+      "type": "2D_REFERENCE_NOT_RUNTIME_ASSET",
+      "git_blob_sha": "18cf4a19fd06bf0811f095f82dfdda66875440e3",
+      "status": "IMPORTED_BYTE_VERIFIED"
     },
     {
       "id": "char02-hero",
       "path": "char02-hero.png",
       "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
-      "status": "PENDING_IMPORT"
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "799e86cbba568c92f4c54fce8195fa6c7eb3ecda"
     },
     {
       "id": "char03-sheet",
       "path": "char03-sheet.png",
       "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
-      "status": "PENDING_IMPORT"
+      "status": "IMPORTED_BYTE_VERIFIED",
+      "git_blob_sha": "68d0d2f9c2caeca7467ba9208bc3f0700c3adb05"
+    },
+    {
+      "id": "char02-turnaround",
+      "path": "char02-turnaround.png",
+      "original": "bộ_nhân_vật_char_02_bốn_góc_nhìn.png",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "layout": "1x4 front, three-quarter, side, back",
+      "git_blob_sha": "02add2211903eaf7f1cdac990f8306e4d2391212",
+      "status": "IMPORTED_BYTE_VERIFIED"
+    },
+    {
+      "id": "char02-expressions",
+      "path": "char02-expressions.png",
+      "original": "bộ_biểu_cảm_sinh_viên_trẻ_3d.png",
+      "type": "GENERATED_3D_LOOK_REFERENCE_NOT_MESH",
+      "layout": "2x2 neutral, question, focus, aha",
+      "git_blob_sha": "38457ac89f4ab6e658ff62cb723d3cf211e6753c",
+      "status": "IMPORTED_BYTE_VERIFIED"
     }
+  ],
+  "missing_reference_designs": [
+    "CHAR-02 separate three-action-pose sheet"
   ]
 }

@@ -19,4 +19,4 @@ Supply script.txt and voice.wav, plus sources.json when needed. Open Claude Code
 Context policy implemented; native setup, render, style approval and end-to-end production remain NOT_RUN.
 
 ## Original identity
-Read context/VISUAL_IDENTITY.md and JSON; references listed in assets/visual-identity/manifest.json. Reference images must be imported separately if absent. No runtime model or rig exists yet. Native Isometric is the sole template; brand-specific characters, colors, signatures and camera intent are original.
+Read context/VISUAL_IDENTITY.md and JSON; references listed in assets/visual-identity/manifest.json. All 14 available reference images are committed; see the manifest and visual-identity README. Procedural 3D prototype meshes exist but are not render-validated or production rigs. Native Isometric is the sole template; brand-specific characters, colors, signatures and camera intent are original.
