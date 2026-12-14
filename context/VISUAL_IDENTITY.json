@@ -1,7 +1,7 @@
 {
-  "version": "1.3",
-  "name": "Vinalink Strategic Isometric",
-  "status": "READY_FOR_REVIEW_NOT_RENDERED",
+  "version": "1.4",
+  "name": "VINALINK STRATEGIC ISOMETRIC 3D",
+  "status": "DIRECTION_APPROVED_PENDING_BRAND_PILOT",
   "template": "isometric",
   "inheritance": {
     "reuse": [
@@ -339,5 +339,22 @@
       }
     ],
     "interaction": "Same task and constraints; demonstrate method and consequences; allow counterexample and mutual learning."
+  },
+  "style_id": "VINALINK_STRATEGIC_ISOMETRIC",
+  "renderer": "Motion Educator + Three.js",
+  "art_direction": [
+    "Mô hình thu nhỏ 3D cách điệu, hiện đại và chuyên nghiệp trong không gian Isometric có chiều sâu.",
+    "Ánh sáng mềm, bóng đổ rõ lớp, bề mặt tinh giản.",
+    "Nhân vật thể hiện ý nghĩa qua biểu cảm và hành động. Camera dẫn mắt đến cơ chế cần hiểu.",
+    "Chuyển động thể hiện nguyên nhân, hành động và kết quả. Dùng vật thể và thao tác cụ thể để giải thích ý niệm trừu tượng."
+  ],
+  "visual_grammar": {
+    "Tự thấy mình": "Tình huống công việc quen thuộc",
+    "Phát hiện điểm mù": "Đối chiếu, phóng to, hé lộ",
+    "Hiểu bản chất": "Giải phẫu, bóc tách từng lớp",
+    "Khám phá cơ chế": "Mô phỏng hoạt động của hệ thống",
+    "Nhìn ra cách làm mới": "Biến đổi, tái cấu trúc, tổ hợp",
+    "Chứng kiến sự khác biệt": "So sánh trước và sau",
+    "Sở hữu năng lực mới": "Minh họa thao tác và kết quả"
   }
 }
