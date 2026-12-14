@@ -1,0 +1,102 @@
+{
+  "file": "/workspace/work/factory/engines/motion-educator/examples/internet-dns/out/internet-dns.mp4",
+  "sha256": "e91579bab04a526acdd483bb08f8c129b833716032dfe7649c8b48a4bf362da0",
+  "duration": 52.05,
+  "video": {
+    "index": 0,
+    "codec_name": "h264",
+    "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+    "profile": "High",
+    "codec_type": "video",
+    "codec_tag_string": "avc1",
+    "codec_tag": "0x31637661",
+    "width": 1920,
+    "height": 1080,
+    "coded_width": 1920,
+    "coded_height": 1080,
+    "closed_captions": 0,
+    "film_grain": 0,
+    "has_b_frames": 2,
+    "sample_aspect_ratio": "1:1",
+    "display_aspect_ratio": "16:9",
+    "pix_fmt": "yuvj420p",
+    "level": 42,
+    "color_range": "pc",
+    "color_space": "bt470bg",
+    "chroma_location": "center",
+    "field_order": "progressive",
+    "refs": 1,
+    "is_avc": "true",
+    "nal_length_size": "4",
+    "id": "0x1",
+    "r_frame_rate": "60/1",
+    "avg_frame_rate": "60/1",
+    "time_base": "1/15360",
+    "start_pts": 0,
+    "start_time": "0.000000",
+    "duration_ts": 799488,
+    "duration": "52.050000",
+    "bit_rate": "4315058",
+    "bits_per_raw_sample": "8",
+    "nb_frames": "3123",
+    "extradata_size": 51,
+    "disposition": {
+      "default": 1,
+      "dub": 0,
+      "original": 0,
+      "comment": 0,
+      "lyrics": 0,
+      "karaoke": 0,
+      "forced": 0,
+      "hearing_impaired": 0,
+      "visual_impaired": 0,
+      "clean_effects": 0,
+      "attached_pic": 0,
+      "timed_thumbnails": 0,
+      "non_diegetic": 0,
+      "captions": 0,
+      "descriptions": 0,
+      "metadata": 0,
+      "dependent": 0,
+      "still_image": 0,
+      "multilayer": 0
+    },
+    "tags": {
+      "language": "und",
+      "handler_name": "VideoHandler",
+      "vendor_id": "[0][0][0][0]",
+      "encoder": "Lavc61.19.101 libx264"
+    },
+    "side_data_list": [
+      {
+        "side_data_type": "ICC Profile"
+      }
+    ]
+  },
+  "audio": {
+    "input_i": "-14.12",
+    "input_tp": "-1.47",
+    "input_lra": "1.80",
+    "input_thresh": "-24.25",
+    "output_i": "-14.10",
+    "output_tp": "-1.23",
+    "output_lra": "1.90",
+    "output_thresh": "-24.24",
+    "normalization_type": "dynamic",
+    "target_offset": "0.10"
+  },
+  "errors": [
+    "expected portrait 1080x1920"
+  ],
+  "review_candidates": [],
+  "technical_status": "FAIL",
+  "not_checked": [
+    "semantic accuracy",
+    "identity",
+    "safe-area text",
+    "visual aesthetics",
+    "lip sync",
+    "human listening",
+    "release approval"
+  ]
+}

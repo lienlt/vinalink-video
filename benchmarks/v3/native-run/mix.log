@@ -1,0 +1,5 @@
+mix: -14.1 LUFS, range 1.9 LU, true peak -1.5 dBFS (157 effects, 1 voice stretches, master gain +2.7 dB)
+lift: 22 of 24 effects rise 5 dB or more over the half second before them
+  <- lift: 2 under 5 dB, quietest 41.81s pop_3 +2.1, 47.71s pop_1 +3.3: raise them (db), or lower the bed under them
+loop: the bed's 1.5 s after the last frame run on into the first
+loop: 0.49 s between the last word and the first

@@ -79,6 +79,7 @@ cd ../..
 python3 scripts/native_media.py render engines/motion-educator/examples/internet-dns --benchmark
 # Repeat the same command for resume and again for a warm cache.
 cd engines/motion-educator
+python3 kit/audio/foley.py  # required for boing_1.wav
 python3 kit/audio/mix.py "$film"
 ffprobe -v error -show_format -show_streams -of json "$film/out/internet-dns.mp4"
 ffmpeg -v error -xerror -i "$film/out/internet-dns.mp4" -f null -
@@ -86,3 +87,20 @@ node kit/tools/check.mjs "$film"
 ```
 
 See [verified FX checksums](sfx-check.log). The optional full sound library and API key are unnecessary. The first stills were inspected before fixing WebGL2 because the supplied Isometric example uses Canvas 2D. The measured movie used the working Mesa setup.
+
+## Native result
+
+During [the forced run](before.log) the render child received SIGTERM after the first completed segment. This deliberate interruption produced a nonzero exit. With no writer left and unchanged dependencies, repeating the command [rendered 13 of 14 segments](after.log), 2,883 additional frames. [The first segment](proof.log) retained its inode, timestamp and SHA-256. A third invocation returned [CACHE_HIT](cache.log). See the [picture QA and 14 hashes](factory-cache.json). This verifies a stopped renderer child. A killed parent may still leave a lock.
+
+The first mix failed on missing `lib/foley/boing_1.wav`. Running the pinned engine's foley.py supplied the effect. Native mix.py then used the existing example take, music and cue sheet. The generated Foley directory was moved outside the engine after mixing to restore the tested picture key. The adapter hashes local audio files too, so leaving new Foley in place invalidates that key.
+
+[FFprobe](ffprobe.json) measured 1920×1080 H.264, 60 fps, 3,123 frames, 52.050 s. Stereo AAC 48 kHz also measured 52.050 s. Complete FFmpeg decode exited 0. [File hashes](hashes.log) identify the two local MP4s. [Mix report](mix.log) flags quiet effects at 41.81 and 47.71 seconds. Left unchanged for baseline fidelity. Reviewed 13 frames at 4-second intervals, showing the typed domain, lookup, packet routing and return home. No blank frame seen in the sample.
+
+```sh
+python3 scripts/native_media.py qa engines/motion-educator/examples/internet-dns/out/internet-dns.mp4 --expected 52.05 --report channel-qa.json
+ffmpeg -v error -i engines/motion-educator/examples/internet-dns/out/internet-dns.mp4 -vf 'fps=1/4,scale=360:-2,tile=4x4' -frames:v 1 frames.jpg
+```
+
+[Channel QA](channel-qa.json) failed only on the expected portrait requirement. Measured −14.12 LUFS and −1.47 dBTP. No black/frozen candidates under the adapter thresholds. This does not authorize release.
+
+[Native check](native-check.log) measured 0.0 s frozen time and loop SSIM 0.997. Golden-frame metrics matched. Reviewed all three reduced contact sheets and the comparison sheet. Mobile text legibility and listening remain unverified.
