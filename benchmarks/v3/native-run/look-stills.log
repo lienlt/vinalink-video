@@ -1,0 +1,11 @@
+look: internet-dns against Isometric (templates/isometric/golden, 6 still(s)), from stills
+  ok     background       #e9ebf7 (ΔE 1.4)  (template #e5eaf7)
+  ok     ink              #4b5872 (ΔE 7.0)  (template #535f91)
+  ok     palette          100% of the template's colours present  (template 65% or more)
+  ok     foreign colours  0% of the picture  (template 25% or less)
+  ok     lightness        93.7 (+1.6)  (template 92.1)
+  ok     colourfulness    7.9 (-2.0)  (template 9.9)
+  ok     line             6% of the frame (0.99x)  (template 6%)
+  ok     grain            0.12 (+0.02)  (template 0.1)
+  the look matches the template's numbers: now look at the sheet
+  sheet: /workspace/work/factory/engines/motion-educator/examples/internet-dns/out/lookmatch/lookmatch.png

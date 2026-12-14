@@ -109,9 +109,16 @@ def attach_voice(d,s,path):
     if status(s).get("next")!="10":
         raise ValueError("voice checkpoint not reached")
     import wave
-    with wave.open(str(path),"rb") as w:
-        if w.getnframes()<=0 or w.getframerate()<=0:
-            raise ValueError("empty WAV")
+    try:
+        with wave.open(str(path),"rb") as w:
+            frames=w.getnframes()
+            if frames<=0 or w.getframerate()<=0:
+                raise ValueError("empty WAV")
+            w.setpos(frames-1)
+            if len(w.readframes(1)) != w.getnchannels()*w.getsampwidth():
+                raise ValueError("truncated WAV")
+    except (EOFError, wave.Error) as exc:
+        raise ValueError("invalid WAV") from exc
     s["voice"]=file_ref(path)
     invalidate(s,"10")
     s["events"].append({"at":now(),"event":"voice_attached"})
