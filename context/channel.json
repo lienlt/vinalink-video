@@ -1,7 +1,7 @@
 {
   "channel": "Vinalink Academy",
   "language": "vi-VN",
-  "purpose": "Giúp marketer hiểu và ứng dụng AI trong công việc",
+  "purpose": "Chuyển nhận thức thành năng lực thực hành",
   "palette": {
     "navy": "#142744",
     "blue": "#1E409A",
@@ -28,5 +28,7 @@
     "EPISODE_INPUT_CONTRACT.json",
     "CONTEXT_AUTHORITY.md",
     "VISUAL_IDENTITY.json"
-  ]
+  ],
+  "positioning": "KHAI MỞ — Khai mở tư duy, nâng cấp năng lực AI trong Marketing và công việc",
+  "tagline": "Nhìn ra cách làm tốt hơn."
 }

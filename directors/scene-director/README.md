@@ -1,2 +1,5 @@
 # Vinalink Scene Director adapter
 DirectorSKILL 2.1.0, MIT, pinned at c65ae0d14457053efb1e354c7e7f7e120d97fad1. Initialize with git submodule update --init directors/scene-director/upstream. Preserve upstream unchanged. Direction only: read upstream SKILL.md modes A/B/C/D/G/H/I/J and matching references selectively. For educational content use cognitive goal and visible proof instead of fictional subtext. Vinalink identity and native Isometric override upstream defaults. No named director style overlays, image/video-generation adapters, paid calls or copied shots. Preserve narration; actual voice owns timing. Translate direction outputs into native storyboard, draw frames and pass native validator. Native engine owns implementation/render/mix; existing approval gates remain. Integration not yet benchmarked.
+
+## Channel positioning
+Read context/CHANNEL_IDENTITY.json#creative_positioning and CREATIVE_PRINCIPLES.md before direction. KHAI MỞ is the governing creative territory: show the viewer a better way of working, with evidence and a feasible action. Do not treat generic curiosity or contrarianism as the payoff. The native style and renderer remain unchanged.

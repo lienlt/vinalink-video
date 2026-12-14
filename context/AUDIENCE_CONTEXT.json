@@ -14,15 +14,19 @@
     ]
   },
   "desired_effects": [
-    "Tự liên hệ",
-    "Hiểu đúng bản chất",
-    "Nhận ra điểm cần thay đổi",
-    "Biết một hành động khả thi"
+    "Tự thấy mình",
+    "Phát hiện điểm mù",
+    "Hiểu đúng bản chất và cơ chế",
+    "Nhìn ra cách làm tốt hơn",
+    "Chứng kiến khác biệt có bằng chứng",
+    "Biết hành động khả thi để nâng cấp năng lực"
   ],
   "language_rules": [
     "Tiếng Việt tự nhiên",
     "Giải thích thuật ngữ khó bằng ngôn ngữ đơn giản",
     "Không thêm dữ kiện chưa xác minh",
     "Không tự sửa lời thoại đã duyệt"
-  ]
+  ],
+  "creative_positioning_ref": "CHANNEL_IDENTITY.json#creative_positioning",
+  "desired_emotion": "Hóa ra mình cũng làm được"
 }

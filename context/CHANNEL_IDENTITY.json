@@ -1,9 +1,9 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "channel_id": "VINALINK_ACADEMY",
   "display_name": "Vinalink Academy",
   "language": "vi-VN",
-  "positioning": "Giáo dục ứng dụng AI vào Marketing và công việc",
+  "positioning": "KHAI MỞ — Khai mở tư duy, nâng cấp năng lực AI trong Marketing và công việc",
   "promise": "Hiểu bản chất, biết cách áp dụng vào việc thật",
   "purpose": "Chuyển nhận thức thành năng lực thực hành",
   "brand": {
@@ -28,6 +28,61 @@
     "required": false
   },
   "signature_policy": "Do not add personal handle or logo unless explicitly authorized for the channel or episode.",
-  "status": "DRAFT_CHANNEL_POLICY",
-  "visual_identity": "VISUAL_IDENTITY.json"
+  "status": "POSITIONING_APPROVED_STYLE_PENDING_BENCHMARK",
+  "visual_identity": "VISUAL_IDENTITY.json",
+  "creative_positioning": {
+    "status": "USER_APPROVED",
+    "territory": "KHAI MỞ",
+    "english_equivalent": "Mind Shift",
+    "tagline": "Nhìn ra cách làm tốt hơn.",
+    "manifesto": "Không chỉ biết thêm. Phải làm được nhiều hơn.",
+    "domain": "AI Marketing và ứng dụng AI trong công việc",
+    "creative_identity": "Thay đổi tư duy",
+    "core_value": "Nâng cấp năng lực",
+    "viewer_question": "Có cách nào làm tốt hơn cách mình đang làm?",
+    "desired_emotion": "Hóa ra mình cũng làm được",
+    "storytelling": "Từ điểm mù đến năng lực mới",
+    "business_goal": "Thúc đẩy nhu cầu học và làm chủ AI",
+    "methods": [
+      {
+        "id": "KM01",
+        "name": "Bẻ nhận thức",
+        "effect": "Điều mình tin chưa chắc đúng"
+      },
+      {
+        "id": "KM02",
+        "name": "Khai mở tiềm năng",
+        "effect": "Mình đang bỏ lỡ khả năng nào?"
+      },
+      {
+        "id": "KM03",
+        "name": "Giải phẫu cơ chế",
+        "effect": "Hóa ra nó vận hành như vậy"
+      },
+      {
+        "id": "KM04",
+        "name": "Nâng cấp phương pháp",
+        "effect": "Có cách làm tốt hơn"
+      },
+      {
+        "id": "KM05",
+        "name": "Mở khóa năng lực",
+        "effect": "Hóa ra mình cũng làm được"
+      },
+      {
+        "id": "KM06",
+        "name": "Mở rộng tầm nhìn",
+        "effect": "Mình cần trở thành ai?"
+      }
+    ],
+    "viewer_journey": [
+      "Tự thấy mình",
+      "Phát hiện điểm mù",
+      "Hiểu cơ chế ẩn",
+      "Khám phá cách làm mới",
+      "Chứng kiến sự khác biệt",
+      "Sở hữu năng lực mới"
+    ],
+    "application": "Chọn thủ pháp và các nhịp cần thiết theo nội dung; không ép mọi tập đi đủ sáu bước hoặc dùng đủ tám nhân vật. Không bẻ nhận thức bằng ngộ nhận giả, hù dọa hay lời hứa thiếu bằng chứng."
+  }
 }

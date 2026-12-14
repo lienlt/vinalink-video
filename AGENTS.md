@@ -11,3 +11,6 @@ Read assets/components/CHARACTERS.md for eight-character prototypes. Cast is opt
 
 ## Scene direction (DirectorSKILL, direction only)
 Initialize the pinned submodule with git submodule update --init directors/scene-director/upstream if absent. Before native storyboard read directors/scene-director/README.md, HANDOFF.md and upstream/SKILL.md; use selected directing modes and references. Vinalink context and native Isometric override upstream defaults. No upstream generation tools or style overlays. Translate direction handoff into native storyboard and validate; preserve approval gates. PURE_SPOKEN_SCRIPT_HANDOFF v3 is accepted for semantic extraction, actual voice required for final timing.
+
+## Approved creative positioning: KHAI MỞ
+CHANNEL_IDENTITY.json#creative_positioning is authoritative for the creative territory, tagline and viewer transformation. Apply it to every episode direction before storyboard; use the adaptive journey and methods in CREATIVE_PRINCIPLES.md and directors/scene-director/HANDOFF.md. This approval concerns positioning only, not style, assets or release readiness.
