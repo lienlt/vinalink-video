@@ -11,20 +11,19 @@
       "output": "MATERIAL_INTELLIGENCE_MAP",
       "skills": [
         "marketing:skills/customer-research/SKILL.md",
-        "research:skills/gpt-researcher/SKILL.md",
         "video-production:skills/video-production/SKILL.md"
       ],
-      "gate": "Preserve provenance, extract observations, entities, mechanism, limits, unknowns; classify source and do not treat claims as facts. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
+      "gate": "Read supplied material only. Preserve provenance, observations, limits and unknowns. Treat assertions as unverified. No external evidence search yet."
     },
     {
       "id": "02",
-      "name": "audience",
+      "name": "customer-psychological-gap",
       "input": "MATERIAL_INTELLIGENCE_MAP",
       "output": "AUDIENCE_MIND_MAP",
       "skills": [
         "marketing:skills/customer-research/SKILL.md"
       ],
-      "gate": "Use channel audience context and actual quotes; distinguish evidence from inferred mind states."
+      "gate": "Identify a concrete customer situation, current belief or behavior, desired outcome and psychological barrier from the material. Separate observed signals from hypotheses. Never invent quotes or gaps."
     },
     {
       "id": "03",
@@ -37,7 +36,7 @@
         "creative-director:creative-director/SKILL.md",
         "lateral-thinking:skills/lateral/SKILL.md"
       ],
-      "gate": "Generate diverse angles from material and audience; reject irrelevant novelty. Use insight, structured ideation and verified inversion/analogy; cite Serge Shima when adapting CC-BY material."
+      "gate": "Propose distinct ideas tied to the customer gap and supplied material. Explain how each could help. Generate diverse angles from material and audience; reject irrelevant novelty. Use insight, structured ideation and verified inversion/analogy; cite Serge Shima when adapting CC-BY material."
     },
     {
       "id": "04",
@@ -48,23 +47,12 @@
         "local:intelligence/mind-shift/SKILL.md",
         "lateral-thinking:skills/inversion/SKILL.md"
       ],
-      "gate": "Select an evidence-backed angle and target transferable capability; provisional until evidence pass. Use only when assumptions are load-bearing; do not manufacture contradictions."
+      "gate": "Select a provisional idea from 03 and name the change in understanding or ability. List assumptions to check later. No new research or script yet."
     },
     {
       "id": "05",
-      "name": "evidence",
-      "input": "MIND_SHIFT_CONTRACT",
-      "output": "ANGLE_BOUND_EVIDENCE",
-      "skills": [
-        "research:skills/gpt-researcher/SKILL.md",
-        "video-production:skills/video-production/SKILL.md"
-      ],
-      "gate": "Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically."
-    },
-    {
-      "id": "06",
       "name": "value",
-      "input": "ANGLE_BOUND_EVIDENCE",
+      "input": "MIND_SHIFT_CONTRACT",
       "output": "VALUE_PRODUCT",
       "skills": [
         "education:skills/learning-objectives/SKILL.md",
@@ -72,30 +60,41 @@
         "education:skills/microlearning-design/SKILL.md",
         "education:skills/assessment-design/SKILL.md"
       ],
-      "gate": "Observable capability, concrete example, reusable artifact and transfer test."
+      "gate": "Design value from the selected idea. Specify what the viewer will be able to do, a concrete example, reusable tool and transfer test."
     },
     {
-      "id": "07",
-      "name": "hook",
+      "id": "06",
+      "name": "hook-options",
       "input": "VALUE_PRODUCT",
       "output": "HOOK_PACKAGE",
       "skills": [
         "youtube-agent:skills/yt-script/SKILL.md",
         "youtube-agent:skills/yt-package/SKILL.md"
       ],
-      "gate": "Generate, score and choose honest hook/title/thumbnail promise; no unsupported claims."
+      "gate": "Present multiple distinct honest openings for the same value. Stop at AWAITING_HUMAN_HOOK. Only a human selects the exact opening. No default or automated selection."
+    },
+    {
+      "id": "07",
+      "name": "evidence",
+      "input": "HOOK_PACKAGE",
+      "output": "ANGLE_BOUND_EVIDENCE",
+      "skills": [
+        "research:skills/gpt-researcher/SKILL.md",
+        "video-production:skills/video-production/SKILL.md"
+      ],
+      "gate": "Only after human selection, investigate the chosen hook and value. Find primary sources and counterevidence with actual access; revise angle or HOLD if central claim fails. Apply only source-grounded educational production and archival checks; never synthesize narration or host automatically. If the promise changes, return to 06 for a new human choice."
     },
     {
       "id": "08",
       "name": "script",
-      "input": "HOOK_PACKAGE",
+      "input": "ANGLE_BOUND_EVIDENCE",
       "output": "PURE_SPOKEN_SCRIPT_HANDOFF",
       "skills": [
         "content-creator:skills/claude-youtube/SKILL.md",
         "youtube-agent:skills/yt-script/SKILL.md",
         "storytelling:skills/long-form-youtube/SKILL.md"
       ],
-      "gate": "Use approved evidence and value; preserve pure spoken V3 contract; no scene implementation. For 6–25 minute scripts track chapter promises, loops and payoffs; not a fixed formula."
+      "gate": "Write only after stage 07 passes. Preserve the human-selected hook verbatim and fulfill its promise. Use approved evidence and value; preserve pure spoken V3 contract; no scene implementation. For 6–25 minute scripts track chapter promises, loops and payoffs; not a fixed formula."
     },
     {
       "id": "09",
@@ -183,6 +182,7 @@
     "paidCalls": false,
     "styleGate": "UNCHANGED",
     "humanCheckpoints": [
+      "human hook selection after 06 before research",
       "script/voice handoff",
       "native storyboard approval",
       "style and release approval"
